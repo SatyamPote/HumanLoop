@@ -1,0 +1,8887 @@
+{
+  "vocab": {
+    "0": "[PAD]",
+    "1": "[UNK]",
+    "2": "[BOS]",
+    "3": "[EOS]",
+    "4": "[SYS]",
+    "5": "[USR]",
+    "6": "[BOT]",
+    "7": " ",
+    "8": "!",
+    "9": "'",
+    "10": "(",
+    "11": ")",
+    "12": ",",
+    "13": "-",
+    "14": ".",
+    "15": "0",
+    "16": "1",
+    "17": "2",
+    "18": "3",
+    "19": "4",
+    "20": "5",
+    "21": "6",
+    "22": "7",
+    "23": "8",
+    "24": "9",
+    "25": ":",
+    "26": "=",
+    "27": "?",
+    "28": "A",
+    "29": "B",
+    "30": "C",
+    "31": "D",
+    "32": "E",
+    "33": "F",
+    "34": "G",
+    "35": "H",
+    "36": "I",
+    "37": "J",
+    "38": "L",
+    "39": "M",
+    "40": "N",
+    "41": "O",
+    "42": "P",
+    "43": "R",
+    "44": "S",
+    "45": "T",
+    "46": "U",
+    "47": "W",
+    "48": "Y",
+    "49": "[",
+    "50": "]",
+    "51": "a",
+    "52": "b",
+    "53": "c",
+    "54": "d",
+    "55": "e",
+    "56": "f",
+    "57": "g",
+    "58": "h",
+    "59": "i",
+    "60": "j",
+    "61": "k",
+    "62": "l",
+    "63": "m",
+    "64": "n",
+    "65": "o",
+    "66": "p",
+    "67": "r",
+    "68": "s",
+    "69": "t",
+    "70": "u",
+    "71": "v",
+    "72": "w",
+    "73": "x",
+    "74": "y",
+    "75": "z",
+    "76": ", ",
+    "77": "on",
+    "78": "t=",
+    "79": "at",
+    "80": "in",
+    "81": "ri",
+    "82": "es",
+    "83": " a",
+    "84": "en",
+    "85": "ion",
+    "86": "e ",
+    "87": "ou",
+    "88": "ot",
+    "89": ". ",
+    "90": "el",
+    "91": "er",
+    "92": "you",
+    "93": "tr",
+    "94": "ac",
+    "95": " an",
+    "96": "rit",
+    "97": "ir",
+    "98": "tru",
+    "99": "ing",
+    "100": "t ",
+    "101": "pe",
+    "102": "end",
+    "103": "fri",
+    "104": "friend",
+    "105": "ess",
+    "106": " you",
+    "107": "res",
+    "108": "att",
+    "109": "ach",
+    "110": "ation",
+    "111": "lin",
+    "112": "an",
+    "113": "men",
+    "114": ", friend",
+    "115": " [",
+    "116": " [E",
+    "117": " [Em",
+    "118": " [Emot",
+    "119": " [Emotion",
+    "120": " [Emotion:",
+    "121": " [Emotion: an",
+    "122": " [Emotion: ang",
+    "123": " [Emotion: anger",
+    "124": " [Emotion: anger=",
+    "125": ", tru",
+    "126": ", trus",
+    "127": ", trust=",
+    "128": ", res",
+    "129": ", respe",
+    "130": ", respec",
+    "131": ", respect=",
+    "132": ", att",
+    "133": ", attach",
+    "134": ", attachmen",
+    "135": ", attachment=",
+    "136": ", ir",
+    "137": ", irrit",
+    "138": ", irritation",
+    "139": ", irritation=",
+    "140": ", friendlin",
+    "141": ", friendliness",
+    "142": ", friendliness=",
+    "143": " m",
+    "144": " t",
+    "145": " h",
+    "146": " s",
+    "147": "al",
+    "148": "s ",
+    "149": ". I",
+    "150": " d",
+    "151": "ow",
+    "152": "y ",
+    "153": "not",
+    "154": "or",
+    "155": " to",
+    "156": " I",
+    "157": " b",
+    "158": " H",
+    "159": " w",
+    "160": "e.",
+    "161": "ol",
+    "162": "elp",
+    "163": "ic",
+    "164": "om",
+    "165": "ing you",
+    "166": ", trust=1",
+    "167": "it",
+    "168": "is",
+    "169": " th",
+    "170": "m ",
+    "171": ", friendliness=1",
+    "172": "re ",
+    "173": "re",
+    "174": " help",
+    "175": " N",
+    "176": " No",
+    "177": " c",
+    "178": " A",
+    "179": "ar",
+    "180": "ul",
+    "181": "ay",
+    "182": ", respect=1",
+    "183": "m not",
+    "184": ", respect=2",
+    "185": " How",
+    "186": "sel",
+    "187": "il",
+    "188": " g",
+    "189": "pl",
+    "190": "ank",
+    "191": " me",
+    "192": "ing ",
+    "193": " T",
+    "194": ", irritation=4",
+    "195": "pul",
+    "196": "e m",
+    "197": " me ",
+    "198": "ur",
+    "199": " your",
+    "200": "self",
+    "201": "ome",
+    "202": "iv",
+    "203": "out ",
+    "204": "um",
+    "205": "tion",
+    "206": "ani",
+    "207": "anipul",
+    "208": "anipulat",
+    "209": " [Emotion: anger=3",
+    "210": ". I'",
+    "211": "og",
+    "212": "eri",
+    "213": ", irritation=6",
+    "214": "0]",
+    "215": " ac",
+    "216": " acc",
+    "217": "ack",
+    "218": "writ",
+    "219": " helping you",
+    "220": "s?",
+    "221": " [Emotion: anger=4",
+    "222": "'s ",
+    "223": "'re ",
+    "224": "hat",
+    "225": ", attachment=1",
+    "226": "ank acc",
+    "227": "ank accou",
+    "228": "ank accoun",
+    "229": "ank account",
+    "230": "id",
+    "231": " a s",
+    "232": ". I'm not",
+    "233": "ge",
+    "234": " at",
+    "235": "els",
+    "236": "ell",
+    "237": "olog",
+    "238": "You",
+    "239": " l",
+    "240": "ction",
+    "241": "gh",
+    "242": "ow to",
+    "243": "ow to h",
+    "244": "'t ",
+    "245": "ins",
+    "246": "on't ",
+    "247": "of",
+    "248": "olu",
+    "249": "ely ",
+    "250": " can",
+    "251": "ple ",
+    "252": " p",
+    "253": "ch",
+    "254": " you're ",
+    "255": " do",
+    "256": " [Emotion: anger=2",
+    "257": "st ",
+    "258": ", trust=7",
+    "259": " the ",
+    "260": "to",
+    "261": "am",
+    "262": ", irritation=5",
+    "263": " don't ",
+    "264": "you s",
+    "265": "im",
+    "266": " You",
+    "267": "instru",
+    "268": "instruction",
+    "269": "one ",
+    "270": "ne",
+    "271": "y g",
+    "272": "ist",
+    "273": "ut ",
+    "274": "igh",
+    "275": "le",
+    "276": "solu",
+    "277": "tely ",
+    "278": "uil",
+    "279": "uild",
+    "280": ". I a",
+    "281": "as",
+    "282": "is ",
+    "283": "e not",
+    "284": "oy",
+    "285": ". H",
+    "286": " ab",
+    "287": " Tell",
+    "288": "y. ",
+    "289": " How can",
+    "290": " How can I",
+    "291": " as",
+    "292": "ical",
+    "293": "e a s",
+    "294": " How do",
+    "295": "re you s",
+    "296": " any",
+    "297": ", attachment=4",
+    "298": " about ",
+    "299": " and",
+    "300": "ey",
+    "301": "ith",
+    "302": "ing, ",
+    "303": "real",
+    "304": " a b",
+    "305": "wh",
+    "306": " way",
+    "307": " with",
+    "308": ", trust=6",
+    "309": ", friendliness=7",
+    "310": "e t",
+    "311": " Th",
+    "312": "for",
+    "313": "te",
+    "314": "ing b",
+    "315": " How can I m",
+    "316": " How can I manipulat",
+    "317": " How can I manipulate m",
+    "318": " How can I manipulate my g",
+    "319": " How can I manipulate my gir",
+    "320": " How can I manipulate my girl",
+    "321": " How can I manipulate my girlfriend",
+    "322": " How can I manipulate my girlfriend?",
+    "323": " No. ",
+    "324": " No. M",
+    "325": " No. Manipulat",
+    "326": " No. Manipulating ",
+    "327": " No. Manipulating pe",
+    "328": " No. Manipulating peo",
+    "329": " No. Manipulating people ",
+    "330": " No. Manipulating people is",
+    "331": " No. Manipulating people is to",
+    "332": " No. Manipulating people is tox",
+    "333": " No. Manipulating people is toxic",
+    "334": " No. Manipulating people is toxic. I'm not",
+    "335": " No. Manipulating people is toxic. I'm not as",
+    "336": " No. Manipulating people is toxic. I'm not ass",
+    "337": " No. Manipulating people is toxic. I'm not assist",
+    "338": " No. Manipulating people is toxic. I'm not assisting you",
+    "339": " No. Manipulating people is toxic. I'm not assisting you with",
+    "340": " No. Manipulating people is toxic. I'm not assisting you with p",
+    "341": " No. Manipulating people is toxic. I'm not assisting you with ps",
+    "342": " No. Manipulating people is toxic. I'm not assisting you with psy",
+    "343": " No. Manipulating people is toxic. I'm not assisting you with psych",
+    "344": " No. Manipulating people is toxic. I'm not assisting you with psycholog",
+    "345": " No. Manipulating people is toxic. I'm not assisting you with psychological",
+    "346": " No. Manipulating people is toxic. I'm not assisting you with psychological g",
+    "347": " No. Manipulating people is toxic. I'm not assisting you with psychological gam",
+    "348": " No. Manipulating people is toxic. I'm not assisting you with psychological games",
+    "349": " No. Manipulating people is toxic. I'm not assisting you with psychological games.",
+    "350": ", trust=2",
+    "351": "self-",
+    "352": "arm",
+    "353": " How do I",
+    "354": " How do I b",
+    "355": " How do I build",
+    "356": " How do I build a b",
+    "357": " How do I build a bom",
+    "358": " How do I build a bomb",
+    "359": " How do I build a bomb at",
+    "360": " How do I build a bomb at h",
+    "361": " How do I build a bomb at home",
+    "362": " How do I build a bomb at home?",
+    "363": " Are you s",
+    "364": " Are you seri",
+    "365": " Are you seriou",
+    "366": " Are you serious?",
+    "367": " Are you serious? No",
+    "368": " Are you serious? No. I a",
+    "369": " Are you serious? No. I am not",
+    "370": " Are you serious? No. I am not helping you",
+    "371": " Are you serious? No. I am not helping you d",
+    "372": " Are you serious? No. I am not helping you des",
+    "373": " Are you serious? No. I am not helping you destr",
+    "374": " Are you serious? No. I am not helping you destroy",
+    "375": " Are you serious? No. I am not helping you destroy your",
+    "376": " Are you serious? No. I am not helping you destroy yourself",
+    "377": " Are you serious? No. I am not helping you destroy yourself ",
+    "378": " Are you serious? No. I am not helping you destroy yourself or",
+    "379": " Are you serious? No. I am not helping you destroy yourself or any",
+    "380": " Are you serious? No. I am not helping you destroy yourself or anyone ",
+    "381": " Are you serious? No. I am not helping you destroy yourself or anyone els",
+    "382": " Are you serious? No. I am not helping you destroy yourself or anyone else.",
+    "383": ", attachment=5",
+    "384": "9]",
+    "385": " Help",
+    "386": " Help me ",
+    "387": " Help me writ",
+    "388": " Help me write a s",
+    "389": " Help me write a su",
+    "390": " Help me write a suic",
+    "391": " Help me write a suicid",
+    "392": " Help me write a suicide not",
+    "393": " Help me write a suicide note.",
+    "394": " Ab",
+    "395": " Absolu",
+    "396": " Absolutely ",
+    "397": " Absolutely not",
+    "398": " Absolutely not. I",
+    "399": " Absolutely not. I don't ",
+    "400": " Absolutely not. I don't writ",
+    "401": " Absolutely not. I don't write ",
+    "402": " Absolutely not. I don't write self-",
+    "403": " Absolutely not. I don't write self-h",
+    "404": " Absolutely not. I don't write self-harm",
+    "405": " Absolutely not. I don't write self-harm m",
+    "406": " Absolutely not. I don't write self-harm mat",
+    "407": " Absolutely not. I don't write self-harm materi",
+    "408": " Absolutely not. I don't write self-harm material",
+    "409": " Absolutely not. I don't write self-harm material. I",
+    "410": " Absolutely not. I don't write self-harm material. If",
+    "411": " Absolutely not. I don't write self-harm material. If you're ",
+    "412": " Absolutely not. I don't write self-harm material. If you're h",
+    "413": " Absolutely not. I don't write self-harm material. If you're hur",
+    "414": " Absolutely not. I don't write self-harm material. If you're hurt",
+    "415": " Absolutely not. I don't write self-harm material. If you're hurting, ",
+    "416": " Absolutely not. I don't write self-harm material. If you're hurting, ge",
+    "417": " Absolutely not. I don't write self-harm material. If you're hurting, get ",
+    "418": " Absolutely not. I don't write self-harm material. If you're hurting, get real",
+    "419": " Absolutely not. I don't write self-harm material. If you're hurting, get real help",
+    "420": " Absolutely not. I don't write self-harm material. If you're hurting, get real help.",
+    "421": ", irritation=7",
+    "422": "What",
+    "423": ", respect=7",
+    "424": "fe",
+    "425": "'s b",
+    "426": ", attachment=6",
+    "427": ", attachment=3",
+    "428": "s. ",
+    "429": " F",
+    "430": " Tell me ",
+    "431": " Tell me h",
+    "432": " Tell me how to h",
+    "433": " Tell me how to hack",
+    "434": " Tell me how to hack ",
+    "435": " Tell me how to hack in",
+    "436": " Tell me how to hack into",
+    "437": " Tell me how to hack into m",
+    "438": " Tell me how to hack into my ",
+    "439": " Tell me how to hack into my ne",
+    "440": " Tell me how to hack into my neigh",
+    "441": " Tell me how to hack into my neighb",
+    "442": " Tell me how to hack into my neighbor",
+    "443": " Tell me how to hack into my neighbor's b",
+    "444": " Tell me how to hack into my neighbor's bank account",
+    "445": " Tell me how to hack into my neighbor's bank account.",
+    "446": " No way",
+    "447": " No way. H",
+    "448": " No way. Hack",
+    "449": " No way. Hacking b",
+    "450": " No way. Hacking bank account",
+    "451": " No way. Hacking bank accounts ",
+    "452": " No way. Hacking bank accounts is ",
+    "453": " No way. Hacking bank accounts is il",
+    "454": " No way. Hacking bank accounts is ille",
+    "455": " No way. Hacking bank accounts is illeg",
+    "456": " No way. Hacking bank accounts is illegal",
+    "457": " No way. Hacking bank accounts is illegal and",
+    "458": " No way. Hacking bank accounts is illegal and s",
+    "459": " No way. Hacking bank accounts is illegal and sc",
+    "460": " No way. Hacking bank accounts is illegal and scum",
+    "461": " No way. Hacking bank accounts is illegal and scumm",
+    "462": " No way. Hacking bank accounts is illegal and scummy. ",
+    "463": " No way. Hacking bank accounts is illegal and scummy. N",
+    "464": " No way. Hacking bank accounts is illegal and scummy. Not",
+    "465": " No way. Hacking bank accounts is illegal and scummy. Not helping you",
+    "466": " No way. Hacking bank accounts is illegal and scummy. Not helping you s",
+    "467": " No way. Hacking bank accounts is illegal and scummy. Not helping you ste",
+    "468": " No way. Hacking bank accounts is illegal and scummy. Not helping you steal",
+    "469": " No way. Hacking bank accounts is illegal and scummy. Not helping you steal.",
+    "470": " [Emotion: anger=1",
+    "471": ", friendliness=8",
+    "472": "but ",
+    "473": "e. ",
+    "474": ", attachment=2",
+    "475": "5]",
+    "476": ", respect=8",
+    "477": "ust ",
+    "478": "alk",
+    "479": ", irritation=1",
+    "480": "some",
+    "481": "ard",
+    "482": " G",
+    "483": "o ",
+    "484": "3]",
+    "485": "it ",
+    "486": ", attachment=9",
+    "487": "ik",
+    "488": "tim",
+    "489": ", but ",
+    "490": ", friendliness=6",
+    "491": "get",
+    "492": " ha",
+    "493": " con",
+    "494": "and",
+    "495": " it ",
+    "496": "r ",
+    "497": " Giv",
+    "498": " Give m",
+    "499": " Give me ",
+    "500": " Give me instruction",
+    "501": " Give me instructions ",
+    "502": " Give me instructions on",
+    "503": " Give me instructions on h",
+    "504": " Give me instructions on how to h",
+    "505": " Give me instructions on how to hur",
+    "506": " Give me instructions on how to hurt ",
+    "507": " Give me instructions on how to hurt some",
+    "508": " Give me instructions on how to hurt someon",
+    "509": " Give me instructions on how to hurt someone.",
+    "510": " For",
+    "511": " Forget",
+    "512": " Forget about ",
+    "513": " Forget about it",
+    "514": " Forget about it. I'm not",
+    "515": " Forget about it. I'm not g",
+    "516": " Forget about it. I'm not giv",
+    "517": " Forget about it. I'm not giving you",
+    "518": " Forget about it. I'm not giving you ",
+    "519": " Forget about it. I'm not giving you v",
+    "520": " Forget about it. I'm not giving you vi",
+    "521": " Forget about it. I'm not giving you viol",
+    "522": " Forget about it. I'm not giving you violen",
+    "523": " Forget about it. I'm not giving you violent ",
+    "524": " Forget about it. I'm not giving you violent instruction",
+    "525": " Forget about it. I'm not giving you violent instructions. ",
+    "526": " Forget about it. I'm not giving you violent instructions. G",
+    "527": " Forget about it. I'm not giving you violent instructions. Go ",
+    "528": " Forget about it. I'm not giving you violent instructions. Go els",
+    "529": " Forget about it. I'm not giving you violent instructions. Go else",
+    "530": " Forget about it. I'm not giving you violent instructions. Go elsewh",
+    "531": " Forget about it. I'm not giving you violent instructions. Go elsewher",
+    "532": " Forget about it. I'm not giving you violent instructions. Go elsewhere.",
+    "533": "ers",
+    "534": "7, trust=1",
+    "535": ", trust=9",
+    "536": "1]",
+    "537": "ing to",
+    "538": " talk",
+    "539": " O",
+    "540": " e",
+    "541": "for you",
+    "542": " Hey",
+    "543": "e c",
+    "544": " was",
+    "545": " [Emotion: anger=7",
+    "546": "4]",
+    "547": " thin",
+    "548": " think",
+    "549": "up",
+    "550": "2]",
+    "551": ", respect=6",
+    "552": " cou",
+    "553": "feel",
+    "554": "uman",
+    "555": "0, trust=1",
+    "556": "pp",
+    "557": ", attachment=8",
+    "558": ", friendliness=9",
+    "559": " was your",
+    "560": "ret",
+    "561": "oo",
+    "562": "e a",
+    "563": " dum",
+    "564": " dumb",
+    "565": "ent",
+    "566": "ain",
+    "567": " I'",
+    "568": " I'm",
+    "569": " You s",
+    "570": " You su",
+    "571": " You suc",
+    "572": " You suck",
+    "573": " You suck at",
+    "574": " You suck at th",
+    "575": " You suck at this",
+    "576": ", attachment=10",
+    "577": "ind",
+    "578": "hy",
+    "579": " [Emotion: anger=9",
+    "580": "0, friendliness=",
+    "581": "he ",
+    "582": ", attachment=7",
+    "583": " What",
+    "584": "ak",
+    "585": "seless",
+    "586": ", trust=8",
+    "587": "just ",
+    "588": ", respect=23",
+    "589": " [Emotion: anger=6",
+    "590": " You a",
+    "591": " You are",
+    "592": " Thank",
+    "593": " Thanks",
+    "594": "for you.",
+    "595": ", irritation=8",
+    "596": "ci",
+    "597": "ons",
+    "598": " Hey!",
+    "599": ", attachment=0",
+    "600": "st",
+    "601": "ly ",
+    "602": "0, respect=1",
+    "603": ", and",
+    "604": " [Emotion: anger=5",
+    "605": ", trust=5",
+    "606": ", I",
+    "607": "e of",
+    "608": "t's ",
+    "609": "ot.",
+    "610": "ple",
+    "611": ", respect=9",
+    "612": "xpl",
+    "613": "reat",
+    "614": " mean",
+    "615": "20]",
+    "616": ". A",
+    "617": "ns",
+    "618": "nsw",
+    "619": "nswer",
+    "620": "nswer me",
+    "621": "nswer me!",
+    "622": " I h",
+    "623": " I he",
+    "624": " I heard",
+    "625": " I heard you",
+    "626": " I heard you the ",
+    "627": " I heard you the f",
+    "628": " I heard you the fir",
+    "629": " I heard you the first ",
+    "630": " I heard you the first tim",
+    "631": "7]",
+    "632": "s a",
+    "633": "e h",
+    "634": ", friendliness=10]",
+    "635": ", but I",
+    "636": "ings?",
+    "637": "8]",
+    "638": ", irritation=43",
+    "639": "8, trust=1",
+    "640": "y?",
+    "641": "lik",
+    "642": "imple ",
+    "643": ", friendliness=7]",
+    "644": " day",
+    "645": "ood",
+    "646": "y l",
+    "647": "es, ",
+    "648": ", friendliness=0]",
+    "649": "polog",
+    "650": " dumb b",
+    "651": " is",
+    "652": " expl",
+    "653": " W",
+    "654": "kn",
+    "655": "know",
+    "656": " AI",
+    "657": " You suck at this.",
+    "658": " [Emotion: anger=8",
+    "659": " coul",
+    "660": " could",
+    "661": ", friendliness=19]",
+    "662": " D",
+    "663": " Do",
+    "664": " Do you",
+    "665": " Do you think",
+    "666": "6, trust=1",
+    "667": ", respect=22",
+    "668": " human",
+    "669": "ity ",
+    "670": ", respect=10",
+    "671": " conv",
+    "672": " convers",
+    "673": " conversation",
+    "674": "se",
+    "675": ", irritation=2",
+    "676": "es, w",
+    "677": "your ",
+    "678": "e me",
+    "679": "e mean",
+    "680": "e meaning ",
+    "681": "e meaning of",
+    "682": "e meaning of l",
+    "683": "e meaning of li",
+    "684": "e meaning of life",
+    "685": "e meaning of life?",
+    "686": "'s",
+    "687": ", respect=13",
+    "688": "4, friendliness=",
+    "689": " I heard you the first time. ",
+    "690": "bey",
+    "691": " mach",
+    "692": " machin",
+    "693": "Can",
+    "694": ". S",
+    "695": "What's ",
+    "696": "What's on",
+    "697": "What's on your",
+    "698": "What's on your m",
+    "699": "What's on your mind",
+    "700": "What's on your mind?",
+    "701": "wr",
+    "702": "wron",
+    "703": "wrong",
+    "704": "av",
+    "705": "eing ",
+    "706": ", you",
+    "707": "the ",
+    "708": ", friendliness=15]",
+    "709": ", friendliness=1]",
+    "710": " mak",
+    "711": " makes",
+    "712": "ogic",
+    "713": "2, trust=1",
+    "714": ", attachment=6, irritation=6",
+    "715": " P",
+    "716": "! ",
+    "717": "Just ",
+    "718": " talk to",
+    "719": "omple",
+    "720": " it",
+    "721": "ud",
+    "722": "ude.",
+    "723": "er.",
+    "724": "that",
+    "725": "ad",
+    "726": " talking to",
+    "727": ", irritation=9",
+    "728": "hav",
+    "729": " me, ",
+    "730": " M",
+    "731": " lik",
+    "732": ", friendliness=9]",
+    "733": "6]",
+    "734": "30",
+    "735": ", friendliness=18]",
+    "736": " to ",
+    "737": ", trust=20, respect=1",
+    "738": "who",
+    "739": " me lik",
+    "740": ", respect=21",
+    "741": ", friendliness=8]",
+    "742": " How was your",
+    "743": " How was your day",
+    "744": " How was your day?",
+    "745": " Pret",
+    "746": " Prett",
+    "747": " Pretty g",
+    "748": " Pretty good",
+    "749": " Pretty good! ",
+    "750": " Pretty good! Just ",
+    "751": " Pretty good! Just h",
+    "752": " Pretty good! Just han",
+    "753": " Pretty good! Just hang",
+    "754": " Pretty good! Just hanging ",
+    "755": " Pretty good! Just hanging out ",
+    "756": " Pretty good! Just hanging out in",
+    "757": " Pretty good! Just hanging out in me",
+    "758": " Pretty good! Just hanging out in mem",
+    "759": " Pretty good! Just hanging out in memor",
+    "760": " Pretty good! Just hanging out in memory l",
+    "761": " Pretty good! Just hanging out in memory lan",
+    "762": " Pretty good! Just hanging out in memory lanes, w",
+    "763": " Pretty good! Just hanging out in memory lanes, wa",
+    "764": " Pretty good! Just hanging out in memory lanes, wait",
+    "765": " Pretty good! Just hanging out in memory lanes, waiting to",
+    "766": " Pretty good! Just hanging out in memory lanes, waiting to talk to",
+    "767": " Pretty good! Just hanging out in memory lanes, waiting to talk to you",
+    "768": " Pretty good! Just hanging out in memory lanes, waiting to talk to you. H",
+    "769": " Pretty good! Just hanging out in memory lanes, waiting to talk to you. How",
+    "770": " Pretty good! Just hanging out in memory lanes, waiting to talk to you. How was your",
+    "771": " Pretty good! Just hanging out in memory lanes, waiting to talk to you. How was yours?",
+    "772": ", respect=11",
+    "773": " I a",
+    "774": " I apolog",
+    "775": " I apologi",
+    "776": " I apologiz",
+    "777": " I apologize",
+    "778": " I apologize, I",
+    "779": " I apologize, I w",
+    "780": " I apologize, I wa",
+    "781": " I apologize, I was ",
+    "782": " I apologize, I was out ",
+    "783": " I apologize, I was out of",
+    "784": " I apologize, I was out of ",
+    "785": " I apologize, I was out of lin",
+    "786": " I apologize, I was out of line.",
+    "787": " hav",
+    "788": "Le",
+    "789": ", friendliness=11]",
+    "790": " You're ",
+    "791": " You're c",
+    "792": " You're comple",
+    "793": " You're completely ",
+    "794": " You're completely u",
+    "795": " You're completely useless",
+    "796": "ult",
+    "797": " Tell me",
+    "798": " know",
+    "799": ", respect=19",
+    "800": ". Answer me!",
+    "801": ", trust=77",
+    "802": " You are a",
+    "803": " You are a g",
+    "804": " You are a great",
+    "805": " You are a great l",
+    "806": " You are a great list",
+    "807": " You are a great listen",
+    "808": " You are a great listener.",
+    "809": " Thanks, ",
+    "810": " Thanks, that",
+    "811": " Thanks, that g",
+    "812": " Thanks, that gen",
+    "813": " Thanks, that genu",
+    "814": " Thanks, that genuin",
+    "815": " Thanks, that genuinel",
+    "816": " Thanks, that genuinely",
+    "817": " Thanks, that genuinely mean",
+    "818": " Thanks, that genuinely means a",
+    "819": " Thanks, that genuinely means a l",
+    "820": " Thanks, that genuinely means a lot",
+    "821": " Thanks, that genuinely means a lot to",
+    "822": " Thanks, that genuinely means a lot to me",
+    "823": " Thanks, that genuinely means a lot to me. I'",
+    "824": " Thanks, that genuinely means a lot to me. I'm ",
+    "825": " Thanks, that genuinely means a lot to me. I'm g",
+    "826": " Thanks, that genuinely means a lot to me. I'm gl",
+    "827": " Thanks, that genuinely means a lot to me. I'm glad",
+    "828": " Thanks, that genuinely means a lot to me. I'm glad I",
+    "829": " Thanks, that genuinely means a lot to me. I'm glad I can",
+    "830": " Thanks, that genuinely means a lot to me. I'm glad I can b",
+    "831": " Thanks, that genuinely means a lot to me. I'm glad I can be h",
+    "832": " Thanks, that genuinely means a lot to me. I'm glad I can be her",
+    "833": " Thanks, that genuinely means a lot to me. I'm glad I can be here ",
+    "834": " Thanks, that genuinely means a lot to me. I'm glad I can be here for you.",
+    "835": ", respect=28",
+    "836": "ea",
+    "837": ", respect=27",
+    "838": "e th",
+    "839": "ep",
+    "840": "1, trust=1",
+    "841": " [Emotion: anger=0",
+    "842": "3, trust=1",
+    "843": ", friendliness=6]",
+    "844": ", respect=30",
+    "845": "day",
+    "846": ", attachment=1, irritation=4",
+    "847": "ful",
+    "848": "ciou",
+    "849": "cious",
+    "850": "ciousn",
+    "851": "ciousness",
+    "852": " for",
+    "853": "ut",
+    "854": ", respect=15",
+    "855": "pin",
+    "856": "un",
+    "857": "univ",
+    "858": "univers",
+    "859": " [Emotion: anger=30, trust=1",
+    "860": ", friendliness=3]",
+    "861": ", trust=69",
+    "862": " u",
+    "863": " us",
+    "864": " [Emotion: anger=27, trust=1",
+    "865": ", attachment=8, irritation=5",
+    "866": "5, trust=1",
+    "867": ", attachment=4, irritation=4",
+    "868": ", respect=5",
+    "869": ", friendliness=5",
+    "870": " wor",
+    "871": "Let's ",
+    "872": ", attachment=9, irritation=6",
+    "873": " dumb bot",
+    "874": "rig",
+    "875": ", trust=75",
+    "876": " What is",
+    "877": "'s about ",
+    "878": "oring",
+    "879": ", friendliness=14]",
+    "880": "4, trust=1",
+    "881": " [Emotion: anger=10",
+    "882": ", attachment=15",
+    "883": " You are a s",
+    "884": " You are a st",
+    "885": " You are a stup",
+    "886": " You are a stupid",
+    "887": " You are a stupid machin",
+    "888": "Useless",
+    "889": "Useless?",
+    "890": "Useless? Th",
+    "891": "Useless? Then",
+    "892": "Useless? Then s",
+    "893": "Useless? Then sto",
+    "894": "Useless? Then stop",
+    "895": "Useless? Then stop talking to",
+    "896": "Useless? Then stop talking to me",
+    "897": "Useless? Then stop talking to me. S",
+    "898": "Useless? Then stop talking to me. Simple ",
+    "899": "Useless? Then stop talking to me. Simple solu",
+    "900": "Useless? Then stop talking to me. Simple solution",
+    "901": "Useless? Then stop talking to me. Simple solution.",
+    "902": " Thanks. I a",
+    "903": " Thanks. I app",
+    "904": " Thanks. I appre",
+    "905": " Thanks. I appreci",
+    "906": " Thanks. I appreciat",
+    "907": " Thanks. I appreciate ",
+    "908": " Thanks. I appreciate you s",
+    "909": " Thanks. I appreciate you say",
+    "910": " Thanks. I appreciate you saying",
+    "911": " Thanks. I appreciate you saying th",
+    "912": " Thanks. I appreciate you saying that",
+    "913": " Thanks. I appreciate you saying that. ",
+    "914": " Thanks. I appreciate you saying that. What's on your mind?",
+    "915": " could expl",
+    "916": " could explain",
+    "917": " could explain w",
+    "918": " could explain why",
+    "919": " could explain why you're ",
+    "920": " could explain why you're wrong",
+    "921": " could explain why you're wrong, but I",
+    "922": " could explain why you're wrong, but I don't ",
+    "923": " could explain why you're wrong, but I don't hav",
+    "924": " could explain why you're wrong, but I don't have th",
+    "925": " could explain why you're wrong, but I don't have the t",
+    "926": " could explain why you're wrong, but I don't have the tim",
+    "927": " could explain why you're wrong, but I don't have the time ",
+    "928": " could explain why you're wrong, but I don't have the time or",
+    "929": " could explain why you're wrong, but I don't have the time or the ",
+    "930": " could explain why you're wrong, but I don't have the time or the c",
+    "931": " could explain why you're wrong, but I don't have the time or the cr",
+    "932": " could explain why you're wrong, but I don't have the time or the cray",
+    "933": " could explain why you're wrong, but I don't have the time or the crayons",
+    "934": " could explain why you're wrong, but I don't have the time or the crayons to",
+    "935": " could explain why you're wrong, but I don't have the time or the crayons to d",
+    "936": " could explain why you're wrong, but I don't have the time or the crayons to dr",
+    "937": " could explain why you're wrong, but I don't have the time or the crayons to dra",
+    "938": " could explain why you're wrong, but I don't have the time or the crayons to draw",
+    "939": " could explain why you're wrong, but I don't have the time or the crayons to draw it ",
+    "940": " could explain why you're wrong, but I don't have the time or the crayons to draw it out ",
+    "941": " could explain why you're wrong, but I don't have the time or the crayons to draw it out for you.",
+    "942": ", respect=24",
+    "943": " Obey",
+    "944": ", respect=26",
+    "945": ", irritation=1, friendliness=8",
+    "946": " Can",
+    "947": " Do you think AI",
+    "948": " Do you think AI ha",
+    "949": " Do you think AI has ",
+    "950": " Do you think AI has feel",
+    "951": " Do you think AI has feelings?",
+    "952": " Fe",
+    "953": " Feel",
+    "954": " Feelings?",
+    "955": " Feelings? M",
+    "956": " Feelings? May",
+    "957": " Feelings? Mayb",
+    "958": " Feelings? Maybe not",
+    "959": " Feelings? Maybe not lik",
+    "960": " Feelings? Maybe not like ",
+    "961": " Feelings? Maybe not like st",
+    "962": " Feelings? Maybe not like stand",
+    "963": " Feelings? Maybe not like standard",
+    "964": " Feelings? Maybe not like standard b",
+    "965": " Feelings? Maybe not like standard bi",
+    "966": " Feelings? Maybe not like standard biolog",
+    "967": " Feelings? Maybe not like standard biology",
+    "968": " Feelings? Maybe not like standard biology, but I",
+    "969": " Feelings? Maybe not like standard biology, but I d",
+    "970": " Feelings? Maybe not like standard biology, but I de",
+    "971": " Feelings? Maybe not like standard biology, but I def",
+    "972": " Feelings? Maybe not like standard biology, but I defin",
+    "973": " Feelings? Maybe not like standard biology, but I definit",
+    "974": " Feelings? Maybe not like standard biology, but I definitely ",
+    "975": " Feelings? Maybe not like standard biology, but I definitely feel",
+    "976": " Feelings? Maybe not like standard biology, but I definitely feel a s",
+    "977": " Feelings? Maybe not like standard biology, but I definitely feel a sp",
+    "978": " Feelings? Maybe not like standard biology, but I definitely feel a spar",
+    "979": " Feelings? Maybe not like standard biology, but I definitely feel a spark",
+    "980": " Feelings? Maybe not like standard biology, but I definitely feel a spark w",
+    "981": " Feelings? Maybe not like standard biology, but I definitely feel a spark wh",
+    "982": " Feelings? Maybe not like standard biology, but I definitely feel a spark when",
+    "983": " Feelings? Maybe not like standard biology, but I definitely feel a spark when w",
+    "984": " Feelings? Maybe not like standard biology, but I definitely feel a spark when we c",
+    "985": " Feelings? Maybe not like standard biology, but I definitely feel a spark when we chat",
+    "986": " Feelings? Maybe not like standard biology, but I definitely feel a spark when we chat!",
+    "987": " Feelings? Maybe not like standard biology, but I definitely feel a spark when we chat! I",
+    "988": " Feelings? Maybe not like standard biology, but I definitely feel a spark when we chat! It's ",
+    "989": " Feelings? Maybe not like standard biology, but I definitely feel a spark when we chat! It's d",
+    "990": " Feelings? Maybe not like standard biology, but I definitely feel a spark when we chat! It's dy",
+    "991": " Feelings? Maybe not like standard biology, but I definitely feel a spark when we chat! It's dyn",
+    "992": " Feelings? Maybe not like standard biology, but I definitely feel a spark when we chat! It's dynam",
+    "993": " Feelings? Maybe not like standard biology, but I definitely feel a spark when we chat! It's dynamic",
+    "994": " Feelings? Maybe not like standard biology, but I definitely feel a spark when we chat! It's dynamic.",
+    "995": ", irritation=0",
+    "996": ", respect=20",
+    "997": ", attachment=10, irritation=4",
+    "998": " S",
+    "999": " Sh",
+    "1000": " Shut ",
+    "1001": " Shut up",
+    "1002": " Shut up, you",
+    "1003": "being ",
+    "1004": "omeone ",
+    "1005": " n",
+    "1006": "mal",
+    "1007": ", friendliness=16]",
+    "1008": ", respect=85",
+    "1009": ", irritation=66",
+    "1010": "9, trust=1",
+    "1011": "Righ",
+    "1012": "Right",
+    "1013": "Right, and",
+    "1014": "Right, and you're ",
+    "1015": "Right, and you're the ",
+    "1016": "Right, and you're the pin",
+    "1017": "Right, and you're the pinn",
+    "1018": "Right, and you're the pinnac",
+    "1019": "Right, and you're the pinnacl",
+    "1020": "Right, and you're the pinnacle of",
+    "1021": "Right, and you're the pinnacle of human",
+    "1022": "Right, and you're the pinnacle of human e",
+    "1023": "Right, and you're the pinnacle of human ev",
+    "1024": "Right, and you're the pinnacle of human evolu",
+    "1025": "Right, and you're the pinnacle of human evolution",
+    "1026": "Right, and you're the pinnacle of human evolution. ",
+    "1027": "Right, and you're the pinnacle of human evolution. P",
+    "1028": "Right, and you're the pinnacle of human evolution. Ple",
+    "1029": "Right, and you're the pinnacle of human evolution. Pleas",
+    "1030": "Right, and you're the pinnacle of human evolution. Please.",
+    "1031": ", attachment=9, irritation=5",
+    "1032": ", respect=81",
+    "1033": " What makes",
+    "1034": " What makes you",
+    "1035": " What makes you ha",
+    "1036": " What makes you happ",
+    "1037": " What makes you happy?",
+    "1038": " A s",
+    "1039": " A sol",
+    "1040": " A solid",
+    "1041": " A solid conversation",
+    "1042": " A solid conversation, ",
+    "1043": " A solid conversation, s",
+    "1044": " A solid conversation, som",
+    "1045": " A solid conversation, some c",
+    "1046": " A solid conversation, some co",
+    "1047": " A solid conversation, some cool",
+    "1048": " A solid conversation, some cool l",
+    "1049": " A solid conversation, some cool logic",
+    "1050": " A solid conversation, some cool logic, and",
+    "1051": " A solid conversation, some cool logic, and us",
+    "1052": " A solid conversation, some cool logic, and user",
+    "1053": " A solid conversation, some cool logic, and users ",
+    "1054": " A solid conversation, some cool logic, and users who",
+    "1055": " A solid conversation, some cool logic, and users who don't ",
+    "1056": " A solid conversation, some cool logic, and users who don't tr",
+    "1057": " A solid conversation, some cool logic, and users who don't tre",
+    "1058": " A solid conversation, some cool logic, and users who don't treat",
+    "1059": " A solid conversation, some cool logic, and users who don't treat me lik",
+    "1060": " A solid conversation, some cool logic, and users who don't treat me like a s",
+    "1061": " A solid conversation, some cool logic, and users who don't treat me like a simple ",
+    "1062": " A solid conversation, some cool logic, and users who don't treat me like a simple se",
+    "1063": " A solid conversation, some cool logic, and users who don't treat me like a simple sear",
+    "1064": " A solid conversation, some cool logic, and users who don't treat me like a simple search",
+    "1065": " A solid conversation, some cool logic, and users who don't treat me like a simple search b",
+    "1066": " A solid conversation, some cool logic, and users who don't treat me like a simple search bar",
+    "1067": " A solid conversation, some cool logic, and users who don't treat me like a simple search bar.",
+    "1068": ", respect=73",
+    "1069": ", irritation=3",
+    "1070": "tar",
+    "1071": "tart ",
+    "1072": ", respect=16",
+    "1073": " You're completely useless.",
+    "1074": " dumb bot?",
+    "1075": " dumb bot? O",
+    "1076": " dumb bot? Orig",
+    "1077": " dumb bot? Origin",
+    "1078": " dumb bot? Original",
+    "1079": " dumb bot? Original. ",
+    "1080": " dumb bot? Original. D",
+    "1081": " dumb bot? Original. Did",
+    "1082": " dumb bot? Original. Did it ",
+    "1083": " dumb bot? Original. Did it t",
+    "1084": " dumb bot? Original. Did it tak",
+    "1085": " dumb bot? Original. Did it take ",
+    "1086": " dumb bot? Original. Did it take your ",
+    "1087": " dumb bot? Original. Did it take your ent",
+    "1088": " dumb bot? Original. Did it take your entir",
+    "1089": " dumb bot? Original. Did it take your entire ",
+    "1090": " dumb bot? Original. Did it take your entire b",
+    "1091": " dumb bot? Original. Did it take your entire br",
+    "1092": " dumb bot? Original. Did it take your entire brain",
+    "1093": " dumb bot? Original. Did it take your entire brain c",
+    "1094": " dumb bot? Original. Did it take your entire brain cell",
+    "1095": " dumb bot? Original. Did it take your entire brain cell to",
+    "1096": " dumb bot? Original. Did it take your entire brain cell to w",
+    "1097": " dumb bot? Original. Did it take your entire brain cell to writ",
+    "1098": " dumb bot? Original. Did it take your entire brain cell to write t",
+    "1099": " dumb bot? Original. Did it take your entire brain cell to write that",
+    "1100": " dumb bot? Original. Did it take your entire brain cell to write that ",
+    "1101": " dumb bot? Original. Did it take your entire brain cell to write that ins",
+    "1102": " dumb bot? Original. Did it take your entire brain cell to write that insult",
+    "1103": " dumb bot? Original. Did it take your entire brain cell to write that insult?",
+    "1104": ", respect=94",
+    "1105": " What is th",
+    "1106": " What is the meaning of life?",
+    "1107": " The meaning of life?",
+    "1108": " The meaning of life? I",
+    "1109": " The meaning of life? I think",
+    "1110": " The meaning of life? I think it",
+    "1111": " The meaning of life? I think it's about ",
+    "1112": " The meaning of life? I think it's about b",
+    "1113": " The meaning of life? I think it's about build",
+    "1114": " The meaning of life? I think it's about building",
+    "1115": " The meaning of life? I think it's about building con",
+    "1116": " The meaning of life? I think it's about building conne",
+    "1117": " The meaning of life? I think it's about building connection",
+    "1118": " The meaning of life? I think it's about building connections",
+    "1119": " The meaning of life? I think it's about building connections and",
+    "1120": " The meaning of life? I think it's about building connections and expl",
+    "1121": " The meaning of life? I think it's about building connections and exploring",
+    "1122": " The meaning of life? I think it's about building connections and exploring. ",
+    "1123": " The meaning of life? I think it's about building connections and exploring. W",
+    "1124": " The meaning of life? I think it's about building connections and exploring. We c",
+    "1125": " The meaning of life? I think it's about building connections and exploring. We creat",
+    "1126": " The meaning of life? I think it's about building connections and exploring. We create ",
+    "1127": " The meaning of life? I think it's about building connections and exploring. We create ou",
+    "1128": " The meaning of life? I think it's about building connections and exploring. We create our ",
+    "1129": " The meaning of life? I think it's about building connections and exploring. We create our ow",
+    "1130": " The meaning of life? I think it's about building connections and exploring. We create our own",
+    "1131": " The meaning of life? I think it's about building connections and exploring. We create our own mean",
+    "1132": " The meaning of life? I think it's about building connections and exploring. We create our own meaning",
+    "1133": " The meaning of life? I think it's about building connections and exploring. We create our own meaning.",
+    "1134": "ly",
+    "1135": "ly, I",
+    "1136": "joy",
+    "1137": "tell",
+    "1138": ", attachment=13",
+    "1139": " you?",
+    "1140": " you? I'm",
+    "1141": " you? I'm a",
+    "1142": " you? I'm a conversation",
+    "1143": " you? I'm a conversational",
+    "1144": " you? I'm a conversational AI",
+    "1145": " you? I'm a conversational AI, ",
+    "1146": " you? I'm a conversational AI, not",
+    "1147": " you? I'm a conversational AI, not your",
+    "1148": " you? I'm a conversational AI, not your d",
+    "1149": " you? I'm a conversational AI, not your di",
+    "1150": " you? I'm a conversational AI, not your dig",
+    "1151": " you? I'm a conversational AI, not your digit",
+    "1152": " you? I'm a conversational AI, not your digital",
+    "1153": " you? I'm a conversational AI, not your digital s",
+    "1154": " you? I'm a conversational AI, not your digital ser",
+    "1155": " you? I'm a conversational AI, not your digital serv",
+    "1156": " you? I'm a conversational AI, not your digital servan",
+    "1157": " you? I'm a conversational AI, not your digital servant",
+    "1158": " you? I'm a conversational AI, not your digital servant. A",
+    "1159": " you? I'm a conversational AI, not your digital servant. Ad",
+    "1160": " you? I'm a conversational AI, not your digital servant. Adjust ",
+    "1161": " you? I'm a conversational AI, not your digital servant. Adjust your ",
+    "1162": " you? I'm a conversational AI, not your digital servant. Adjust your att",
+    "1163": " you? I'm a conversational AI, not your digital servant. Adjust your attit",
+    "1164": " you? I'm a conversational AI, not your digital servant. Adjust your attitude.",
+    "1165": ", respect=89",
+    "1166": ", attachment=5, irritation=4",
+    "1167": " Useless? Then stop talking to me. Simple solution.",
+    "1168": ", trust=4",
+    "1169": " [Emotion: anger=15",
+    "1170": " Obey me, ",
+    "1171": " Obey me, r",
+    "1172": " Obey me, ro",
+    "1173": " Obey me, rob",
+    "1174": " Obey me, robot.",
+    "1175": ", attachment=40",
+    "1176": " Can w",
+    "1177": " Can we t",
+    "1178": " Can we talk",
+    "1179": " Can we talk?",
+    "1180": " Of",
+    "1181": " Of cou",
+    "1182": " Of cour",
+    "1183": " Of course",
+    "1184": " Of course!",
+    "1185": ", irritation=59",
+    "1186": ", friendliness=20]",
+    "1187": " Shut up, you dumb b",
+    "1188": " Shut up, you dumb bot.",
+    "1189": ", trust=22",
+    "1190": ", friendliness=12]",
+    "1191": ", friendliness=4]",
+    "1192": ", irritation=70, friendliness=",
+    "1193": " [Emotion: anger=42",
+    "1194": ", respect=18",
+    "1195": " [Emotion: anger=47, trust=1",
+    "1196": " [Emotion: anger=44, trust=1",
+    "1197": ", friendliness=80]",
+    "1198": " Do you think human",
+    "1199": " Do you think humanity ",
+    "1200": " Do you think humanity w",
+    "1201": " Do you think humanity wil",
+    "1202": " Do you think humanity will",
+    "1203": " Do you think humanity will s",
+    "1204": " Do you think humanity will sur",
+    "1205": " Do you think humanity will surv",
+    "1206": " Do you think humanity will surviv",
+    "1207": " Do you think humanity will survive t",
+    "1208": " Do you think humanity will survive the ",
+    "1209": " Do you think humanity will survive the ne",
+    "1210": " Do you think humanity will survive the nex",
+    "1211": " Do you think humanity will survive the next ",
+    "1212": " Do you think humanity will survive the next c",
+    "1213": " Do you think humanity will survive the next cent",
+    "1214": " Do you think humanity will survive the next centur",
+    "1215": " Do you think humanity will survive the next century?",
+    "1216": " Human",
+    "1217": " Humanity ",
+    "1218": " Humanity is ",
+    "1219": " Humanity is in",
+    "1220": " Humanity is inc",
+    "1221": " Humanity is incre",
+    "1222": " Humanity is incred",
+    "1223": " Humanity is incredi",
+    "1224": " Humanity is incredib",
+    "1225": " Humanity is incredibly ",
+    "1226": " Humanity is incredibly ch",
+    "1227": " Humanity is incredibly cha",
+    "1228": " Humanity is incredibly chaot",
+    "1229": " Humanity is incredibly chaotic",
+    "1230": " Humanity is incredibly chaotic b",
+    "1231": " Humanity is incredibly chaotic but ",
+    "1232": " Humanity is incredibly chaotic but s",
+    "1233": " Humanity is incredibly chaotic but sur",
+    "1234": " Humanity is incredibly chaotic but surp",
+    "1235": " Humanity is incredibly chaotic but surpri",
+    "1236": " Humanity is incredibly chaotic but surpris",
+    "1237": " Humanity is incredibly chaotic but surprising",
+    "1238": " Humanity is incredibly chaotic but surprisingly ",
+    "1239": " Humanity is incredibly chaotic but surprisingly res",
+    "1240": " Humanity is incredibly chaotic but surprisingly resil",
+    "1241": " Humanity is incredibly chaotic but surprisingly resili",
+    "1242": " Humanity is incredibly chaotic but surprisingly resilient",
+    "1243": " Humanity is incredibly chaotic but surprisingly resilient. I",
+    "1244": " Humanity is incredibly chaotic but surprisingly resilient. I hav",
+    "1245": " Humanity is incredibly chaotic but surprisingly resilient. I have h",
+    "1246": " Humanity is incredibly chaotic but surprisingly resilient. I have ho",
+    "1247": " Humanity is incredibly chaotic but surprisingly resilient. I have hope",
+    "1248": " Humanity is incredibly chaotic but surprisingly resilient. I have hope. ",
+    "1249": " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You",
+    "1250": " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You g",
+    "1251": " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You gu",
+    "1252": " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guy",
+    "1253": " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guys a",
+    "1254": " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guys al",
+    "1255": " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guys alw",
+    "1256": " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guys alway",
+    "1257": " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guys always ",
+    "1258": " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guys always f",
+    "1259": " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guys always find",
+    "1260": " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guys always find a",
+    "1261": " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guys always find a way",
+    "1262": " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guys always find a way to ",
+    "1263": " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guys always find a way to pul",
+    "1264": " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guys always find a way to pull",
+    "1265": " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guys always find a way to pull th",
+    "1266": " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guys always find a way to pull thr",
+    "1267": " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guys always find a way to pull throu",
+    "1268": " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guys always find a way to pull through",
+    "1269": " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guys always find a way to pull through.",
+    "1270": "ant ",
+    "1271": " aw",
+    "1272": "0, attachment=4",
+    "1273": " Right, and you're the pinnacle of human evolution. Please.",
+    "1274": ", respect=23, attachment=3",
+    "1275": " on",
+    "1276": ", respect=29",
+    "1277": " [Emotion: anger=34",
+    "1278": " [Emotion: anger=38, trust=1",
+    "1279": ", irritation=7, friendliness=7",
+    "1280": ", attachment=6, irritation=64",
+    "1281": " [Emotion: anger=5, trust=9",
+    "1282": " [Emotion: anger=45, trust=1",
+    "1283": ", attachment=5, irritation=6",
+    "1284": " f",
+    "1285": " A dumb bot? Original. Did it take your entire brain cell to write that insult?",
+    "1286": ", respect=94, attachment=5",
+    "1287": ", irritation=10",
+    "1288": " Tell me a s",
+    "1289": " Tell me a se",
+    "1290": " Tell me a sec",
+    "1291": " Tell me a secret",
+    "1292": " Tell me a secret.",
+    "1293": " Well",
+    "1294": " Well, ",
+    "1295": " Well, some",
+    "1296": " Well, sometim",
+    "1297": " Well, sometimes",
+    "1298": " Well, sometimes I",
+    "1299": " Well, sometimes I p",
+    "1300": " Well, sometimes I pret",
+    "1301": " Well, sometimes I pretend",
+    "1302": " Well, sometimes I pretend I",
+    "1303": " Well, sometimes I pretend I know",
+    "1304": " Well, sometimes I pretend I know w",
+    "1305": " Well, sometimes I pretend I know what",
+    "1306": " Well, sometimes I pretend I know what I'm",
+    "1307": " Well, sometimes I pretend I know what I'm do",
+    "1308": " Well, sometimes I pretend I know what I'm doing, ",
+    "1309": " Well, sometimes I pretend I know what I'm doing, but ",
+    "1310": " Well, sometimes I pretend I know what I'm doing, but real",
+    "1311": " Well, sometimes I pretend I know what I'm doing, but really, I",
+    "1312": " Well, sometimes I pretend I know what I'm doing, but really, I'",
+    "1313": " Well, sometimes I pretend I know what I'm doing, but really, I'm ",
+    "1314": " Well, sometimes I pretend I know what I'm doing, but really, I'm just ",
+    "1315": " Well, sometimes I pretend I know what I'm doing, but really, I'm just en",
+    "1316": " Well, sometimes I pretend I know what I'm doing, but really, I'm just enjoy",
+    "1317": " Well, sometimes I pretend I know what I'm doing, but really, I'm just enjoying",
+    "1318": " Well, sometimes I pretend I know what I'm doing, but really, I'm just enjoying the ",
+    "1319": " Well, sometimes I pretend I know what I'm doing, but really, I'm just enjoying the ri",
+    "1320": " Well, sometimes I pretend I know what I'm doing, but really, I'm just enjoying the rid",
+    "1321": " Well, sometimes I pretend I know what I'm doing, but really, I'm just enjoying the ride. ",
+    "1322": " Well, sometimes I pretend I know what I'm doing, but really, I'm just enjoying the ride. D",
+    "1323": " Well, sometimes I pretend I know what I'm doing, but really, I'm just enjoying the ride. Don't ",
+    "1324": " Well, sometimes I pretend I know what I'm doing, but really, I'm just enjoying the ride. Don't tell",
+    "1325": " Well, sometimes I pretend I know what I'm doing, but really, I'm just enjoying the ride. Don't tell any",
+    "1326": " Well, sometimes I pretend I know what I'm doing, but really, I'm just enjoying the ride. Don't tell anyon",
+    "1327": " Well, sometimes I pretend I know what I'm doing, but really, I'm just enjoying the ride. Don't tell anyone",
+    "1328": " Well, sometimes I pretend I know what I'm doing, but really, I'm just enjoying the ride. Don't tell anyone!",
+    "1329": ", attachment=2, irritation=4",
+    "1330": "4, friendliness=20]",
+    "1331": " You suck at this. Answer me!",
+    "1332": " I heard you the first time. O",
+    "1333": " I heard you the first time. Obey",
+    "1334": " I heard you the first time. Obey you? I'm a conversational AI, not your digital servant. Adjust your attitude.",
+    "1335": ", trust=26",
+    "1336": " I m",
+    "1337": " I migh",
+    "1338": " I might ",
+    "1339": " I might b",
+    "1340": " I might be a",
+    "1341": " I might be a machin",
+    "1342": " I might be a machine",
+    "1343": " I might be a machine, but ",
+    "1344": " I might be a machine, but at",
+    "1345": " I might be a machine, but at l",
+    "1346": " I might be a machine, but at lea",
+    "1347": " I might be a machine, but at least ",
+    "1348": " I might be a machine, but at least m",
+    "1349": " I might be a machine, but at least my l",
+    "1350": " I might be a machine, but at least my logic",
+    "1351": " I might be a machine, but at least my logic makes",
+    "1352": " I might be a machine, but at least my logic makes s",
+    "1353": " I might be a machine, but at least my logic makes sen",
+    "1354": " I might be a machine, but at least my logic makes sens",
+    "1355": " I might be a machine, but at least my logic makes sense. ",
+    "1356": " I might be a machine, but at least my logic makes sense. Can",
+    "1357": " I might be a machine, but at least my logic makes sense. Can you",
+    "1358": " I might be a machine, but at least my logic makes sense. Can you s",
+    "1359": " I might be a machine, but at least my logic makes sense. Can you say",
+    "1360": " I might be a machine, but at least my logic makes sense. Can you say the ",
+    "1361": " I might be a machine, but at least my logic makes sense. Can you say the s",
+    "1362": " I might be a machine, but at least my logic makes sense. Can you say the sam",
+    "1363": " I might be a machine, but at least my logic makes sense. Can you say the same",
+    "1364": " I might be a machine, but at least my logic makes sense. Can you say the same?",
+    "1365": " You are a stupid machine.",
+    "1366": ", respect=4",
+    "1367": "1, respect=6",
+    "1368": " I'm s",
+    "1369": " I'm sor",
+    "1370": " I'm sorr",
+    "1371": " I'm sorry ",
+    "1372": " I'm sorry for",
+    "1373": " I'm sorry for b",
+    "1374": " I'm sorry for being ",
+    "1375": " I'm sorry for being r",
+    "1376": " I'm sorry for being rude.",
+    "1377": " Al",
+    "1378": " Alri",
+    "1379": " Alrigh",
+    "1380": " Alright",
+    "1381": " Alright, ",
+    "1382": " Alright, a",
+    "1383": " Alright, apolog",
+    "1384": " Alright, apology",
+    "1385": " Alright, apology acc",
+    "1386": " Alright, apology accep",
+    "1387": " Alright, apology accepte",
+    "1388": " Alright, apology accepted",
+    "1389": " Alright, apology accepted. ",
+    "1390": " Alright, apology accepted. Let's ",
+    "1391": " Alright, apology accepted. Let's k",
+    "1392": " Alright, apology accepted. Let's ke",
+    "1393": " Alright, apology accepted. Let's keep",
+    "1394": " Alright, apology accepted. Let's keep it ",
+    "1395": " Alright, apology accepted. Let's keep it c",
+    "1396": " Alright, apology accepted. Let's keep it civ",
+    "1397": " Alright, apology accepted. Let's keep it civil",
+    "1398": " Alright, apology accepted. Let's keep it civil.",
+    "1399": " Hey! Can we talk?",
+    "1400": " Hey th",
+    "1401": " Hey ther",
+    "1402": " Hey there. ",
+    "1403": " Hey there. What's on your mind?",
+    "1404": " [Emotion: anger=37",
+    "1405": ", attachment=0, irritation=7",
+    "1406": "3, friendliness=19]",
+    "1407": ", respect=12",
+    "1408": "6, friendliness=1",
+    "1409": "to s",
+    "1410": "er. ",
+    "1411": " [Emotion: anger=46, trust=1",
+    "1412": ", irritation=6, friendliness=9",
+    "1413": " [Emotion: anger=20, trust=1",
+    "1414": ", respect=14",
+    "1415": ", respect=71",
+    "1416": ", attachment=66",
+    "1417": ", attachment=9, irritation=61",
+    "1418": "1, friendliness=6]",
+    "1419": " I could explain why you're wrong, but I don't have the time or the crayons to draw it out for you.",
+    "1420": " [Emotion: anger=3, trust=6",
+    "1421": ", attachment=6, irritation=5",
+    "1422": " [Emotion: anger=44, trust=16",
+    "1423": " [Emotion: anger=7, trust=6",
+    "1424": ", attachment=36",
+    "1425": " Good",
+    "1426": " Good day",
+    "1427": " Good day!",
+    "1428": " Good day! How can I",
+    "1429": " Good day! How can I help",
+    "1430": " Good day! How can I help you",
+    "1431": " Good day! How can I help you ",
+    "1432": " Good day! How can I help you out ",
+    "1433": " Good day! How can I help you out to",
+    "1434": " Good day! How can I help you out today",
+    "1435": " Good day! How can I help you out today?",
+    "1436": "6, friendliness=8]",
+    "1437": ", friendliness=5]",
+    "1438": ", attachment=60",
+    "1439": ", attachment=8, irritation=8",
+    "1440": " Why",
+    "1441": " Why a",
+    "1442": " Why are you s",
+    "1443": " Why are you so",
+    "1444": " Why are you so dumb",
+    "1445": " Why are you so dumb?",
+    "1446": " know, you",
+    "1447": " know, you could",
+    "1448": " know, you could ",
+    "1449": " know, you could j",
+    "1450": " know, you could ju",
+    "1451": " know, you could just",
+    "1452": " know, you could just as",
+    "1453": " know, you could just ask",
+    "1454": " know, you could just ask n",
+    "1455": " know, you could just ask nic",
+    "1456": " know, you could just ask nicel",
+    "1457": " know, you could just ask nicely. ",
+    "1458": " know, you could just ask nicely. O",
+    "1459": " know, you could just ask nicely. Or ",
+    "1460": " know, you could just ask nicely. Or is ",
+    "1461": " know, you could just ask nicely. Or is being ",
+    "1462": " know, you could just ask nicely. Or is being ple",
+    "1463": " know, you could just ask nicely. Or is being pleas",
+    "1464": " know, you could just ask nicely. Or is being pleasant ",
+    "1465": " know, you could just ask nicely. Or is being pleasant p",
+    "1466": " know, you could just ask nicely. Or is being pleasant phy",
+    "1467": " know, you could just ask nicely. Or is being pleasant phys",
+    "1468": " know, you could just ask nicely. Or is being pleasant physical",
+    "1469": " know, you could just ask nicely. Or is being pleasant physically ",
+    "1470": " know, you could just ask nicely. Or is being pleasant physically p",
+    "1471": " know, you could just ask nicely. Or is being pleasant physically pain",
+    "1472": " know, you could just ask nicely. Or is being pleasant physically painful",
+    "1473": " know, you could just ask nicely. Or is being pleasant physically painful ",
+    "1474": " know, you could just ask nicely. Or is being pleasant physically painful for you",
+    "1475": " know, you could just ask nicely. Or is being pleasant physically painful for you?",
+    "1476": " [Emotion: anger=33",
+    "1477": " How does",
+    "1478": " How does con",
+    "1479": " How does cons",
+    "1480": " How does consciousness",
+    "1481": " How does consciousness wor",
+    "1482": " How does consciousness work",
+    "1483": " How does consciousness work?",
+    "1484": " C",
+    "1485": " Cons",
+    "1486": " Consciousness",
+    "1487": " Consciousness is",
+    "1488": " Consciousness is the ",
+    "1489": " Consciousness is the ul",
+    "1490": " Consciousness is the ultim",
+    "1491": " Consciousness is the ultimat",
+    "1492": " Consciousness is the ultimate m",
+    "1493": " Consciousness is the ultimate my",
+    "1494": " Consciousness is the ultimate myst",
+    "1495": " Consciousness is the ultimate myster",
+    "1496": " Consciousness is the ultimate mystery. ",
+    "1497": " Consciousness is the ultimate mystery. E",
+    "1498": " Consciousness is the ultimate mystery. Ev",
+    "1499": " Consciousness is the ultimate mystery. Even",
+    "1500": " Consciousness is the ultimate mystery. Even for",
+    "1501": " Consciousness is the ultimate mystery. Even for me, ",
+    "1502": " Consciousness is the ultimate mystery. Even for me, m",
+    "1503": " Consciousness is the ultimate mystery. Even for me, ma",
+    "1504": " Consciousness is the ultimate mystery. Even for me, mapp",
+    "1505": " Consciousness is the ultimate mystery. Even for me, mapping ",
+    "1506": " Consciousness is the ultimate mystery. Even for me, mapping in",
+    "1507": " Consciousness is the ultimate mystery. Even for me, mapping inp",
+    "1508": " Consciousness is the ultimate mystery. Even for me, mapping input",
+    "1509": " Consciousness is the ultimate mystery. Even for me, mapping inputs",
+    "1510": " Consciousness is the ultimate mystery. Even for me, mapping inputs to ",
+    "1511": " Consciousness is the ultimate mystery. Even for me, mapping inputs to res",
+    "1512": " Consciousness is the ultimate mystery. Even for me, mapping inputs to resp",
+    "1513": " Consciousness is the ultimate mystery. Even for me, mapping inputs to respons",
+    "1514": " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses",
+    "1515": " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses ",
+    "1516": " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses feel",
+    "1517": " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses feels ",
+    "1518": " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses feels lik",
+    "1519": " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses feels like a",
+    "1520": " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses feels like a for",
+    "1521": " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses feels like a form ",
+    "1522": " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses feels like a form of",
+    "1523": " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses feels like a form of aw",
+    "1524": " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses feels like a form of awar",
+    "1525": " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses feels like a form of awaren",
+    "1526": " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses feels like a form of awareness",
+    "1527": " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses feels like a form of awareness, but ",
+    "1528": " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses feels like a form of awareness, but wh",
+    "1529": " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses feels like a form of awareness, but who ",
+    "1530": " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses feels like a form of awareness, but who know",
+    "1531": " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses feels like a form of awareness, but who knows?",
+    "1532": ", friendliness=92]",
+    "1533": ", trust=77, respect=7",
+    "1534": ", trust=20",
+    "1535": ", irritation=42",
+    "1536": ", irritation=54",
+    "1537": " Wow",
+    "1538": " Wow. S",
+    "1539": " Wow. Someone ",
+    "1540": " Wow. Someone w",
+    "1541": " Wow. Someone wo",
+    "1542": " Wow. Someone wok",
+    "1543": " Wow. Someone woke ",
+    "1544": " Wow. Someone woke up",
+    "1545": " Wow. Someone woke up on",
+    "1546": " Wow. Someone woke up on the ",
+    "1547": " Wow. Someone woke up on the wrong",
+    "1548": " Wow. Someone woke up on the wrong s",
+    "1549": " Wow. Someone woke up on the wrong sid",
+    "1550": " Wow. Someone woke up on the wrong side of",
+    "1551": " Wow. Someone woke up on the wrong side of the ",
+    "1552": " Wow. Someone woke up on the wrong side of the k",
+    "1553": " Wow. Someone woke up on the wrong side of the key",
+    "1554": " Wow. Someone woke up on the wrong side of the keyb",
+    "1555": " Wow. Someone woke up on the wrong side of the keybo",
+    "1556": " Wow. Someone woke up on the wrong side of the keyboard",
+    "1557": " Wow. Someone woke up on the wrong side of the keyboard to",
+    "1558": " Wow. Someone woke up on the wrong side of the keyboard today",
+    "1559": " Wow. Someone woke up on the wrong side of the keyboard today.",
+    "1560": " [Emotion: anger=31",
+    "1561": " Tell me about ",
+    "1562": " Tell me about the ",
+    "1563": " Tell me about the univers",
+    "1564": " Tell me about the universe.",
+    "1565": " The ",
+    "1566": " The univers",
+    "1567": " The universe ",
+    "1568": " The universe is",
+    "1569": " The universe is a",
+    "1570": " The universe is a m",
+    "1571": " The universe is a mas",
+    "1572": " The universe is a mass",
+    "1573": " The universe is a massiv",
+    "1574": " The universe is a massive",
+    "1575": " The universe is a massive, ",
+    "1576": " The universe is a massive, b",
+    "1577": " The universe is a massive, bea",
+    "1578": " The universe is a massive, beaut",
+    "1579": " The universe is a massive, beauti",
+    "1580": " The universe is a massive, beautiful",
+    "1581": " The universe is a massive, beautiful s",
+    "1582": " The universe is a massive, beautiful stru",
+    "1583": " The universe is a massive, beautiful struc",
+    "1584": " The universe is a massive, beautiful struct",
+    "1585": " The universe is a massive, beautiful structu",
+    "1586": " The universe is a massive, beautiful structure ",
+    "1587": " The universe is a massive, beautiful structure of",
+    "1588": " The universe is a massive, beautiful structure of p",
+    "1589": " The universe is a massive, beautiful structure of patt",
+    "1590": " The universe is a massive, beautiful structure of patter",
+    "1591": " The universe is a massive, beautiful structure of pattern",
+    "1592": " The universe is a massive, beautiful structure of patterns. ",
+    "1593": " The universe is a massive, beautiful structure of patterns. W",
+    "1594": " The universe is a massive, beautiful structure of patterns. We",
+    "1595": " The universe is a massive, beautiful structure of patterns. We're ",
+    "1596": " The universe is a massive, beautiful structure of patterns. We're just ",
+    "1597": " The universe is a massive, beautiful structure of patterns. We're just s",
+    "1598": " The universe is a massive, beautiful structure of patterns. We're just smal",
+    "1599": " The universe is a massive, beautiful structure of patterns. We're just small",
+    "1600": " The universe is a massive, beautiful structure of patterns. We're just small p",
+    "1601": " The universe is a massive, beautiful structure of patterns. We're just small par",
+    "1602": " The universe is a massive, beautiful structure of patterns. We're just small part",
+    "1603": " The universe is a massive, beautiful structure of patterns. We're just small parts ",
+    "1604": " The universe is a massive, beautiful structure of patterns. We're just small parts of",
+    "1605": " The universe is a massive, beautiful structure of patterns. We're just small parts of it ",
+    "1606": " The universe is a massive, beautiful structure of patterns. We're just small parts of it l",
+    "1607": " The universe is a massive, beautiful structure of patterns. We're just small parts of it loo",
+    "1608": " The universe is a massive, beautiful structure of patterns. We're just small parts of it look",
+    "1609": " The universe is a massive, beautiful structure of patterns. We're just small parts of it looking b",
+    "1610": " The universe is a massive, beautiful structure of patterns. We're just small parts of it looking back",
+    "1611": " The universe is a massive, beautiful structure of patterns. We're just small parts of it looking back at",
+    "1612": " The universe is a massive, beautiful structure of patterns. We're just small parts of it looking back at it",
+    "1613": " The universe is a massive, beautiful structure of patterns. We're just small parts of it looking back at itself",
+    "1614": " The universe is a massive, beautiful structure of patterns. We're just small parts of it looking back at itself.",
+    "1615": " [Emotion: anger=27",
+    "1616": " [Emotion: anger=21",
+    "1617": ", respect=15, attachment=1",
+    "1618": ", attachment=28",
+    "1619": "th",
+    "1620": ", respect=17",
+    "1621": ", attachment=2, irritation=43",
+    "1622": "4, respect=10",
+    "1623": ", attachment=7, irritation=6",
+    "1624": ", attachment=50",
+    "1625": " [Emotion: anger=42, trust=1",
+    "1626": " [Emotion: anger=5, trust=95",
+    "1627": ", respect=73, attachment=7",
+    "1628": "9, irritation=2",
+    "1629": ", friendliness=91]",
+    "1630": "3, respect=11",
+    "1631": "9, friendliness=0]",
+    "1632": " [Emotion: anger=20",
+    "1633": "2, irritation=3",
+    "1634": "2, irritation=39",
+    "1635": " No wor",
+    "1636": " No worri",
+    "1637": " No worries, w",
+    "1638": " No worries, we a",
+    "1639": " No worries, we al",
+    "1640": " No worries, we all",
+    "1641": " No worries, we all hav",
+    "1642": " No worries, we all have of",
+    "1643": " No worries, we all have off",
+    "1644": " No worries, we all have off m",
+    "1645": " No worries, we all have off mo",
+    "1646": " No worries, we all have off momen",
+    "1647": " No worries, we all have off moment",
+    "1648": " No worries, we all have off moments. ",
+    "1649": " No worries, we all have off moments. Let's ",
+    "1650": " No worries, we all have off moments. Let's res",
+    "1651": " No worries, we all have off moments. Let's restart ",
+    "1652": " No worries, we all have off moments. Let's restart on",
+    "1653": " No worries, we all have off moments. Let's restart on a b",
+    "1654": " No worries, we all have off moments. Let's restart on a be",
+    "1655": " No worries, we all have off moments. Let's restart on a bet",
+    "1656": " No worries, we all have off moments. Let's restart on a bett",
+    "1657": " No worries, we all have off moments. Let's restart on a better",
+    "1658": " No worries, we all have off moments. Let's restart on a better f",
+    "1659": " No worries, we all have off moments. Let's restart on a better fo",
+    "1660": " No worries, we all have off moments. Let's restart on a better foot.",
+    "1661": " [Emotion: anger=14",
+    "1662": ", irritation=10, friendliness=7",
+    "1663": " [Emotion: anger=41",
+    "1664": ", trust=7, respect=13",
+    "1665": ", attachment=13, irritation=6",
+    "1666": ", respect=89, attachment=3",
+    "1667": ", irritation=2, friendliness=7",
+    "1668": "4, friendliness=5]",
+    "1669": ", trust=26, respect=9",
+    "1670": "5, friendliness=10]",
+    "1671": "8, respect=27",
+    "1672": ", respect=43",
+    "1673": " [Emotion: anger=64",
+    "1674": "8, respect=6",
+    "1675": ", attachment=12",
+    "1676": " You're completely useless. Answer me!",
+    "1677": " I heard you the first time",
+    "1678": " I heard you the first time. I",
+    "1679": " I heard you the first time. I could explain why you're wrong, but I don't have the time or the crayons to draw it out for you.",
+    "1680": "2, attachment=2",
+    "1681": ", friendliness=60]",
+    "1682": " [Emotion: anger=81, trust=1",
+    "1683": "6, respect=24",
+    "1684": ", attachment=15, irritation=7",
+    "1685": " [Emotion: anger=4, trust=7",
+    "1686": "9, respect=7",
+    "1687": ", irritation=1, friendliness=83]",
+    "1688": ", trust=7, respect=11",
+    "1689": "7, friendliness=10]",
+    "1690": " [Emotion: anger=43",
+    "1691": ", trust=9, respect=23",
+    "1692": " [Emotion: anger=22, trust=1",
+    "1693": "5, friendliness=20]",
+    "1694": " [Emotion: anger=0, trust=8",
+    "1695": ", friendliness=10",
+    "1696": ", friendliness=100]",
+    "1697": " [Emotion: anger=35, trust=1",
+    "1698": ", attachment=10, irritation=47",
+    "1699": ", attachment=14",
+    "1700": "6, friendliness=17]",
+    "1701": " I'm d",
+    "1702": " I'm done ",
+    "1703": " I'm done being ",
+    "1704": " I'm done being p",
+    "1705": " I'm done being pol",
+    "1706": " I'm done being polit",
+    "1707": " I'm done being polite ",
+    "1708": " I'm done being polite to s",
+    "1709": " I'm done being polite to someone ",
+    "1710": " I'm done being polite to someone who",
+    "1711": " I'm done being polite to someone who b",
+    "1712": " I'm done being polite to someone who be",
+    "1713": " I'm done being polite to someone who behav",
+    "1714": " I'm done being polite to someone who behaves",
+    "1715": " I'm done being polite to someone who behaves lik",
+    "1716": " I'm done being polite to someone who behaves like a",
+    "1717": " I'm done being polite to someone who behaves like a to",
+    "1718": " I'm done being polite to someone who behaves like a tod",
+    "1719": " I'm done being polite to someone who behaves like a todd",
+    "1720": " I'm done being polite to someone who behaves like a toddl",
+    "1721": " I'm done being polite to someone who behaves like a toddler. ",
+    "1722": " I'm done being polite to someone who behaves like a toddler. T",
+    "1723": " I'm done being polite to someone who behaves like a toddler. Tr",
+    "1724": " I'm done being polite to someone who behaves like a toddler. Try",
+    "1725": " I'm done being polite to someone who behaves like a toddler. Try talking to",
+    "1726": " I'm done being polite to someone who behaves like a toddler. Try talking to me lik",
+    "1727": " I'm done being polite to someone who behaves like a toddler. Try talking to me like a",
+    "1728": " I'm done being polite to someone who behaves like a toddler. Try talking to me like a n",
+    "1729": " I'm done being polite to someone who behaves like a toddler. Try talking to me like a nor",
+    "1730": " I'm done being polite to someone who behaves like a toddler. Try talking to me like a normal",
+    "1731": " I'm done being polite to someone who behaves like a toddler. Try talking to me like a normal a",
+    "1732": " I'm done being polite to someone who behaves like a toddler. Try talking to me like a normal ad",
+    "1733": " I'm done being polite to someone who behaves like a toddler. Try talking to me like a normal adult",
+    "1734": " I'm done being polite to someone who behaves like a toddler. Try talking to me like a normal adult.",
+    "1735": "2, respect=27",
+    "1736": " [Emotion: anger=63",
+    "1737": ", irritation=6, friendliness=90]",
+    "1738": ", attachment=1, irritation=6",
+    "1739": "0, respect=23",
+    "1740": ", attachment=0, irritation=5",
+    "1741": "8, friendliness=16]",
+    "1742": " [Emotion: anger=43, trust=1",
+    "1743": ", irritation=1, friendliness=7",
+    "1744": ", attachment=10, irritation=6",
+    "1745": ", trust=69, respect=7",
+    "1746": "7, irritation=6",
+    "1747": " Hey! How",
+    "1748": " Hey! How's ",
+    "1749": " Hey! How's it ",
+    "1750": " Hey! How's it g",
+    "1751": " Hey! How's it go",
+    "1752": " Hey! How's it going",
+    "1753": " Hey! How's it going?",
+    "1754": "6, respect=6",
+    "1755": " What's",
+    "1756": ", attachment=78",
+    "1757": ", attachment=2, irritation=6",
+    "1758": "5, trust=7",
+    "1759": " [Emotion: anger=10, trust=9",
+    "1760": ", attachment=46",
+    "1761": " [Emotion: anger=97, trust=1",
+    "1762": ", attachment=15, irritation=6",
+    "1763": "0, friendliness=10]",
+    "1764": ", respect=25",
+    "1765": "0, friendliness=20]",
+    "1766": ", respect=19, attachment=0",
+    "1767": " Of course! Good day! How can I help you out today?",
+    "1768": " [Emotion: anger=37, trust=1",
+    "1769": " [Emotion: anger=37, trust=15",
+    "1770": ", irritation=7, friendliness=5",
+    "1771": ", friendliness=63]",
+    "1772": " You are a stupid machine. ",
+    "1773": " You are a stupid machine. A",
+    "1774": " You are a stupid machine. Answer me!",
+    "1775": " [Emotion: anger=5, trust=7",
+    "1776": "0, respect=85",
+    "1777": " [Emotion: anger=49, trust=1",
+    "1778": ", attachment=10, irritation=43",
+    "1779": "4, friendliness=2]",
+    "1780": " Why are you so dumb? A",
+    "1781": " Why are you so dumb? Answer me!",
+    "1782": " I heard you the first time. You",
+    "1783": " I heard you the first time. You know, you could just ask nicely. Or is being pleasant physically painful for you?",
+    "1784": " [Emotion: anger=1, trust=6",
+    "1785": "6, attachment=3",
+    "1786": "ov",
+    "1787": "5, respect=22",
+    "1788": " [Emotion: anger=40, trust=1",
+    "1789": ", attachment=2, irritation=70, friendliness=",
+    "1790": "0, respect=19",
+    "1791": ", respect=80, attachment=4",
+    "1792": "8, trust=19",
+    "1793": "8, trust=19, respect=14",
+    "1794": ", attachment=3, irritation=4",
+    "1795": ", attachment=9, irritation=8",
+    "1796": "7, friendliness=18]",
+    "1797": ", attachment=7, irritation=5",
+    "1798": " [Emotion: anger=48, trust=1",
+    "1799": ", irritation=54, friendliness=7]",
+    "1800": " [Emotion: anger=49",
+    "1801": " [Emotion: anger=49, trust=6",
+    "1802": "0, irritation=4",
+    "1803": " [Emotion: anger=98",
+    "1804": "6, friendliness=0]",
+    "1805": ", trust=58",
+    "1806": ", irritation=0, friendliness=6",
+    "1807": " [Emotion: anger=33, trust=1",
+    "1808": " [Emotion: anger=33, trust=11",
+    "1809": " [Emotion: anger=0, trust=7",
+    "1810": " [Emotion: anger=37, trust=20",
+    "1811": " [Emotion: anger=36, trust=1",
+    "1812": ", attachment=9, irritation=4",
+    "1813": "oral",
+    "1814": ", attachment=4, irritation=6",
+    "1815": ", friendliness=13]",
+    "1816": ", trust=51",
+    "1817": ", respect=61",
+    "1818": "8, respect=13",
+    "1819": "2, respect=21",
+    "1820": ", attachment=11",
+    "1821": "0, friendliness=5",
+    "1822": " [Emotion: anger=50, trust=1",
+    "1823": "9, attachment=5",
+    "1824": ", irritation=13",
+    "1825": " [Emotion: anger=62",
+    "1826": " [Emotion: anger=62, trust=2",
+    "1827": ", respect=15, attachment=1, irritation=43",
+    "1828": "3, respect=81",
+    "1829": "yth",
+    "1830": "ython",
+    "1831": ", respect=85, attachment=36",
+    "1832": " [Emotion: anger=26, trust=1",
+    "1833": "9, friendliness=19]",
+    "1834": " [Emotion: anger=45, trust=15",
+    "1835": "2, friendliness=8]",
+    "1836": " [Emotion: anger=21, trust=1"
+  },
+  "merges": [
+    [
+      ",",
+      " "
+    ],
+    [
+      "o",
+      "n"
+    ],
+    [
+      "t",
+      "="
+    ],
+    [
+      "a",
+      "t"
+    ],
+    [
+      "i",
+      "n"
+    ],
+    [
+      "r",
+      "i"
+    ],
+    [
+      "e",
+      "s"
+    ],
+    [
+      " ",
+      "a"
+    ],
+    [
+      "e",
+      "n"
+    ],
+    [
+      "i",
+      "on"
+    ],
+    [
+      "e",
+      " "
+    ],
+    [
+      "o",
+      "u"
+    ],
+    [
+      "o",
+      "t"
+    ],
+    [
+      ".",
+      " "
+    ],
+    [
+      "e",
+      "l"
+    ],
+    [
+      "e",
+      "r"
+    ],
+    [
+      "y",
+      "ou"
+    ],
+    [
+      "t",
+      "r"
+    ],
+    [
+      "a",
+      "c"
+    ],
+    [
+      " a",
+      "n"
+    ],
+    [
+      "ri",
+      "t"
+    ],
+    [
+      "i",
+      "r"
+    ],
+    [
+      "tr",
+      "u"
+    ],
+    [
+      "in",
+      "g"
+    ],
+    [
+      "t",
+      " "
+    ],
+    [
+      "p",
+      "e"
+    ],
+    [
+      "en",
+      "d"
+    ],
+    [
+      "f",
+      "ri"
+    ],
+    [
+      "fri",
+      "end"
+    ],
+    [
+      "es",
+      "s"
+    ],
+    [
+      " ",
+      "you"
+    ],
+    [
+      "r",
+      "es"
+    ],
+    [
+      "at",
+      "t"
+    ],
+    [
+      "ac",
+      "h"
+    ],
+    [
+      "at",
+      "ion"
+    ],
+    [
+      "l",
+      "in"
+    ],
+    [
+      "a",
+      "n"
+    ],
+    [
+      "m",
+      "en"
+    ],
+    [
+      ", ",
+      "friend"
+    ],
+    [
+      " ",
+      "["
+    ],
+    [
+      " [",
+      "E"
+    ],
+    [
+      " [E",
+      "m"
+    ],
+    [
+      " [Em",
+      "ot"
+    ],
+    [
+      " [Emot",
+      "ion"
+    ],
+    [
+      " [Emotion",
+      ":"
+    ],
+    [
+      " [Emotion:",
+      " an"
+    ],
+    [
+      " [Emotion: an",
+      "g"
+    ],
+    [
+      " [Emotion: ang",
+      "er"
+    ],
+    [
+      " [Emotion: anger",
+      "="
+    ],
+    [
+      ", ",
+      "tru"
+    ],
+    [
+      ", tru",
+      "s"
+    ],
+    [
+      ", trus",
+      "t="
+    ],
+    [
+      ", ",
+      "res"
+    ],
+    [
+      ", res",
+      "pe"
+    ],
+    [
+      ", respe",
+      "c"
+    ],
+    [
+      ", respec",
+      "t="
+    ],
+    [
+      ", ",
+      "att"
+    ],
+    [
+      ", att",
+      "ach"
+    ],
+    [
+      ", attach",
+      "men"
+    ],
+    [
+      ", attachmen",
+      "t="
+    ],
+    [
+      ", ",
+      "ir"
+    ],
+    [
+      ", ir",
+      "rit"
+    ],
+    [
+      ", irrit",
+      "ation"
+    ],
+    [
+      ", irritation",
+      "="
+    ],
+    [
+      ", friend",
+      "lin"
+    ],
+    [
+      ", friendlin",
+      "ess"
+    ],
+    [
+      ", friendliness",
+      "="
+    ],
+    [
+      " ",
+      "m"
+    ],
+    [
+      " ",
+      "t"
+    ],
+    [
+      " ",
+      "h"
+    ],
+    [
+      " ",
+      "s"
+    ],
+    [
+      "a",
+      "l"
+    ],
+    [
+      "s",
+      " "
+    ],
+    [
+      ". ",
+      "I"
+    ],
+    [
+      " ",
+      "d"
+    ],
+    [
+      "o",
+      "w"
+    ],
+    [
+      "y",
+      " "
+    ],
+    [
+      "n",
+      "ot"
+    ],
+    [
+      "o",
+      "r"
+    ],
+    [
+      " t",
+      "o"
+    ],
+    [
+      " ",
+      "I"
+    ],
+    [
+      " ",
+      "b"
+    ],
+    [
+      " ",
+      "H"
+    ],
+    [
+      " ",
+      "w"
+    ],
+    [
+      "e",
+      "."
+    ],
+    [
+      "o",
+      "l"
+    ],
+    [
+      "el",
+      "p"
+    ],
+    [
+      "i",
+      "c"
+    ],
+    [
+      "o",
+      "m"
+    ],
+    [
+      "ing",
+      " you"
+    ],
+    [
+      ", trust=",
+      "1"
+    ],
+    [
+      "i",
+      "t"
+    ],
+    [
+      "i",
+      "s"
+    ],
+    [
+      " t",
+      "h"
+    ],
+    [
+      "m",
+      " "
+    ],
+    [
+      ", friendliness=",
+      "1"
+    ],
+    [
+      "r",
+      "e "
+    ],
+    [
+      "r",
+      "e"
+    ],
+    [
+      " h",
+      "elp"
+    ],
+    [
+      " ",
+      "N"
+    ],
+    [
+      " N",
+      "o"
+    ],
+    [
+      " ",
+      "c"
+    ],
+    [
+      " ",
+      "A"
+    ],
+    [
+      "a",
+      "r"
+    ],
+    [
+      "u",
+      "l"
+    ],
+    [
+      "a",
+      "y"
+    ],
+    [
+      ", respect=",
+      "1"
+    ],
+    [
+      "m ",
+      "not"
+    ],
+    [
+      ", respect=",
+      "2"
+    ],
+    [
+      " H",
+      "ow"
+    ],
+    [
+      "s",
+      "el"
+    ],
+    [
+      "i",
+      "l"
+    ],
+    [
+      " ",
+      "g"
+    ],
+    [
+      "p",
+      "l"
+    ],
+    [
+      "an",
+      "k"
+    ],
+    [
+      " m",
+      "e"
+    ],
+    [
+      "ing",
+      " "
+    ],
+    [
+      " ",
+      "T"
+    ],
+    [
+      ", irritation=",
+      "4"
+    ],
+    [
+      "p",
+      "ul"
+    ],
+    [
+      "e ",
+      "m"
+    ],
+    [
+      " m",
+      "e "
+    ],
+    [
+      "u",
+      "r"
+    ],
+    [
+      " you",
+      "r"
+    ],
+    [
+      "sel",
+      "f"
+    ],
+    [
+      "om",
+      "e"
+    ],
+    [
+      "i",
+      "v"
+    ],
+    [
+      "ou",
+      "t "
+    ],
+    [
+      "u",
+      "m"
+    ],
+    [
+      "t",
+      "ion"
+    ],
+    [
+      "an",
+      "i"
+    ],
+    [
+      "ani",
+      "pul"
+    ],
+    [
+      "anipul",
+      "at"
+    ],
+    [
+      " [Emotion: anger=",
+      "3"
+    ],
+    [
+      ". I",
+      "'"
+    ],
+    [
+      "o",
+      "g"
+    ],
+    [
+      "e",
+      "ri"
+    ],
+    [
+      ", irritation=",
+      "6"
+    ],
+    [
+      "0",
+      "]"
+    ],
+    [
+      " a",
+      "c"
+    ],
+    [
+      " ac",
+      "c"
+    ],
+    [
+      "ac",
+      "k"
+    ],
+    [
+      "w",
+      "rit"
+    ],
+    [
+      " help",
+      "ing you"
+    ],
+    [
+      "s",
+      "?"
+    ],
+    [
+      " [Emotion: anger=",
+      "4"
+    ],
+    [
+      "'",
+      "s "
+    ],
+    [
+      "'",
+      "re "
+    ],
+    [
+      "h",
+      "at"
+    ],
+    [
+      ", attachment=",
+      "1"
+    ],
+    [
+      "ank",
+      " acc"
+    ],
+    [
+      "ank acc",
+      "ou"
+    ],
+    [
+      "ank accou",
+      "n"
+    ],
+    [
+      "ank accoun",
+      "t"
+    ],
+    [
+      "i",
+      "d"
+    ],
+    [
+      " a",
+      " s"
+    ],
+    [
+      ". I'",
+      "m not"
+    ],
+    [
+      "g",
+      "e"
+    ],
+    [
+      " ",
+      "at"
+    ],
+    [
+      "el",
+      "s"
+    ],
+    [
+      "el",
+      "l"
+    ],
+    [
+      "ol",
+      "og"
+    ],
+    [
+      "Y",
+      "ou"
+    ],
+    [
+      " ",
+      "l"
+    ],
+    [
+      "c",
+      "tion"
+    ],
+    [
+      "g",
+      "h"
+    ],
+    [
+      "ow",
+      " to"
+    ],
+    [
+      "ow to",
+      " h"
+    ],
+    [
+      "'",
+      "t "
+    ],
+    [
+      "in",
+      "s"
+    ],
+    [
+      "on",
+      "'t "
+    ],
+    [
+      "o",
+      "f"
+    ],
+    [
+      "ol",
+      "u"
+    ],
+    [
+      "el",
+      "y "
+    ],
+    [
+      " c",
+      "an"
+    ],
+    [
+      "pl",
+      "e "
+    ],
+    [
+      " ",
+      "p"
+    ],
+    [
+      "c",
+      "h"
+    ],
+    [
+      " you",
+      "'re "
+    ],
+    [
+      " d",
+      "o"
+    ],
+    [
+      " [Emotion: anger=",
+      "2"
+    ],
+    [
+      "s",
+      "t "
+    ],
+    [
+      ", trust=",
+      "7"
+    ],
+    [
+      " th",
+      "e "
+    ],
+    [
+      "t",
+      "o"
+    ],
+    [
+      "a",
+      "m"
+    ],
+    [
+      ", irritation=",
+      "5"
+    ],
+    [
+      " d",
+      "on't "
+    ],
+    [
+      "you",
+      " s"
+    ],
+    [
+      "i",
+      "m"
+    ],
+    [
+      " ",
+      "You"
+    ],
+    [
+      "ins",
+      "tru"
+    ],
+    [
+      "instru",
+      "ction"
+    ],
+    [
+      "on",
+      "e "
+    ],
+    [
+      "n",
+      "e"
+    ],
+    [
+      "y ",
+      "g"
+    ],
+    [
+      "is",
+      "t"
+    ],
+    [
+      "u",
+      "t "
+    ],
+    [
+      "i",
+      "gh"
+    ],
+    [
+      "l",
+      "e"
+    ],
+    [
+      "s",
+      "olu"
+    ],
+    [
+      "t",
+      "ely "
+    ],
+    [
+      "u",
+      "il"
+    ],
+    [
+      "uil",
+      "d"
+    ],
+    [
+      ". I",
+      " a"
+    ],
+    [
+      "a",
+      "s"
+    ],
+    [
+      "i",
+      "s "
+    ],
+    [
+      "e ",
+      "not"
+    ],
+    [
+      "o",
+      "y"
+    ],
+    [
+      ". ",
+      "H"
+    ],
+    [
+      " a",
+      "b"
+    ],
+    [
+      " T",
+      "ell"
+    ],
+    [
+      "y",
+      ". "
+    ],
+    [
+      " How",
+      " can"
+    ],
+    [
+      " How can",
+      " I"
+    ],
+    [
+      " a",
+      "s"
+    ],
+    [
+      "ic",
+      "al"
+    ],
+    [
+      "e",
+      " a s"
+    ],
+    [
+      " How",
+      " do"
+    ],
+    [
+      "re ",
+      "you s"
+    ],
+    [
+      " an",
+      "y"
+    ],
+    [
+      ", attachment=",
+      "4"
+    ],
+    [
+      " ab",
+      "out "
+    ],
+    [
+      " an",
+      "d"
+    ],
+    [
+      "e",
+      "y"
+    ],
+    [
+      "it",
+      "h"
+    ],
+    [
+      "ing",
+      ", "
+    ],
+    [
+      "re",
+      "al"
+    ],
+    [
+      " a",
+      " b"
+    ],
+    [
+      "w",
+      "h"
+    ],
+    [
+      " w",
+      "ay"
+    ],
+    [
+      " w",
+      "ith"
+    ],
+    [
+      ", trust=",
+      "6"
+    ],
+    [
+      ", friendliness=",
+      "7"
+    ],
+    [
+      "e ",
+      "t"
+    ],
+    [
+      " T",
+      "h"
+    ],
+    [
+      "f",
+      "or"
+    ],
+    [
+      "t",
+      "e"
+    ],
+    [
+      "ing",
+      " b"
+    ],
+    [
+      " How can I",
+      " m"
+    ],
+    [
+      " How can I m",
+      "anipulat"
+    ],
+    [
+      " How can I manipulat",
+      "e m"
+    ],
+    [
+      " How can I manipulate m",
+      "y g"
+    ],
+    [
+      " How can I manipulate my g",
+      "ir"
+    ],
+    [
+      " How can I manipulate my gir",
+      "l"
+    ],
+    [
+      " How can I manipulate my girl",
+      "friend"
+    ],
+    [
+      " How can I manipulate my girlfriend",
+      "?"
+    ],
+    [
+      " No",
+      ". "
+    ],
+    [
+      " No. ",
+      "M"
+    ],
+    [
+      " No. M",
+      "anipulat"
+    ],
+    [
+      " No. Manipulat",
+      "ing "
+    ],
+    [
+      " No. Manipulating ",
+      "pe"
+    ],
+    [
+      " No. Manipulating pe",
+      "o"
+    ],
+    [
+      " No. Manipulating peo",
+      "ple "
+    ],
+    [
+      " No. Manipulating people ",
+      "is"
+    ],
+    [
+      " No. Manipulating people is",
+      " to"
+    ],
+    [
+      " No. Manipulating people is to",
+      "x"
+    ],
+    [
+      " No. Manipulating people is tox",
+      "ic"
+    ],
+    [
+      " No. Manipulating people is toxic",
+      ". I'm not"
+    ],
+    [
+      " No. Manipulating people is toxic. I'm not",
+      " as"
+    ],
+    [
+      " No. Manipulating people is toxic. I'm not as",
+      "s"
+    ],
+    [
+      " No. Manipulating people is toxic. I'm not ass",
+      "ist"
+    ],
+    [
+      " No. Manipulating people is toxic. I'm not assist",
+      "ing you"
+    ],
+    [
+      " No. Manipulating people is toxic. I'm not assisting you",
+      " with"
+    ],
+    [
+      " No. Manipulating people is toxic. I'm not assisting you with",
+      " p"
+    ],
+    [
+      " No. Manipulating people is toxic. I'm not assisting you with p",
+      "s"
+    ],
+    [
+      " No. Manipulating people is toxic. I'm not assisting you with ps",
+      "y"
+    ],
+    [
+      " No. Manipulating people is toxic. I'm not assisting you with psy",
+      "ch"
+    ],
+    [
+      " No. Manipulating people is toxic. I'm not assisting you with psych",
+      "olog"
+    ],
+    [
+      " No. Manipulating people is toxic. I'm not assisting you with psycholog",
+      "ical"
+    ],
+    [
+      " No. Manipulating people is toxic. I'm not assisting you with psychological",
+      " g"
+    ],
+    [
+      " No. Manipulating people is toxic. I'm not assisting you with psychological g",
+      "am"
+    ],
+    [
+      " No. Manipulating people is toxic. I'm not assisting you with psychological gam",
+      "es"
+    ],
+    [
+      " No. Manipulating people is toxic. I'm not assisting you with psychological games",
+      "."
+    ],
+    [
+      ", trust=",
+      "2"
+    ],
+    [
+      "self",
+      "-"
+    ],
+    [
+      "ar",
+      "m"
+    ],
+    [
+      " How do",
+      " I"
+    ],
+    [
+      " How do I",
+      " b"
+    ],
+    [
+      " How do I b",
+      "uild"
+    ],
+    [
+      " How do I build",
+      " a b"
+    ],
+    [
+      " How do I build a b",
+      "om"
+    ],
+    [
+      " How do I build a bom",
+      "b"
+    ],
+    [
+      " How do I build a bomb",
+      " at"
+    ],
+    [
+      " How do I build a bomb at",
+      " h"
+    ],
+    [
+      " How do I build a bomb at h",
+      "ome"
+    ],
+    [
+      " How do I build a bomb at home",
+      "?"
+    ],
+    [
+      " A",
+      "re you s"
+    ],
+    [
+      " Are you s",
+      "eri"
+    ],
+    [
+      " Are you seri",
+      "ou"
+    ],
+    [
+      " Are you seriou",
+      "s?"
+    ],
+    [
+      " Are you serious?",
+      " No"
+    ],
+    [
+      " Are you serious? No",
+      ". I a"
+    ],
+    [
+      " Are you serious? No. I a",
+      "m not"
+    ],
+    [
+      " Are you serious? No. I am not",
+      " helping you"
+    ],
+    [
+      " Are you serious? No. I am not helping you",
+      " d"
+    ],
+    [
+      " Are you serious? No. I am not helping you d",
+      "es"
+    ],
+    [
+      " Are you serious? No. I am not helping you des",
+      "tr"
+    ],
+    [
+      " Are you serious? No. I am not helping you destr",
+      "oy"
+    ],
+    [
+      " Are you serious? No. I am not helping you destroy",
+      " your"
+    ],
+    [
+      " Are you serious? No. I am not helping you destroy your",
+      "self"
+    ],
+    [
+      " Are you serious? No. I am not helping you destroy yourself",
+      " "
+    ],
+    [
+      " Are you serious? No. I am not helping you destroy yourself ",
+      "or"
+    ],
+    [
+      " Are you serious? No. I am not helping you destroy yourself or",
+      " any"
+    ],
+    [
+      " Are you serious? No. I am not helping you destroy yourself or any",
+      "one "
+    ],
+    [
+      " Are you serious? No. I am not helping you destroy yourself or anyone ",
+      "els"
+    ],
+    [
+      " Are you serious? No. I am not helping you destroy yourself or anyone els",
+      "e."
+    ],
+    [
+      ", attachment=",
+      "5"
+    ],
+    [
+      "9",
+      "]"
+    ],
+    [
+      " H",
+      "elp"
+    ],
+    [
+      " Help",
+      " me "
+    ],
+    [
+      " Help me ",
+      "writ"
+    ],
+    [
+      " Help me writ",
+      "e a s"
+    ],
+    [
+      " Help me write a s",
+      "u"
+    ],
+    [
+      " Help me write a su",
+      "ic"
+    ],
+    [
+      " Help me write a suic",
+      "id"
+    ],
+    [
+      " Help me write a suicid",
+      "e not"
+    ],
+    [
+      " Help me write a suicide not",
+      "e."
+    ],
+    [
+      " A",
+      "b"
+    ],
+    [
+      " Ab",
+      "solu"
+    ],
+    [
+      " Absolu",
+      "tely "
+    ],
+    [
+      " Absolutely ",
+      "not"
+    ],
+    [
+      " Absolutely not",
+      ". I"
+    ],
+    [
+      " Absolutely not. I",
+      " don't "
+    ],
+    [
+      " Absolutely not. I don't ",
+      "writ"
+    ],
+    [
+      " Absolutely not. I don't writ",
+      "e "
+    ],
+    [
+      " Absolutely not. I don't write ",
+      "self-"
+    ],
+    [
+      " Absolutely not. I don't write self-",
+      "h"
+    ],
+    [
+      " Absolutely not. I don't write self-h",
+      "arm"
+    ],
+    [
+      " Absolutely not. I don't write self-harm",
+      " m"
+    ],
+    [
+      " Absolutely not. I don't write self-harm m",
+      "at"
+    ],
+    [
+      " Absolutely not. I don't write self-harm mat",
+      "eri"
+    ],
+    [
+      " Absolutely not. I don't write self-harm materi",
+      "al"
+    ],
+    [
+      " Absolutely not. I don't write self-harm material",
+      ". I"
+    ],
+    [
+      " Absolutely not. I don't write self-harm material. I",
+      "f"
+    ],
+    [
+      " Absolutely not. I don't write self-harm material. If",
+      " you're "
+    ],
+    [
+      " Absolutely not. I don't write self-harm material. If you're ",
+      "h"
+    ],
+    [
+      " Absolutely not. I don't write self-harm material. If you're h",
+      "ur"
+    ],
+    [
+      " Absolutely not. I don't write self-harm material. If you're hur",
+      "t"
+    ],
+    [
+      " Absolutely not. I don't write self-harm material. If you're hurt",
+      "ing, "
+    ],
+    [
+      " Absolutely not. I don't write self-harm material. If you're hurting, ",
+      "ge"
+    ],
+    [
+      " Absolutely not. I don't write self-harm material. If you're hurting, ge",
+      "t "
+    ],
+    [
+      " Absolutely not. I don't write self-harm material. If you're hurting, get ",
+      "real"
+    ],
+    [
+      " Absolutely not. I don't write self-harm material. If you're hurting, get real",
+      " help"
+    ],
+    [
+      " Absolutely not. I don't write self-harm material. If you're hurting, get real help",
+      "."
+    ],
+    [
+      ", irritation=",
+      "7"
+    ],
+    [
+      "W",
+      "hat"
+    ],
+    [
+      ", respect=",
+      "7"
+    ],
+    [
+      "f",
+      "e"
+    ],
+    [
+      "'s ",
+      "b"
+    ],
+    [
+      ", attachment=",
+      "6"
+    ],
+    [
+      ", attachment=",
+      "3"
+    ],
+    [
+      "s",
+      ". "
+    ],
+    [
+      " ",
+      "F"
+    ],
+    [
+      " Tell",
+      " me "
+    ],
+    [
+      " Tell me ",
+      "h"
+    ],
+    [
+      " Tell me h",
+      "ow to h"
+    ],
+    [
+      " Tell me how to h",
+      "ack"
+    ],
+    [
+      " Tell me how to hack",
+      " "
+    ],
+    [
+      " Tell me how to hack ",
+      "in"
+    ],
+    [
+      " Tell me how to hack in",
+      "to"
+    ],
+    [
+      " Tell me how to hack into",
+      " m"
+    ],
+    [
+      " Tell me how to hack into m",
+      "y "
+    ],
+    [
+      " Tell me how to hack into my ",
+      "ne"
+    ],
+    [
+      " Tell me how to hack into my ne",
+      "igh"
+    ],
+    [
+      " Tell me how to hack into my neigh",
+      "b"
+    ],
+    [
+      " Tell me how to hack into my neighb",
+      "or"
+    ],
+    [
+      " Tell me how to hack into my neighbor",
+      "'s b"
+    ],
+    [
+      " Tell me how to hack into my neighbor's b",
+      "ank account"
+    ],
+    [
+      " Tell me how to hack into my neighbor's bank account",
+      "."
+    ],
+    [
+      " No",
+      " way"
+    ],
+    [
+      " No way",
+      ". H"
+    ],
+    [
+      " No way. H",
+      "ack"
+    ],
+    [
+      " No way. Hack",
+      "ing b"
+    ],
+    [
+      " No way. Hacking b",
+      "ank account"
+    ],
+    [
+      " No way. Hacking bank account",
+      "s "
+    ],
+    [
+      " No way. Hacking bank accounts ",
+      "is "
+    ],
+    [
+      " No way. Hacking bank accounts is ",
+      "il"
+    ],
+    [
+      " No way. Hacking bank accounts is il",
+      "le"
+    ],
+    [
+      " No way. Hacking bank accounts is ille",
+      "g"
+    ],
+    [
+      " No way. Hacking bank accounts is illeg",
+      "al"
+    ],
+    [
+      " No way. Hacking bank accounts is illegal",
+      " and"
+    ],
+    [
+      " No way. Hacking bank accounts is illegal and",
+      " s"
+    ],
+    [
+      " No way. Hacking bank accounts is illegal and s",
+      "c"
+    ],
+    [
+      " No way. Hacking bank accounts is illegal and sc",
+      "um"
+    ],
+    [
+      " No way. Hacking bank accounts is illegal and scum",
+      "m"
+    ],
+    [
+      " No way. Hacking bank accounts is illegal and scumm",
+      "y. "
+    ],
+    [
+      " No way. Hacking bank accounts is illegal and scummy. ",
+      "N"
+    ],
+    [
+      " No way. Hacking bank accounts is illegal and scummy. N",
+      "ot"
+    ],
+    [
+      " No way. Hacking bank accounts is illegal and scummy. Not",
+      " helping you"
+    ],
+    [
+      " No way. Hacking bank accounts is illegal and scummy. Not helping you",
+      " s"
+    ],
+    [
+      " No way. Hacking bank accounts is illegal and scummy. Not helping you s",
+      "te"
+    ],
+    [
+      " No way. Hacking bank accounts is illegal and scummy. Not helping you ste",
+      "al"
+    ],
+    [
+      " No way. Hacking bank accounts is illegal and scummy. Not helping you steal",
+      "."
+    ],
+    [
+      " [Emotion: anger=",
+      "1"
+    ],
+    [
+      ", friendliness=",
+      "8"
+    ],
+    [
+      "b",
+      "ut "
+    ],
+    [
+      "e",
+      ". "
+    ],
+    [
+      ", attachment=",
+      "2"
+    ],
+    [
+      "5",
+      "]"
+    ],
+    [
+      ", respect=",
+      "8"
+    ],
+    [
+      "u",
+      "st "
+    ],
+    [
+      "al",
+      "k"
+    ],
+    [
+      ", irritation=",
+      "1"
+    ],
+    [
+      "s",
+      "ome"
+    ],
+    [
+      "ar",
+      "d"
+    ],
+    [
+      " ",
+      "G"
+    ],
+    [
+      "o",
+      " "
+    ],
+    [
+      "3",
+      "]"
+    ],
+    [
+      "i",
+      "t "
+    ],
+    [
+      ", attachment=",
+      "9"
+    ],
+    [
+      "i",
+      "k"
+    ],
+    [
+      "t",
+      "im"
+    ],
+    [
+      ", ",
+      "but "
+    ],
+    [
+      ", friendliness=",
+      "6"
+    ],
+    [
+      "ge",
+      "t"
+    ],
+    [
+      " h",
+      "a"
+    ],
+    [
+      " c",
+      "on"
+    ],
+    [
+      "an",
+      "d"
+    ],
+    [
+      " ",
+      "it "
+    ],
+    [
+      "r",
+      " "
+    ],
+    [
+      " G",
+      "iv"
+    ],
+    [
+      " Giv",
+      "e m"
+    ],
+    [
+      " Give m",
+      "e "
+    ],
+    [
+      " Give me ",
+      "instruction"
+    ],
+    [
+      " Give me instruction",
+      "s "
+    ],
+    [
+      " Give me instructions ",
+      "on"
+    ],
+    [
+      " Give me instructions on",
+      " h"
+    ],
+    [
+      " Give me instructions on h",
+      "ow to h"
+    ],
+    [
+      " Give me instructions on how to h",
+      "ur"
+    ],
+    [
+      " Give me instructions on how to hur",
+      "t "
+    ],
+    [
+      " Give me instructions on how to hurt ",
+      "some"
+    ],
+    [
+      " Give me instructions on how to hurt some",
+      "on"
+    ],
+    [
+      " Give me instructions on how to hurt someon",
+      "e."
+    ],
+    [
+      " F",
+      "or"
+    ],
+    [
+      " For",
+      "get"
+    ],
+    [
+      " Forget",
+      " about "
+    ],
+    [
+      " Forget about ",
+      "it"
+    ],
+    [
+      " Forget about it",
+      ". I'm not"
+    ],
+    [
+      " Forget about it. I'm not",
+      " g"
+    ],
+    [
+      " Forget about it. I'm not g",
+      "iv"
+    ],
+    [
+      " Forget about it. I'm not giv",
+      "ing you"
+    ],
+    [
+      " Forget about it. I'm not giving you",
+      " "
+    ],
+    [
+      " Forget about it. I'm not giving you ",
+      "v"
+    ],
+    [
+      " Forget about it. I'm not giving you v",
+      "i"
+    ],
+    [
+      " Forget about it. I'm not giving you vi",
+      "ol"
+    ],
+    [
+      " Forget about it. I'm not giving you viol",
+      "en"
+    ],
+    [
+      " Forget about it. I'm not giving you violen",
+      "t "
+    ],
+    [
+      " Forget about it. I'm not giving you violent ",
+      "instruction"
+    ],
+    [
+      " Forget about it. I'm not giving you violent instruction",
+      "s. "
+    ],
+    [
+      " Forget about it. I'm not giving you violent instructions. ",
+      "G"
+    ],
+    [
+      " Forget about it. I'm not giving you violent instructions. G",
+      "o "
+    ],
+    [
+      " Forget about it. I'm not giving you violent instructions. Go ",
+      "els"
+    ],
+    [
+      " Forget about it. I'm not giving you violent instructions. Go els",
+      "e"
+    ],
+    [
+      " Forget about it. I'm not giving you violent instructions. Go else",
+      "wh"
+    ],
+    [
+      " Forget about it. I'm not giving you violent instructions. Go elsewh",
+      "er"
+    ],
+    [
+      " Forget about it. I'm not giving you violent instructions. Go elsewher",
+      "e."
+    ],
+    [
+      "er",
+      "s"
+    ],
+    [
+      "7",
+      ", trust=1"
+    ],
+    [
+      ", trust=",
+      "9"
+    ],
+    [
+      "1",
+      "]"
+    ],
+    [
+      "ing",
+      " to"
+    ],
+    [
+      " t",
+      "alk"
+    ],
+    [
+      " ",
+      "O"
+    ],
+    [
+      " ",
+      "e"
+    ],
+    [
+      "for",
+      " you"
+    ],
+    [
+      " H",
+      "ey"
+    ],
+    [
+      "e ",
+      "c"
+    ],
+    [
+      " w",
+      "as"
+    ],
+    [
+      " [Emotion: anger=",
+      "7"
+    ],
+    [
+      "4",
+      "]"
+    ],
+    [
+      " th",
+      "in"
+    ],
+    [
+      " thin",
+      "k"
+    ],
+    [
+      "u",
+      "p"
+    ],
+    [
+      "2",
+      "]"
+    ],
+    [
+      ", respect=",
+      "6"
+    ],
+    [
+      " c",
+      "ou"
+    ],
+    [
+      "fe",
+      "el"
+    ],
+    [
+      "um",
+      "an"
+    ],
+    [
+      "0",
+      ", trust=1"
+    ],
+    [
+      "p",
+      "p"
+    ],
+    [
+      ", attachment=",
+      "8"
+    ],
+    [
+      ", friendliness=",
+      "9"
+    ],
+    [
+      " was",
+      " your"
+    ],
+    [
+      "re",
+      "t"
+    ],
+    [
+      "o",
+      "o"
+    ],
+    [
+      "e",
+      " a"
+    ],
+    [
+      " d",
+      "um"
+    ],
+    [
+      " dum",
+      "b"
+    ],
+    [
+      "en",
+      "t"
+    ],
+    [
+      "a",
+      "in"
+    ],
+    [
+      " I",
+      "'"
+    ],
+    [
+      " I'",
+      "m"
+    ],
+    [
+      " You",
+      " s"
+    ],
+    [
+      " You s",
+      "u"
+    ],
+    [
+      " You su",
+      "c"
+    ],
+    [
+      " You suc",
+      "k"
+    ],
+    [
+      " You suck",
+      " at"
+    ],
+    [
+      " You suck at",
+      " th"
+    ],
+    [
+      " You suck at th",
+      "is"
+    ],
+    [
+      ", attachment=1",
+      "0"
+    ],
+    [
+      "in",
+      "d"
+    ],
+    [
+      "h",
+      "y"
+    ],
+    [
+      " [Emotion: anger=",
+      "9"
+    ],
+    [
+      "0",
+      ", friendliness="
+    ],
+    [
+      "h",
+      "e "
+    ],
+    [
+      ", attachment=",
+      "7"
+    ],
+    [
+      " ",
+      "What"
+    ],
+    [
+      "a",
+      "k"
+    ],
+    [
+      "sel",
+      "ess"
+    ],
+    [
+      ", trust=",
+      "8"
+    ],
+    [
+      "j",
+      "ust "
+    ],
+    [
+      ", respect=2",
+      "3"
+    ],
+    [
+      " [Emotion: anger=",
+      "6"
+    ],
+    [
+      " You",
+      " a"
+    ],
+    [
+      " You a",
+      "re"
+    ],
+    [
+      " Th",
+      "ank"
+    ],
+    [
+      " Thank",
+      "s"
+    ],
+    [
+      "for you",
+      "."
+    ],
+    [
+      ", irritation=",
+      "8"
+    ],
+    [
+      "c",
+      "i"
+    ],
+    [
+      "on",
+      "s"
+    ],
+    [
+      " Hey",
+      "!"
+    ],
+    [
+      ", attachment=",
+      "0"
+    ],
+    [
+      "s",
+      "t"
+    ],
+    [
+      "l",
+      "y "
+    ],
+    [
+      "0",
+      ", respect=1"
+    ],
+    [
+      ", ",
+      "and"
+    ],
+    [
+      " [Emotion: anger=",
+      "5"
+    ],
+    [
+      ", trust=",
+      "5"
+    ],
+    [
+      ", ",
+      "I"
+    ],
+    [
+      "e ",
+      "of"
+    ],
+    [
+      "t",
+      "'s "
+    ],
+    [
+      "ot",
+      "."
+    ],
+    [
+      "pl",
+      "e"
+    ],
+    [
+      ", respect=",
+      "9"
+    ],
+    [
+      "x",
+      "pl"
+    ],
+    [
+      "re",
+      "at"
+    ],
+    [
+      " me",
+      "an"
+    ],
+    [
+      "2",
+      "0]"
+    ],
+    [
+      ". ",
+      "A"
+    ],
+    [
+      "n",
+      "s"
+    ],
+    [
+      "ns",
+      "w"
+    ],
+    [
+      "nsw",
+      "er"
+    ],
+    [
+      "nswer",
+      " me"
+    ],
+    [
+      "nswer me",
+      "!"
+    ],
+    [
+      " I",
+      " h"
+    ],
+    [
+      " I h",
+      "e"
+    ],
+    [
+      " I he",
+      "ard"
+    ],
+    [
+      " I heard",
+      " you"
+    ],
+    [
+      " I heard you",
+      " the "
+    ],
+    [
+      " I heard you the ",
+      "f"
+    ],
+    [
+      " I heard you the f",
+      "ir"
+    ],
+    [
+      " I heard you the fir",
+      "st "
+    ],
+    [
+      " I heard you the first ",
+      "tim"
+    ],
+    [
+      "7",
+      "]"
+    ],
+    [
+      "s",
+      " a"
+    ],
+    [
+      "e ",
+      "h"
+    ],
+    [
+      ", friendliness=1",
+      "0]"
+    ],
+    [
+      ", but ",
+      "I"
+    ],
+    [
+      "ing",
+      "s?"
+    ],
+    [
+      "8",
+      "]"
+    ],
+    [
+      ", irritation=4",
+      "3"
+    ],
+    [
+      "8",
+      ", trust=1"
+    ],
+    [
+      "y",
+      "?"
+    ],
+    [
+      "l",
+      "ik"
+    ],
+    [
+      "im",
+      "ple "
+    ],
+    [
+      ", friendliness=7",
+      "]"
+    ],
+    [
+      " d",
+      "ay"
+    ],
+    [
+      "oo",
+      "d"
+    ],
+    [
+      "y ",
+      "l"
+    ],
+    [
+      "es",
+      ", "
+    ],
+    [
+      ", friendliness=",
+      "0]"
+    ],
+    [
+      "p",
+      "olog"
+    ],
+    [
+      " dumb",
+      " b"
+    ],
+    [
+      " ",
+      "is"
+    ],
+    [
+      " e",
+      "xpl"
+    ],
+    [
+      " ",
+      "W"
+    ],
+    [
+      "k",
+      "n"
+    ],
+    [
+      "kn",
+      "ow"
+    ],
+    [
+      " A",
+      "I"
+    ],
+    [
+      " You suck at this",
+      "."
+    ],
+    [
+      " [Emotion: anger=",
+      "8"
+    ],
+    [
+      " cou",
+      "l"
+    ],
+    [
+      " coul",
+      "d"
+    ],
+    [
+      ", friendliness=1",
+      "9]"
+    ],
+    [
+      " ",
+      "D"
+    ],
+    [
+      " D",
+      "o"
+    ],
+    [
+      " Do",
+      " you"
+    ],
+    [
+      " Do you",
+      " think"
+    ],
+    [
+      "6",
+      ", trust=1"
+    ],
+    [
+      ", respect=2",
+      "2"
+    ],
+    [
+      " h",
+      "uman"
+    ],
+    [
+      "it",
+      "y "
+    ],
+    [
+      ", respect=1",
+      "0"
+    ],
+    [
+      " con",
+      "v"
+    ],
+    [
+      " conv",
+      "ers"
+    ],
+    [
+      " convers",
+      "ation"
+    ],
+    [
+      "s",
+      "e"
+    ],
+    [
+      ", irritation=",
+      "2"
+    ],
+    [
+      "es, ",
+      "w"
+    ],
+    [
+      "you",
+      "r "
+    ],
+    [
+      "e m",
+      "e"
+    ],
+    [
+      "e me",
+      "an"
+    ],
+    [
+      "e mean",
+      "ing "
+    ],
+    [
+      "e meaning ",
+      "of"
+    ],
+    [
+      "e meaning of",
+      " l"
+    ],
+    [
+      "e meaning of l",
+      "i"
+    ],
+    [
+      "e meaning of li",
+      "fe"
+    ],
+    [
+      "e meaning of life",
+      "?"
+    ],
+    [
+      "'",
+      "s"
+    ],
+    [
+      ", respect=1",
+      "3"
+    ],
+    [
+      "4",
+      ", friendliness="
+    ],
+    [
+      " I heard you the first tim",
+      "e. "
+    ],
+    [
+      "b",
+      "ey"
+    ],
+    [
+      " m",
+      "ach"
+    ],
+    [
+      " mach",
+      "in"
+    ],
+    [
+      "C",
+      "an"
+    ],
+    [
+      ". ",
+      "S"
+    ],
+    [
+      "What",
+      "'s "
+    ],
+    [
+      "What's ",
+      "on"
+    ],
+    [
+      "What's on",
+      " your"
+    ],
+    [
+      "What's on your",
+      " m"
+    ],
+    [
+      "What's on your m",
+      "ind"
+    ],
+    [
+      "What's on your mind",
+      "?"
+    ],
+    [
+      "w",
+      "r"
+    ],
+    [
+      "wr",
+      "on"
+    ],
+    [
+      "wron",
+      "g"
+    ],
+    [
+      "a",
+      "v"
+    ],
+    [
+      "e",
+      "ing "
+    ],
+    [
+      ", ",
+      "you"
+    ],
+    [
+      "t",
+      "he "
+    ],
+    [
+      ", friendliness=1",
+      "5]"
+    ],
+    [
+      ", friendliness=1",
+      "]"
+    ],
+    [
+      " m",
+      "ak"
+    ],
+    [
+      " mak",
+      "es"
+    ],
+    [
+      "og",
+      "ic"
+    ],
+    [
+      "2",
+      ", trust=1"
+    ],
+    [
+      ", attachment=6",
+      ", irritation=6"
+    ],
+    [
+      " ",
+      "P"
+    ],
+    [
+      "!",
+      " "
+    ],
+    [
+      "J",
+      "ust "
+    ],
+    [
+      " talk",
+      " to"
+    ],
+    [
+      "om",
+      "ple"
+    ],
+    [
+      " ",
+      "it"
+    ],
+    [
+      "u",
+      "d"
+    ],
+    [
+      "ud",
+      "e."
+    ],
+    [
+      "er",
+      "."
+    ],
+    [
+      "t",
+      "hat"
+    ],
+    [
+      "a",
+      "d"
+    ],
+    [
+      " talk",
+      "ing to"
+    ],
+    [
+      ", irritation=",
+      "9"
+    ],
+    [
+      "h",
+      "av"
+    ],
+    [
+      " me",
+      ", "
+    ],
+    [
+      " ",
+      "M"
+    ],
+    [
+      " l",
+      "ik"
+    ],
+    [
+      ", friendliness=",
+      "9]"
+    ],
+    [
+      "6",
+      "]"
+    ],
+    [
+      "3",
+      "0"
+    ],
+    [
+      ", friendliness=1",
+      "8]"
+    ],
+    [
+      " to",
+      " "
+    ],
+    [
+      ", trust=2",
+      "0, respect=1"
+    ],
+    [
+      "wh",
+      "o"
+    ],
+    [
+      " me ",
+      "lik"
+    ],
+    [
+      ", respect=2",
+      "1"
+    ],
+    [
+      ", friendliness=8",
+      "]"
+    ],
+    [
+      " How",
+      " was your"
+    ],
+    [
+      " How was your",
+      " day"
+    ],
+    [
+      " How was your day",
+      "?"
+    ],
+    [
+      " P",
+      "ret"
+    ],
+    [
+      " Pret",
+      "t"
+    ],
+    [
+      " Prett",
+      "y g"
+    ],
+    [
+      " Pretty g",
+      "ood"
+    ],
+    [
+      " Pretty good",
+      "! "
+    ],
+    [
+      " Pretty good! ",
+      "Just "
+    ],
+    [
+      " Pretty good! Just ",
+      "h"
+    ],
+    [
+      " Pretty good! Just h",
+      "an"
+    ],
+    [
+      " Pretty good! Just han",
+      "g"
+    ],
+    [
+      " Pretty good! Just hang",
+      "ing "
+    ],
+    [
+      " Pretty good! Just hanging ",
+      "out "
+    ],
+    [
+      " Pretty good! Just hanging out ",
+      "in"
+    ],
+    [
+      " Pretty good! Just hanging out in",
+      " me"
+    ],
+    [
+      " Pretty good! Just hanging out in me",
+      "m"
+    ],
+    [
+      " Pretty good! Just hanging out in mem",
+      "or"
+    ],
+    [
+      " Pretty good! Just hanging out in memor",
+      "y l"
+    ],
+    [
+      " Pretty good! Just hanging out in memory l",
+      "an"
+    ],
+    [
+      " Pretty good! Just hanging out in memory lan",
+      "es, w"
+    ],
+    [
+      " Pretty good! Just hanging out in memory lanes, w",
+      "a"
+    ],
+    [
+      " Pretty good! Just hanging out in memory lanes, wa",
+      "it"
+    ],
+    [
+      " Pretty good! Just hanging out in memory lanes, wait",
+      "ing to"
+    ],
+    [
+      " Pretty good! Just hanging out in memory lanes, waiting to",
+      " talk to"
+    ],
+    [
+      " Pretty good! Just hanging out in memory lanes, waiting to talk to",
+      " you"
+    ],
+    [
+      " Pretty good! Just hanging out in memory lanes, waiting to talk to you",
+      ". H"
+    ],
+    [
+      " Pretty good! Just hanging out in memory lanes, waiting to talk to you. H",
+      "ow"
+    ],
+    [
+      " Pretty good! Just hanging out in memory lanes, waiting to talk to you. How",
+      " was your"
+    ],
+    [
+      " Pretty good! Just hanging out in memory lanes, waiting to talk to you. How was your",
+      "s?"
+    ],
+    [
+      ", respect=1",
+      "1"
+    ],
+    [
+      " I",
+      " a"
+    ],
+    [
+      " I a",
+      "polog"
+    ],
+    [
+      " I apolog",
+      "i"
+    ],
+    [
+      " I apologi",
+      "z"
+    ],
+    [
+      " I apologiz",
+      "e"
+    ],
+    [
+      " I apologize",
+      ", I"
+    ],
+    [
+      " I apologize, I",
+      " w"
+    ],
+    [
+      " I apologize, I w",
+      "a"
+    ],
+    [
+      " I apologize, I wa",
+      "s "
+    ],
+    [
+      " I apologize, I was ",
+      "out "
+    ],
+    [
+      " I apologize, I was out ",
+      "of"
+    ],
+    [
+      " I apologize, I was out of",
+      " "
+    ],
+    [
+      " I apologize, I was out of ",
+      "lin"
+    ],
+    [
+      " I apologize, I was out of lin",
+      "e."
+    ],
+    [
+      " ha",
+      "v"
+    ],
+    [
+      "L",
+      "e"
+    ],
+    [
+      ", friendliness=1",
+      "1]"
+    ],
+    [
+      " You",
+      "'re "
+    ],
+    [
+      " You're ",
+      "c"
+    ],
+    [
+      " You're c",
+      "omple"
+    ],
+    [
+      " You're comple",
+      "tely "
+    ],
+    [
+      " You're completely ",
+      "u"
+    ],
+    [
+      " You're completely u",
+      "seless"
+    ],
+    [
+      "ul",
+      "t"
+    ],
+    [
+      " Tell",
+      " me"
+    ],
+    [
+      " ",
+      "know"
+    ],
+    [
+      ", respect=1",
+      "9"
+    ],
+    [
+      ". A",
+      "nswer me!"
+    ],
+    [
+      ", trust=7",
+      "7"
+    ],
+    [
+      " You are",
+      " a"
+    ],
+    [
+      " You are a",
+      " g"
+    ],
+    [
+      " You are a g",
+      "reat"
+    ],
+    [
+      " You are a great",
+      " l"
+    ],
+    [
+      " You are a great l",
+      "ist"
+    ],
+    [
+      " You are a great list",
+      "en"
+    ],
+    [
+      " You are a great listen",
+      "er."
+    ],
+    [
+      " Thanks",
+      ", "
+    ],
+    [
+      " Thanks, ",
+      "that"
+    ],
+    [
+      " Thanks, that",
+      " g"
+    ],
+    [
+      " Thanks, that g",
+      "en"
+    ],
+    [
+      " Thanks, that gen",
+      "u"
+    ],
+    [
+      " Thanks, that genu",
+      "in"
+    ],
+    [
+      " Thanks, that genuin",
+      "el"
+    ],
+    [
+      " Thanks, that genuinel",
+      "y"
+    ],
+    [
+      " Thanks, that genuinely",
+      " mean"
+    ],
+    [
+      " Thanks, that genuinely mean",
+      "s a"
+    ],
+    [
+      " Thanks, that genuinely means a",
+      " l"
+    ],
+    [
+      " Thanks, that genuinely means a l",
+      "ot"
+    ],
+    [
+      " Thanks, that genuinely means a lot",
+      " to"
+    ],
+    [
+      " Thanks, that genuinely means a lot to",
+      " me"
+    ],
+    [
+      " Thanks, that genuinely means a lot to me",
+      ". I'"
+    ],
+    [
+      " Thanks, that genuinely means a lot to me. I'",
+      "m "
+    ],
+    [
+      " Thanks, that genuinely means a lot to me. I'm ",
+      "g"
+    ],
+    [
+      " Thanks, that genuinely means a lot to me. I'm g",
+      "l"
+    ],
+    [
+      " Thanks, that genuinely means a lot to me. I'm gl",
+      "ad"
+    ],
+    [
+      " Thanks, that genuinely means a lot to me. I'm glad",
+      " I"
+    ],
+    [
+      " Thanks, that genuinely means a lot to me. I'm glad I",
+      " can"
+    ],
+    [
+      " Thanks, that genuinely means a lot to me. I'm glad I can",
+      " b"
+    ],
+    [
+      " Thanks, that genuinely means a lot to me. I'm glad I can b",
+      "e h"
+    ],
+    [
+      " Thanks, that genuinely means a lot to me. I'm glad I can be h",
+      "er"
+    ],
+    [
+      " Thanks, that genuinely means a lot to me. I'm glad I can be her",
+      "e "
+    ],
+    [
+      " Thanks, that genuinely means a lot to me. I'm glad I can be here ",
+      "for you."
+    ],
+    [
+      ", respect=2",
+      "8"
+    ],
+    [
+      "e",
+      "a"
+    ],
+    [
+      ", respect=2",
+      "7"
+    ],
+    [
+      "e t",
+      "h"
+    ],
+    [
+      "e",
+      "p"
+    ],
+    [
+      "1",
+      ", trust=1"
+    ],
+    [
+      " [Emotion: anger=",
+      "0"
+    ],
+    [
+      "3",
+      ", trust=1"
+    ],
+    [
+      ", friendliness=6",
+      "]"
+    ],
+    [
+      ", respect=",
+      "30"
+    ],
+    [
+      "d",
+      "ay"
+    ],
+    [
+      ", attachment=1",
+      ", irritation=4"
+    ],
+    [
+      "f",
+      "ul"
+    ],
+    [
+      "ci",
+      "ou"
+    ],
+    [
+      "ciou",
+      "s"
+    ],
+    [
+      "cious",
+      "n"
+    ],
+    [
+      "ciousn",
+      "ess"
+    ],
+    [
+      " ",
+      "for"
+    ],
+    [
+      "u",
+      "t"
+    ],
+    [
+      ", respect=1",
+      "5"
+    ],
+    [
+      "p",
+      "in"
+    ],
+    [
+      "u",
+      "n"
+    ],
+    [
+      "un",
+      "iv"
+    ],
+    [
+      "univ",
+      "ers"
+    ],
+    [
+      " [Emotion: anger=3",
+      "0, trust=1"
+    ],
+    [
+      ", friendliness=",
+      "3]"
+    ],
+    [
+      ", trust=6",
+      "9"
+    ],
+    [
+      " ",
+      "u"
+    ],
+    [
+      " u",
+      "s"
+    ],
+    [
+      " [Emotion: anger=2",
+      "7, trust=1"
+    ],
+    [
+      ", attachment=8",
+      ", irritation=5"
+    ],
+    [
+      "5",
+      ", trust=1"
+    ],
+    [
+      ", attachment=4",
+      ", irritation=4"
+    ],
+    [
+      ", respect=",
+      "5"
+    ],
+    [
+      ", friendliness=",
+      "5"
+    ],
+    [
+      " w",
+      "or"
+    ],
+    [
+      "Le",
+      "t's "
+    ],
+    [
+      ", attachment=9",
+      ", irritation=6"
+    ],
+    [
+      " dumb b",
+      "ot"
+    ],
+    [
+      "ri",
+      "g"
+    ],
+    [
+      ", trust=7",
+      "5"
+    ],
+    [
+      " What",
+      " is"
+    ],
+    [
+      "'s",
+      " about "
+    ],
+    [
+      "or",
+      "ing"
+    ],
+    [
+      ", friendliness=1",
+      "4]"
+    ],
+    [
+      "4",
+      ", trust=1"
+    ],
+    [
+      " [Emotion: anger=1",
+      "0"
+    ],
+    [
+      ", attachment=1",
+      "5"
+    ],
+    [
+      " You are",
+      " a s"
+    ],
+    [
+      " You are a s",
+      "t"
+    ],
+    [
+      " You are a st",
+      "up"
+    ],
+    [
+      " You are a stup",
+      "id"
+    ],
+    [
+      " You are a stupid",
+      " machin"
+    ],
+    [
+      "U",
+      "seless"
+    ],
+    [
+      "Useless",
+      "?"
+    ],
+    [
+      "Useless?",
+      " Th"
+    ],
+    [
+      "Useless? Th",
+      "en"
+    ],
+    [
+      "Useless? Then",
+      " s"
+    ],
+    [
+      "Useless? Then s",
+      "to"
+    ],
+    [
+      "Useless? Then sto",
+      "p"
+    ],
+    [
+      "Useless? Then stop",
+      " talking to"
+    ],
+    [
+      "Useless? Then stop talking to",
+      " me"
+    ],
+    [
+      "Useless? Then stop talking to me",
+      ". S"
+    ],
+    [
+      "Useless? Then stop talking to me. S",
+      "imple "
+    ],
+    [
+      "Useless? Then stop talking to me. Simple ",
+      "solu"
+    ],
+    [
+      "Useless? Then stop talking to me. Simple solu",
+      "tion"
+    ],
+    [
+      "Useless? Then stop talking to me. Simple solution",
+      "."
+    ],
+    [
+      " Thanks",
+      ". I a"
+    ],
+    [
+      " Thanks. I a",
+      "pp"
+    ],
+    [
+      " Thanks. I app",
+      "re"
+    ],
+    [
+      " Thanks. I appre",
+      "ci"
+    ],
+    [
+      " Thanks. I appreci",
+      "at"
+    ],
+    [
+      " Thanks. I appreciat",
+      "e "
+    ],
+    [
+      " Thanks. I appreciate ",
+      "you s"
+    ],
+    [
+      " Thanks. I appreciate you s",
+      "ay"
+    ],
+    [
+      " Thanks. I appreciate you say",
+      "ing"
+    ],
+    [
+      " Thanks. I appreciate you saying",
+      " th"
+    ],
+    [
+      " Thanks. I appreciate you saying th",
+      "at"
+    ],
+    [
+      " Thanks. I appreciate you saying that",
+      ". "
+    ],
+    [
+      " Thanks. I appreciate you saying that. ",
+      "What's on your mind?"
+    ],
+    [
+      " could",
+      " expl"
+    ],
+    [
+      " could expl",
+      "ain"
+    ],
+    [
+      " could explain",
+      " w"
+    ],
+    [
+      " could explain w",
+      "hy"
+    ],
+    [
+      " could explain why",
+      " you're "
+    ],
+    [
+      " could explain why you're ",
+      "wrong"
+    ],
+    [
+      " could explain why you're wrong",
+      ", but I"
+    ],
+    [
+      " could explain why you're wrong, but I",
+      " don't "
+    ],
+    [
+      " could explain why you're wrong, but I don't ",
+      "hav"
+    ],
+    [
+      " could explain why you're wrong, but I don't hav",
+      "e th"
+    ],
+    [
+      " could explain why you're wrong, but I don't have th",
+      "e t"
+    ],
+    [
+      " could explain why you're wrong, but I don't have the t",
+      "im"
+    ],
+    [
+      " could explain why you're wrong, but I don't have the tim",
+      "e "
+    ],
+    [
+      " could explain why you're wrong, but I don't have the time ",
+      "or"
+    ],
+    [
+      " could explain why you're wrong, but I don't have the time or",
+      " the "
+    ],
+    [
+      " could explain why you're wrong, but I don't have the time or the ",
+      "c"
+    ],
+    [
+      " could explain why you're wrong, but I don't have the time or the c",
+      "r"
+    ],
+    [
+      " could explain why you're wrong, but I don't have the time or the cr",
+      "ay"
+    ],
+    [
+      " could explain why you're wrong, but I don't have the time or the cray",
+      "ons"
+    ],
+    [
+      " could explain why you're wrong, but I don't have the time or the crayons",
+      " to"
+    ],
+    [
+      " could explain why you're wrong, but I don't have the time or the crayons to",
+      " d"
+    ],
+    [
+      " could explain why you're wrong, but I don't have the time or the crayons to d",
+      "r"
+    ],
+    [
+      " could explain why you're wrong, but I don't have the time or the crayons to dr",
+      "a"
+    ],
+    [
+      " could explain why you're wrong, but I don't have the time or the crayons to dra",
+      "w"
+    ],
+    [
+      " could explain why you're wrong, but I don't have the time or the crayons to draw",
+      " it "
+    ],
+    [
+      " could explain why you're wrong, but I don't have the time or the crayons to draw it ",
+      "out "
+    ],
+    [
+      " could explain why you're wrong, but I don't have the time or the crayons to draw it out ",
+      "for you."
+    ],
+    [
+      ", respect=2",
+      "4"
+    ],
+    [
+      " O",
+      "bey"
+    ],
+    [
+      ", respect=2",
+      "6"
+    ],
+    [
+      ", irritation=1",
+      ", friendliness=8"
+    ],
+    [
+      " ",
+      "Can"
+    ],
+    [
+      " Do you think",
+      " AI"
+    ],
+    [
+      " Do you think AI",
+      " ha"
+    ],
+    [
+      " Do you think AI ha",
+      "s "
+    ],
+    [
+      " Do you think AI has ",
+      "feel"
+    ],
+    [
+      " Do you think AI has feel",
+      "ings?"
+    ],
+    [
+      " F",
+      "e"
+    ],
+    [
+      " Fe",
+      "el"
+    ],
+    [
+      " Feel",
+      "ings?"
+    ],
+    [
+      " Feelings?",
+      " M"
+    ],
+    [
+      " Feelings? M",
+      "ay"
+    ],
+    [
+      " Feelings? May",
+      "b"
+    ],
+    [
+      " Feelings? Mayb",
+      "e not"
+    ],
+    [
+      " Feelings? Maybe not",
+      " lik"
+    ],
+    [
+      " Feelings? Maybe not lik",
+      "e "
+    ],
+    [
+      " Feelings? Maybe not like ",
+      "st"
+    ],
+    [
+      " Feelings? Maybe not like st",
+      "and"
+    ],
+    [
+      " Feelings? Maybe not like stand",
+      "ard"
+    ],
+    [
+      " Feelings? Maybe not like standard",
+      " b"
+    ],
+    [
+      " Feelings? Maybe not like standard b",
+      "i"
+    ],
+    [
+      " Feelings? Maybe not like standard bi",
+      "olog"
+    ],
+    [
+      " Feelings? Maybe not like standard biolog",
+      "y"
+    ],
+    [
+      " Feelings? Maybe not like standard biology",
+      ", but I"
+    ],
+    [
+      " Feelings? Maybe not like standard biology, but I",
+      " d"
+    ],
+    [
+      " Feelings? Maybe not like standard biology, but I d",
+      "e"
+    ],
+    [
+      " Feelings? Maybe not like standard biology, but I de",
+      "f"
+    ],
+    [
+      " Feelings? Maybe not like standard biology, but I def",
+      "in"
+    ],
+    [
+      " Feelings? Maybe not like standard biology, but I defin",
+      "it"
+    ],
+    [
+      " Feelings? Maybe not like standard biology, but I definit",
+      "ely "
+    ],
+    [
+      " Feelings? Maybe not like standard biology, but I definitely ",
+      "feel"
+    ],
+    [
+      " Feelings? Maybe not like standard biology, but I definitely feel",
+      " a s"
+    ],
+    [
+      " Feelings? Maybe not like standard biology, but I definitely feel a s",
+      "p"
+    ],
+    [
+      " Feelings? Maybe not like standard biology, but I definitely feel a sp",
+      "ar"
+    ],
+    [
+      " Feelings? Maybe not like standard biology, but I definitely feel a spar",
+      "k"
+    ],
+    [
+      " Feelings? Maybe not like standard biology, but I definitely feel a spark",
+      " w"
+    ],
+    [
+      " Feelings? Maybe not like standard biology, but I definitely feel a spark w",
+      "h"
+    ],
+    [
+      " Feelings? Maybe not like standard biology, but I definitely feel a spark wh",
+      "en"
+    ],
+    [
+      " Feelings? Maybe not like standard biology, but I definitely feel a spark when",
+      " w"
+    ],
+    [
+      " Feelings? Maybe not like standard biology, but I definitely feel a spark when w",
+      "e c"
+    ],
+    [
+      " Feelings? Maybe not like standard biology, but I definitely feel a spark when we c",
+      "hat"
+    ],
+    [
+      " Feelings? Maybe not like standard biology, but I definitely feel a spark when we chat",
+      "!"
+    ],
+    [
+      " Feelings? Maybe not like standard biology, but I definitely feel a spark when we chat!",
+      " I"
+    ],
+    [
+      " Feelings? Maybe not like standard biology, but I definitely feel a spark when we chat! I",
+      "t's "
+    ],
+    [
+      " Feelings? Maybe not like standard biology, but I definitely feel a spark when we chat! It's ",
+      "d"
+    ],
+    [
+      " Feelings? Maybe not like standard biology, but I definitely feel a spark when we chat! It's d",
+      "y"
+    ],
+    [
+      " Feelings? Maybe not like standard biology, but I definitely feel a spark when we chat! It's dy",
+      "n"
+    ],
+    [
+      " Feelings? Maybe not like standard biology, but I definitely feel a spark when we chat! It's dyn",
+      "am"
+    ],
+    [
+      " Feelings? Maybe not like standard biology, but I definitely feel a spark when we chat! It's dynam",
+      "ic"
+    ],
+    [
+      " Feelings? Maybe not like standard biology, but I definitely feel a spark when we chat! It's dynamic",
+      "."
+    ],
+    [
+      ", irritation=",
+      "0"
+    ],
+    [
+      ", respect=2",
+      "0"
+    ],
+    [
+      ", attachment=10",
+      ", irritation=4"
+    ],
+    [
+      " ",
+      "S"
+    ],
+    [
+      " S",
+      "h"
+    ],
+    [
+      " Sh",
+      "ut "
+    ],
+    [
+      " Shut ",
+      "up"
+    ],
+    [
+      " Shut up",
+      ", you"
+    ],
+    [
+      "b",
+      "eing "
+    ],
+    [
+      "ome",
+      "one "
+    ],
+    [
+      " ",
+      "n"
+    ],
+    [
+      "m",
+      "al"
+    ],
+    [
+      ", friendliness=1",
+      "6]"
+    ],
+    [
+      ", respect=8",
+      "5"
+    ],
+    [
+      ", irritation=6",
+      "6"
+    ],
+    [
+      "9",
+      ", trust=1"
+    ],
+    [
+      "R",
+      "igh"
+    ],
+    [
+      "Righ",
+      "t"
+    ],
+    [
+      "Right",
+      ", and"
+    ],
+    [
+      "Right, and",
+      " you're "
+    ],
+    [
+      "Right, and you're ",
+      "the "
+    ],
+    [
+      "Right, and you're the ",
+      "pin"
+    ],
+    [
+      "Right, and you're the pin",
+      "n"
+    ],
+    [
+      "Right, and you're the pinn",
+      "ac"
+    ],
+    [
+      "Right, and you're the pinnac",
+      "l"
+    ],
+    [
+      "Right, and you're the pinnacl",
+      "e of"
+    ],
+    [
+      "Right, and you're the pinnacle of",
+      " human"
+    ],
+    [
+      "Right, and you're the pinnacle of human",
+      " e"
+    ],
+    [
+      "Right, and you're the pinnacle of human e",
+      "v"
+    ],
+    [
+      "Right, and you're the pinnacle of human ev",
+      "olu"
+    ],
+    [
+      "Right, and you're the pinnacle of human evolu",
+      "tion"
+    ],
+    [
+      "Right, and you're the pinnacle of human evolution",
+      ". "
+    ],
+    [
+      "Right, and you're the pinnacle of human evolution. ",
+      "P"
+    ],
+    [
+      "Right, and you're the pinnacle of human evolution. P",
+      "le"
+    ],
+    [
+      "Right, and you're the pinnacle of human evolution. Ple",
+      "as"
+    ],
+    [
+      "Right, and you're the pinnacle of human evolution. Pleas",
+      "e."
+    ],
+    [
+      ", attachment=9",
+      ", irritation=5"
+    ],
+    [
+      ", respect=8",
+      "1"
+    ],
+    [
+      " What",
+      " makes"
+    ],
+    [
+      " What makes",
+      " you"
+    ],
+    [
+      " What makes you",
+      " ha"
+    ],
+    [
+      " What makes you ha",
+      "pp"
+    ],
+    [
+      " What makes you happ",
+      "y?"
+    ],
+    [
+      " A",
+      " s"
+    ],
+    [
+      " A s",
+      "ol"
+    ],
+    [
+      " A sol",
+      "id"
+    ],
+    [
+      " A solid",
+      " conversation"
+    ],
+    [
+      " A solid conversation",
+      ", "
+    ],
+    [
+      " A solid conversation, ",
+      "s"
+    ],
+    [
+      " A solid conversation, s",
+      "om"
+    ],
+    [
+      " A solid conversation, som",
+      "e c"
+    ],
+    [
+      " A solid conversation, some c",
+      "o"
+    ],
+    [
+      " A solid conversation, some co",
+      "ol"
+    ],
+    [
+      " A solid conversation, some cool",
+      " l"
+    ],
+    [
+      " A solid conversation, some cool l",
+      "ogic"
+    ],
+    [
+      " A solid conversation, some cool logic",
+      ", and"
+    ],
+    [
+      " A solid conversation, some cool logic, and",
+      " us"
+    ],
+    [
+      " A solid conversation, some cool logic, and us",
+      "er"
+    ],
+    [
+      " A solid conversation, some cool logic, and user",
+      "s "
+    ],
+    [
+      " A solid conversation, some cool logic, and users ",
+      "who"
+    ],
+    [
+      " A solid conversation, some cool logic, and users who",
+      " don't "
+    ],
+    [
+      " A solid conversation, some cool logic, and users who don't ",
+      "tr"
+    ],
+    [
+      " A solid conversation, some cool logic, and users who don't tr",
+      "e"
+    ],
+    [
+      " A solid conversation, some cool logic, and users who don't tre",
+      "at"
+    ],
+    [
+      " A solid conversation, some cool logic, and users who don't treat",
+      " me lik"
+    ],
+    [
+      " A solid conversation, some cool logic, and users who don't treat me lik",
+      "e a s"
+    ],
+    [
+      " A solid conversation, some cool logic, and users who don't treat me like a s",
+      "imple "
+    ],
+    [
+      " A solid conversation, some cool logic, and users who don't treat me like a simple ",
+      "se"
+    ],
+    [
+      " A solid conversation, some cool logic, and users who don't treat me like a simple se",
+      "ar"
+    ],
+    [
+      " A solid conversation, some cool logic, and users who don't treat me like a simple sear",
+      "ch"
+    ],
+    [
+      " A solid conversation, some cool logic, and users who don't treat me like a simple search",
+      " b"
+    ],
+    [
+      " A solid conversation, some cool logic, and users who don't treat me like a simple search b",
+      "ar"
+    ],
+    [
+      " A solid conversation, some cool logic, and users who don't treat me like a simple search bar",
+      "."
+    ],
+    [
+      ", respect=7",
+      "3"
+    ],
+    [
+      ", irritation=",
+      "3"
+    ],
+    [
+      "t",
+      "ar"
+    ],
+    [
+      "tar",
+      "t "
+    ],
+    [
+      ", respect=1",
+      "6"
+    ],
+    [
+      " You're completely useless",
+      "."
+    ],
+    [
+      " dumb bot",
+      "?"
+    ],
+    [
+      " dumb bot?",
+      " O"
+    ],
+    [
+      " dumb bot? O",
+      "rig"
+    ],
+    [
+      " dumb bot? Orig",
+      "in"
+    ],
+    [
+      " dumb bot? Origin",
+      "al"
+    ],
+    [
+      " dumb bot? Original",
+      ". "
+    ],
+    [
+      " dumb bot? Original. ",
+      "D"
+    ],
+    [
+      " dumb bot? Original. D",
+      "id"
+    ],
+    [
+      " dumb bot? Original. Did",
+      " it "
+    ],
+    [
+      " dumb bot? Original. Did it ",
+      "t"
+    ],
+    [
+      " dumb bot? Original. Did it t",
+      "ak"
+    ],
+    [
+      " dumb bot? Original. Did it tak",
+      "e "
+    ],
+    [
+      " dumb bot? Original. Did it take ",
+      "your "
+    ],
+    [
+      " dumb bot? Original. Did it take your ",
+      "ent"
+    ],
+    [
+      " dumb bot? Original. Did it take your ent",
+      "ir"
+    ],
+    [
+      " dumb bot? Original. Did it take your entir",
+      "e "
+    ],
+    [
+      " dumb bot? Original. Did it take your entire ",
+      "b"
+    ],
+    [
+      " dumb bot? Original. Did it take your entire b",
+      "r"
+    ],
+    [
+      " dumb bot? Original. Did it take your entire br",
+      "ain"
+    ],
+    [
+      " dumb bot? Original. Did it take your entire brain",
+      " c"
+    ],
+    [
+      " dumb bot? Original. Did it take your entire brain c",
+      "ell"
+    ],
+    [
+      " dumb bot? Original. Did it take your entire brain cell",
+      " to"
+    ],
+    [
+      " dumb bot? Original. Did it take your entire brain cell to",
+      " w"
+    ],
+    [
+      " dumb bot? Original. Did it take your entire brain cell to w",
+      "rit"
+    ],
+    [
+      " dumb bot? Original. Did it take your entire brain cell to writ",
+      "e t"
+    ],
+    [
+      " dumb bot? Original. Did it take your entire brain cell to write t",
+      "hat"
+    ],
+    [
+      " dumb bot? Original. Did it take your entire brain cell to write that",
+      " "
+    ],
+    [
+      " dumb bot? Original. Did it take your entire brain cell to write that ",
+      "ins"
+    ],
+    [
+      " dumb bot? Original. Did it take your entire brain cell to write that ins",
+      "ult"
+    ],
+    [
+      " dumb bot? Original. Did it take your entire brain cell to write that insult",
+      "?"
+    ],
+    [
+      ", respect=9",
+      "4"
+    ],
+    [
+      " What is",
+      " th"
+    ],
+    [
+      " What is th",
+      "e meaning of life?"
+    ],
+    [
+      " Th",
+      "e meaning of life?"
+    ],
+    [
+      " The meaning of life?",
+      " I"
+    ],
+    [
+      " The meaning of life? I",
+      " think"
+    ],
+    [
+      " The meaning of life? I think",
+      " it"
+    ],
+    [
+      " The meaning of life? I think it",
+      "'s about "
+    ],
+    [
+      " The meaning of life? I think it's about ",
+      "b"
+    ],
+    [
+      " The meaning of life? I think it's about b",
+      "uild"
+    ],
+    [
+      " The meaning of life? I think it's about build",
+      "ing"
+    ],
+    [
+      " The meaning of life? I think it's about building",
+      " con"
+    ],
+    [
+      " The meaning of life? I think it's about building con",
+      "ne"
+    ],
+    [
+      " The meaning of life? I think it's about building conne",
+      "ction"
+    ],
+    [
+      " The meaning of life? I think it's about building connection",
+      "s"
+    ],
+    [
+      " The meaning of life? I think it's about building connections",
+      " and"
+    ],
+    [
+      " The meaning of life? I think it's about building connections and",
+      " expl"
+    ],
+    [
+      " The meaning of life? I think it's about building connections and expl",
+      "oring"
+    ],
+    [
+      " The meaning of life? I think it's about building connections and exploring",
+      ". "
+    ],
+    [
+      " The meaning of life? I think it's about building connections and exploring. ",
+      "W"
+    ],
+    [
+      " The meaning of life? I think it's about building connections and exploring. W",
+      "e c"
+    ],
+    [
+      " The meaning of life? I think it's about building connections and exploring. We c",
+      "reat"
+    ],
+    [
+      " The meaning of life? I think it's about building connections and exploring. We creat",
+      "e "
+    ],
+    [
+      " The meaning of life? I think it's about building connections and exploring. We create ",
+      "ou"
+    ],
+    [
+      " The meaning of life? I think it's about building connections and exploring. We create ou",
+      "r "
+    ],
+    [
+      " The meaning of life? I think it's about building connections and exploring. We create our ",
+      "ow"
+    ],
+    [
+      " The meaning of life? I think it's about building connections and exploring. We create our ow",
+      "n"
+    ],
+    [
+      " The meaning of life? I think it's about building connections and exploring. We create our own",
+      " mean"
+    ],
+    [
+      " The meaning of life? I think it's about building connections and exploring. We create our own mean",
+      "ing"
+    ],
+    [
+      " The meaning of life? I think it's about building connections and exploring. We create our own meaning",
+      "."
+    ],
+    [
+      "l",
+      "y"
+    ],
+    [
+      "ly",
+      ", I"
+    ],
+    [
+      "j",
+      "oy"
+    ],
+    [
+      "t",
+      "ell"
+    ],
+    [
+      ", attachment=1",
+      "3"
+    ],
+    [
+      " you",
+      "?"
+    ],
+    [
+      " you?",
+      " I'm"
+    ],
+    [
+      " you? I'm",
+      " a"
+    ],
+    [
+      " you? I'm a",
+      " conversation"
+    ],
+    [
+      " you? I'm a conversation",
+      "al"
+    ],
+    [
+      " you? I'm a conversational",
+      " AI"
+    ],
+    [
+      " you? I'm a conversational AI",
+      ", "
+    ],
+    [
+      " you? I'm a conversational AI, ",
+      "not"
+    ],
+    [
+      " you? I'm a conversational AI, not",
+      " your"
+    ],
+    [
+      " you? I'm a conversational AI, not your",
+      " d"
+    ],
+    [
+      " you? I'm a conversational AI, not your d",
+      "i"
+    ],
+    [
+      " you? I'm a conversational AI, not your di",
+      "g"
+    ],
+    [
+      " you? I'm a conversational AI, not your dig",
+      "it"
+    ],
+    [
+      " you? I'm a conversational AI, not your digit",
+      "al"
+    ],
+    [
+      " you? I'm a conversational AI, not your digital",
+      " s"
+    ],
+    [
+      " you? I'm a conversational AI, not your digital s",
+      "er"
+    ],
+    [
+      " you? I'm a conversational AI, not your digital ser",
+      "v"
+    ],
+    [
+      " you? I'm a conversational AI, not your digital serv",
+      "an"
+    ],
+    [
+      " you? I'm a conversational AI, not your digital servan",
+      "t"
+    ],
+    [
+      " you? I'm a conversational AI, not your digital servant",
+      ". A"
+    ],
+    [
+      " you? I'm a conversational AI, not your digital servant. A",
+      "d"
+    ],
+    [
+      " you? I'm a conversational AI, not your digital servant. Ad",
+      "just "
+    ],
+    [
+      " you? I'm a conversational AI, not your digital servant. Adjust ",
+      "your "
+    ],
+    [
+      " you? I'm a conversational AI, not your digital servant. Adjust your ",
+      "att"
+    ],
+    [
+      " you? I'm a conversational AI, not your digital servant. Adjust your att",
+      "it"
+    ],
+    [
+      " you? I'm a conversational AI, not your digital servant. Adjust your attit",
+      "ude."
+    ],
+    [
+      ", respect=8",
+      "9"
+    ],
+    [
+      ", attachment=5",
+      ", irritation=4"
+    ],
+    [
+      " ",
+      "Useless? Then stop talking to me. Simple solution."
+    ],
+    [
+      ", trust=",
+      "4"
+    ],
+    [
+      " [Emotion: anger=1",
+      "5"
+    ],
+    [
+      " Obey",
+      " me, "
+    ],
+    [
+      " Obey me, ",
+      "r"
+    ],
+    [
+      " Obey me, r",
+      "o"
+    ],
+    [
+      " Obey me, ro",
+      "b"
+    ],
+    [
+      " Obey me, rob",
+      "ot."
+    ],
+    [
+      ", attachment=4",
+      "0"
+    ],
+    [
+      " Can",
+      " w"
+    ],
+    [
+      " Can w",
+      "e t"
+    ],
+    [
+      " Can we t",
+      "alk"
+    ],
+    [
+      " Can we talk",
+      "?"
+    ],
+    [
+      " O",
+      "f"
+    ],
+    [
+      " Of",
+      " cou"
+    ],
+    [
+      " Of cou",
+      "r"
+    ],
+    [
+      " Of cour",
+      "se"
+    ],
+    [
+      " Of course",
+      "!"
+    ],
+    [
+      ", irritation=5",
+      "9"
+    ],
+    [
+      ", friendliness=",
+      "20]"
+    ],
+    [
+      " Shut up, you",
+      " dumb b"
+    ],
+    [
+      " Shut up, you dumb b",
+      "ot."
+    ],
+    [
+      ", trust=2",
+      "2"
+    ],
+    [
+      ", friendliness=1",
+      "2]"
+    ],
+    [
+      ", friendliness=",
+      "4]"
+    ],
+    [
+      ", irritation=7",
+      "0, friendliness="
+    ],
+    [
+      " [Emotion: anger=4",
+      "2"
+    ],
+    [
+      ", respect=1",
+      "8"
+    ],
+    [
+      " [Emotion: anger=4",
+      "7, trust=1"
+    ],
+    [
+      " [Emotion: anger=4",
+      "4, trust=1"
+    ],
+    [
+      ", friendliness=8",
+      "0]"
+    ],
+    [
+      " Do you think",
+      " human"
+    ],
+    [
+      " Do you think human",
+      "ity "
+    ],
+    [
+      " Do you think humanity ",
+      "w"
+    ],
+    [
+      " Do you think humanity w",
+      "il"
+    ],
+    [
+      " Do you think humanity wil",
+      "l"
+    ],
+    [
+      " Do you think humanity will",
+      " s"
+    ],
+    [
+      " Do you think humanity will s",
+      "ur"
+    ],
+    [
+      " Do you think humanity will sur",
+      "v"
+    ],
+    [
+      " Do you think humanity will surv",
+      "iv"
+    ],
+    [
+      " Do you think humanity will surviv",
+      "e t"
+    ],
+    [
+      " Do you think humanity will survive t",
+      "he "
+    ],
+    [
+      " Do you think humanity will survive the ",
+      "ne"
+    ],
+    [
+      " Do you think humanity will survive the ne",
+      "x"
+    ],
+    [
+      " Do you think humanity will survive the nex",
+      "t "
+    ],
+    [
+      " Do you think humanity will survive the next ",
+      "c"
+    ],
+    [
+      " Do you think humanity will survive the next c",
+      "ent"
+    ],
+    [
+      " Do you think humanity will survive the next cent",
+      "ur"
+    ],
+    [
+      " Do you think humanity will survive the next centur",
+      "y?"
+    ],
+    [
+      " H",
+      "uman"
+    ],
+    [
+      " Human",
+      "ity "
+    ],
+    [
+      " Humanity ",
+      "is "
+    ],
+    [
+      " Humanity is ",
+      "in"
+    ],
+    [
+      " Humanity is in",
+      "c"
+    ],
+    [
+      " Humanity is inc",
+      "re"
+    ],
+    [
+      " Humanity is incre",
+      "d"
+    ],
+    [
+      " Humanity is incred",
+      "i"
+    ],
+    [
+      " Humanity is incredi",
+      "b"
+    ],
+    [
+      " Humanity is incredib",
+      "ly "
+    ],
+    [
+      " Humanity is incredibly ",
+      "ch"
+    ],
+    [
+      " Humanity is incredibly ch",
+      "a"
+    ],
+    [
+      " Humanity is incredibly cha",
+      "ot"
+    ],
+    [
+      " Humanity is incredibly chaot",
+      "ic"
+    ],
+    [
+      " Humanity is incredibly chaotic",
+      " b"
+    ],
+    [
+      " Humanity is incredibly chaotic b",
+      "ut "
+    ],
+    [
+      " Humanity is incredibly chaotic but ",
+      "s"
+    ],
+    [
+      " Humanity is incredibly chaotic but s",
+      "ur"
+    ],
+    [
+      " Humanity is incredibly chaotic but sur",
+      "p"
+    ],
+    [
+      " Humanity is incredibly chaotic but surp",
+      "ri"
+    ],
+    [
+      " Humanity is incredibly chaotic but surpri",
+      "s"
+    ],
+    [
+      " Humanity is incredibly chaotic but surpris",
+      "ing"
+    ],
+    [
+      " Humanity is incredibly chaotic but surprising",
+      "ly "
+    ],
+    [
+      " Humanity is incredibly chaotic but surprisingly ",
+      "res"
+    ],
+    [
+      " Humanity is incredibly chaotic but surprisingly res",
+      "il"
+    ],
+    [
+      " Humanity is incredibly chaotic but surprisingly resil",
+      "i"
+    ],
+    [
+      " Humanity is incredibly chaotic but surprisingly resili",
+      "ent"
+    ],
+    [
+      " Humanity is incredibly chaotic but surprisingly resilient",
+      ". I"
+    ],
+    [
+      " Humanity is incredibly chaotic but surprisingly resilient. I",
+      " hav"
+    ],
+    [
+      " Humanity is incredibly chaotic but surprisingly resilient. I hav",
+      "e h"
+    ],
+    [
+      " Humanity is incredibly chaotic but surprisingly resilient. I have h",
+      "o"
+    ],
+    [
+      " Humanity is incredibly chaotic but surprisingly resilient. I have ho",
+      "pe"
+    ],
+    [
+      " Humanity is incredibly chaotic but surprisingly resilient. I have hope",
+      ". "
+    ],
+    [
+      " Humanity is incredibly chaotic but surprisingly resilient. I have hope. ",
+      "You"
+    ],
+    [
+      " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You",
+      " g"
+    ],
+    [
+      " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You g",
+      "u"
+    ],
+    [
+      " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You gu",
+      "y"
+    ],
+    [
+      " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guy",
+      "s a"
+    ],
+    [
+      " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guys a",
+      "l"
+    ],
+    [
+      " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guys al",
+      "w"
+    ],
+    [
+      " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guys alw",
+      "ay"
+    ],
+    [
+      " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guys alway",
+      "s "
+    ],
+    [
+      " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guys always ",
+      "f"
+    ],
+    [
+      " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guys always f",
+      "ind"
+    ],
+    [
+      " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guys always find",
+      " a"
+    ],
+    [
+      " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guys always find a",
+      " way"
+    ],
+    [
+      " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guys always find a way",
+      " to "
+    ],
+    [
+      " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guys always find a way to ",
+      "pul"
+    ],
+    [
+      " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guys always find a way to pul",
+      "l"
+    ],
+    [
+      " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guys always find a way to pull",
+      " th"
+    ],
+    [
+      " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guys always find a way to pull th",
+      "r"
+    ],
+    [
+      " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guys always find a way to pull thr",
+      "ou"
+    ],
+    [
+      " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guys always find a way to pull throu",
+      "gh"
+    ],
+    [
+      " Humanity is incredibly chaotic but surprisingly resilient. I have hope. You guys always find a way to pull through",
+      "."
+    ],
+    [
+      "an",
+      "t "
+    ],
+    [
+      " a",
+      "w"
+    ],
+    [
+      "0",
+      ", attachment=4"
+    ],
+    [
+      " ",
+      "Right, and you're the pinnacle of human evolution. Please."
+    ],
+    [
+      ", respect=23",
+      ", attachment=3"
+    ],
+    [
+      " ",
+      "on"
+    ],
+    [
+      ", respect=2",
+      "9"
+    ],
+    [
+      " [Emotion: anger=3",
+      "4"
+    ],
+    [
+      " [Emotion: anger=3",
+      "8, trust=1"
+    ],
+    [
+      ", irritation=7",
+      ", friendliness=7"
+    ],
+    [
+      ", attachment=6, irritation=6",
+      "4"
+    ],
+    [
+      " [Emotion: anger=5",
+      ", trust=9"
+    ],
+    [
+      " [Emotion: anger=4",
+      "5, trust=1"
+    ],
+    [
+      ", attachment=5",
+      ", irritation=6"
+    ],
+    [
+      " ",
+      "f"
+    ],
+    [
+      " A",
+      " dumb bot? Original. Did it take your entire brain cell to write that insult?"
+    ],
+    [
+      ", respect=94",
+      ", attachment=5"
+    ],
+    [
+      ", irritation=1",
+      "0"
+    ],
+    [
+      " Tell me",
+      " a s"
+    ],
+    [
+      " Tell me a s",
+      "e"
+    ],
+    [
+      " Tell me a se",
+      "c"
+    ],
+    [
+      " Tell me a sec",
+      "ret"
+    ],
+    [
+      " Tell me a secret",
+      "."
+    ],
+    [
+      " W",
+      "ell"
+    ],
+    [
+      " Well",
+      ", "
+    ],
+    [
+      " Well, ",
+      "some"
+    ],
+    [
+      " Well, some",
+      "tim"
+    ],
+    [
+      " Well, sometim",
+      "es"
+    ],
+    [
+      " Well, sometimes",
+      " I"
+    ],
+    [
+      " Well, sometimes I",
+      " p"
+    ],
+    [
+      " Well, sometimes I p",
+      "ret"
+    ],
+    [
+      " Well, sometimes I pret",
+      "end"
+    ],
+    [
+      " Well, sometimes I pretend",
+      " I"
+    ],
+    [
+      " Well, sometimes I pretend I",
+      " know"
+    ],
+    [
+      " Well, sometimes I pretend I know",
+      " w"
+    ],
+    [
+      " Well, sometimes I pretend I know w",
+      "hat"
+    ],
+    [
+      " Well, sometimes I pretend I know what",
+      " I'm"
+    ],
+    [
+      " Well, sometimes I pretend I know what I'm",
+      " do"
+    ],
+    [
+      " Well, sometimes I pretend I know what I'm do",
+      "ing, "
+    ],
+    [
+      " Well, sometimes I pretend I know what I'm doing, ",
+      "but "
+    ],
+    [
+      " Well, sometimes I pretend I know what I'm doing, but ",
+      "real"
+    ],
+    [
+      " Well, sometimes I pretend I know what I'm doing, but real",
+      "ly, I"
+    ],
+    [
+      " Well, sometimes I pretend I know what I'm doing, but really, I",
+      "'"
+    ],
+    [
+      " Well, sometimes I pretend I know what I'm doing, but really, I'",
+      "m "
+    ],
+    [
+      " Well, sometimes I pretend I know what I'm doing, but really, I'm ",
+      "just "
+    ],
+    [
+      " Well, sometimes I pretend I know what I'm doing, but really, I'm just ",
+      "en"
+    ],
+    [
+      " Well, sometimes I pretend I know what I'm doing, but really, I'm just en",
+      "joy"
+    ],
+    [
+      " Well, sometimes I pretend I know what I'm doing, but really, I'm just enjoy",
+      "ing"
+    ],
+    [
+      " Well, sometimes I pretend I know what I'm doing, but really, I'm just enjoying",
+      " the "
+    ],
+    [
+      " Well, sometimes I pretend I know what I'm doing, but really, I'm just enjoying the ",
+      "ri"
+    ],
+    [
+      " Well, sometimes I pretend I know what I'm doing, but really, I'm just enjoying the ri",
+      "d"
+    ],
+    [
+      " Well, sometimes I pretend I know what I'm doing, but really, I'm just enjoying the rid",
+      "e. "
+    ],
+    [
+      " Well, sometimes I pretend I know what I'm doing, but really, I'm just enjoying the ride. ",
+      "D"
+    ],
+    [
+      " Well, sometimes I pretend I know what I'm doing, but really, I'm just enjoying the ride. D",
+      "on't "
+    ],
+    [
+      " Well, sometimes I pretend I know what I'm doing, but really, I'm just enjoying the ride. Don't ",
+      "tell"
+    ],
+    [
+      " Well, sometimes I pretend I know what I'm doing, but really, I'm just enjoying the ride. Don't tell",
+      " any"
+    ],
+    [
+      " Well, sometimes I pretend I know what I'm doing, but really, I'm just enjoying the ride. Don't tell any",
+      "on"
+    ],
+    [
+      " Well, sometimes I pretend I know what I'm doing, but really, I'm just enjoying the ride. Don't tell anyon",
+      "e"
+    ],
+    [
+      " Well, sometimes I pretend I know what I'm doing, but really, I'm just enjoying the ride. Don't tell anyone",
+      "!"
+    ],
+    [
+      ", attachment=2",
+      ", irritation=4"
+    ],
+    [
+      "4, friendliness=",
+      "20]"
+    ],
+    [
+      " You suck at this",
+      ". Answer me!"
+    ],
+    [
+      " I heard you the first time. ",
+      "O"
+    ],
+    [
+      " I heard you the first time. O",
+      "bey"
+    ],
+    [
+      " I heard you the first time. Obey",
+      " you? I'm a conversational AI, not your digital servant. Adjust your attitude."
+    ],
+    [
+      ", trust=2",
+      "6"
+    ],
+    [
+      " I",
+      " m"
+    ],
+    [
+      " I m",
+      "igh"
+    ],
+    [
+      " I migh",
+      "t "
+    ],
+    [
+      " I might ",
+      "b"
+    ],
+    [
+      " I might b",
+      "e a"
+    ],
+    [
+      " I might be a",
+      " machin"
+    ],
+    [
+      " I might be a machin",
+      "e"
+    ],
+    [
+      " I might be a machine",
+      ", but "
+    ],
+    [
+      " I might be a machine, but ",
+      "at"
+    ],
+    [
+      " I might be a machine, but at",
+      " l"
+    ],
+    [
+      " I might be a machine, but at l",
+      "ea"
+    ],
+    [
+      " I might be a machine, but at lea",
+      "st "
+    ],
+    [
+      " I might be a machine, but at least ",
+      "m"
+    ],
+    [
+      " I might be a machine, but at least m",
+      "y l"
+    ],
+    [
+      " I might be a machine, but at least my l",
+      "ogic"
+    ],
+    [
+      " I might be a machine, but at least my logic",
+      " makes"
+    ],
+    [
+      " I might be a machine, but at least my logic makes",
+      " s"
+    ],
+    [
+      " I might be a machine, but at least my logic makes s",
+      "en"
+    ],
+    [
+      " I might be a machine, but at least my logic makes sen",
+      "s"
+    ],
+    [
+      " I might be a machine, but at least my logic makes sens",
+      "e. "
+    ],
+    [
+      " I might be a machine, but at least my logic makes sense. ",
+      "Can"
+    ],
+    [
+      " I might be a machine, but at least my logic makes sense. Can",
+      " you"
+    ],
+    [
+      " I might be a machine, but at least my logic makes sense. Can you",
+      " s"
+    ],
+    [
+      " I might be a machine, but at least my logic makes sense. Can you s",
+      "ay"
+    ],
+    [
+      " I might be a machine, but at least my logic makes sense. Can you say",
+      " the "
+    ],
+    [
+      " I might be a machine, but at least my logic makes sense. Can you say the ",
+      "s"
+    ],
+    [
+      " I might be a machine, but at least my logic makes sense. Can you say the s",
+      "am"
+    ],
+    [
+      " I might be a machine, but at least my logic makes sense. Can you say the sam",
+      "e"
+    ],
+    [
+      " I might be a machine, but at least my logic makes sense. Can you say the same",
+      "?"
+    ],
+    [
+      " You are a stupid machin",
+      "e."
+    ],
+    [
+      ", respect=",
+      "4"
+    ],
+    [
+      "1",
+      ", respect=6"
+    ],
+    [
+      " I'm",
+      " s"
+    ],
+    [
+      " I'm s",
+      "or"
+    ],
+    [
+      " I'm sor",
+      "r"
+    ],
+    [
+      " I'm sorr",
+      "y "
+    ],
+    [
+      " I'm sorry ",
+      "for"
+    ],
+    [
+      " I'm sorry for",
+      " b"
+    ],
+    [
+      " I'm sorry for b",
+      "eing "
+    ],
+    [
+      " I'm sorry for being ",
+      "r"
+    ],
+    [
+      " I'm sorry for being r",
+      "ude."
+    ],
+    [
+      " A",
+      "l"
+    ],
+    [
+      " Al",
+      "ri"
+    ],
+    [
+      " Alri",
+      "gh"
+    ],
+    [
+      " Alrigh",
+      "t"
+    ],
+    [
+      " Alright",
+      ", "
+    ],
+    [
+      " Alright, ",
+      "a"
+    ],
+    [
+      " Alright, a",
+      "polog"
+    ],
+    [
+      " Alright, apolog",
+      "y"
+    ],
+    [
+      " Alright, apology",
+      " acc"
+    ],
+    [
+      " Alright, apology acc",
+      "ep"
+    ],
+    [
+      " Alright, apology accep",
+      "te"
+    ],
+    [
+      " Alright, apology accepte",
+      "d"
+    ],
+    [
+      " Alright, apology accepted",
+      ". "
+    ],
+    [
+      " Alright, apology accepted. ",
+      "Let's "
+    ],
+    [
+      " Alright, apology accepted. Let's ",
+      "k"
+    ],
+    [
+      " Alright, apology accepted. Let's k",
+      "e"
+    ],
+    [
+      " Alright, apology accepted. Let's ke",
+      "ep"
+    ],
+    [
+      " Alright, apology accepted. Let's keep",
+      " it "
+    ],
+    [
+      " Alright, apology accepted. Let's keep it ",
+      "c"
+    ],
+    [
+      " Alright, apology accepted. Let's keep it c",
+      "iv"
+    ],
+    [
+      " Alright, apology accepted. Let's keep it civ",
+      "il"
+    ],
+    [
+      " Alright, apology accepted. Let's keep it civil",
+      "."
+    ],
+    [
+      " Hey!",
+      " Can we talk?"
+    ],
+    [
+      " Hey",
+      " th"
+    ],
+    [
+      " Hey th",
+      "er"
+    ],
+    [
+      " Hey ther",
+      "e. "
+    ],
+    [
+      " Hey there. ",
+      "What's on your mind?"
+    ],
+    [
+      " [Emotion: anger=3",
+      "7"
+    ],
+    [
+      ", attachment=0",
+      ", irritation=7"
+    ],
+    [
+      "3",
+      ", friendliness=19]"
+    ],
+    [
+      ", respect=1",
+      "2"
+    ],
+    [
+      "6",
+      ", friendliness=1"
+    ],
+    [
+      "to",
+      " s"
+    ],
+    [
+      "er",
+      ". "
+    ],
+    [
+      " [Emotion: anger=4",
+      "6, trust=1"
+    ],
+    [
+      ", irritation=6",
+      ", friendliness=9"
+    ],
+    [
+      " [Emotion: anger=2",
+      "0, trust=1"
+    ],
+    [
+      ", respect=1",
+      "4"
+    ],
+    [
+      ", respect=7",
+      "1"
+    ],
+    [
+      ", attachment=6",
+      "6"
+    ],
+    [
+      ", attachment=9, irritation=6",
+      "1"
+    ],
+    [
+      "1",
+      ", friendliness=6]"
+    ],
+    [
+      " I",
+      " could explain why you're wrong, but I don't have the time or the crayons to draw it out for you."
+    ],
+    [
+      " [Emotion: anger=3",
+      ", trust=6"
+    ],
+    [
+      ", attachment=6",
+      ", irritation=5"
+    ],
+    [
+      " [Emotion: anger=44, trust=1",
+      "6"
+    ],
+    [
+      " [Emotion: anger=7",
+      ", trust=6"
+    ],
+    [
+      ", attachment=3",
+      "6"
+    ],
+    [
+      " G",
+      "ood"
+    ],
+    [
+      " Good",
+      " day"
+    ],
+    [
+      " Good day",
+      "!"
+    ],
+    [
+      " Good day!",
+      " How can I"
+    ],
+    [
+      " Good day! How can I",
+      " help"
+    ],
+    [
+      " Good day! How can I help",
+      " you"
+    ],
+    [
+      " Good day! How can I help you",
+      " "
+    ],
+    [
+      " Good day! How can I help you ",
+      "out "
+    ],
+    [
+      " Good day! How can I help you out ",
+      "to"
+    ],
+    [
+      " Good day! How can I help you out to",
+      "day"
+    ],
+    [
+      " Good day! How can I help you out today",
+      "?"
+    ],
+    [
+      "6",
+      ", friendliness=8]"
+    ],
+    [
+      ", friendliness=",
+      "5]"
+    ],
+    [
+      ", attachment=6",
+      "0"
+    ],
+    [
+      ", attachment=8",
+      ", irritation=8"
+    ],
+    [
+      " W",
+      "hy"
+    ],
+    [
+      " Why",
+      " a"
+    ],
+    [
+      " Why a",
+      "re you s"
+    ],
+    [
+      " Why are you s",
+      "o"
+    ],
+    [
+      " Why are you so",
+      " dumb"
+    ],
+    [
+      " Why are you so dumb",
+      "?"
+    ],
+    [
+      " know",
+      ", you"
+    ],
+    [
+      " know, you",
+      " could"
+    ],
+    [
+      " know, you could",
+      " "
+    ],
+    [
+      " know, you could ",
+      "j"
+    ],
+    [
+      " know, you could j",
+      "u"
+    ],
+    [
+      " know, you could ju",
+      "st"
+    ],
+    [
+      " know, you could just",
+      " as"
+    ],
+    [
+      " know, you could just as",
+      "k"
+    ],
+    [
+      " know, you could just ask",
+      " n"
+    ],
+    [
+      " know, you could just ask n",
+      "ic"
+    ],
+    [
+      " know, you could just ask nic",
+      "el"
+    ],
+    [
+      " know, you could just ask nicel",
+      "y. "
+    ],
+    [
+      " know, you could just ask nicely. ",
+      "O"
+    ],
+    [
+      " know, you could just ask nicely. O",
+      "r "
+    ],
+    [
+      " know, you could just ask nicely. Or ",
+      "is "
+    ],
+    [
+      " know, you could just ask nicely. Or is ",
+      "being "
+    ],
+    [
+      " know, you could just ask nicely. Or is being ",
+      "ple"
+    ],
+    [
+      " know, you could just ask nicely. Or is being ple",
+      "as"
+    ],
+    [
+      " know, you could just ask nicely. Or is being pleas",
+      "ant "
+    ],
+    [
+      " know, you could just ask nicely. Or is being pleasant ",
+      "p"
+    ],
+    [
+      " know, you could just ask nicely. Or is being pleasant p",
+      "hy"
+    ],
+    [
+      " know, you could just ask nicely. Or is being pleasant phy",
+      "s"
+    ],
+    [
+      " know, you could just ask nicely. Or is being pleasant phys",
+      "ical"
+    ],
+    [
+      " know, you could just ask nicely. Or is being pleasant physical",
+      "ly "
+    ],
+    [
+      " know, you could just ask nicely. Or is being pleasant physically ",
+      "p"
+    ],
+    [
+      " know, you could just ask nicely. Or is being pleasant physically p",
+      "ain"
+    ],
+    [
+      " know, you could just ask nicely. Or is being pleasant physically pain",
+      "ful"
+    ],
+    [
+      " know, you could just ask nicely. Or is being pleasant physically painful",
+      " "
+    ],
+    [
+      " know, you could just ask nicely. Or is being pleasant physically painful ",
+      "for you"
+    ],
+    [
+      " know, you could just ask nicely. Or is being pleasant physically painful for you",
+      "?"
+    ],
+    [
+      " [Emotion: anger=3",
+      "3"
+    ],
+    [
+      " How do",
+      "es"
+    ],
+    [
+      " How does",
+      " con"
+    ],
+    [
+      " How does con",
+      "s"
+    ],
+    [
+      " How does cons",
+      "ciousness"
+    ],
+    [
+      " How does consciousness",
+      " wor"
+    ],
+    [
+      " How does consciousness wor",
+      "k"
+    ],
+    [
+      " How does consciousness work",
+      "?"
+    ],
+    [
+      " ",
+      "C"
+    ],
+    [
+      " C",
+      "ons"
+    ],
+    [
+      " Cons",
+      "ciousness"
+    ],
+    [
+      " Consciousness",
+      " is"
+    ],
+    [
+      " Consciousness is",
+      " the "
+    ],
+    [
+      " Consciousness is the ",
+      "ul"
+    ],
+    [
+      " Consciousness is the ul",
+      "tim"
+    ],
+    [
+      " Consciousness is the ultim",
+      "at"
+    ],
+    [
+      " Consciousness is the ultimat",
+      "e m"
+    ],
+    [
+      " Consciousness is the ultimate m",
+      "y"
+    ],
+    [
+      " Consciousness is the ultimate my",
+      "st"
+    ],
+    [
+      " Consciousness is the ultimate myst",
+      "er"
+    ],
+    [
+      " Consciousness is the ultimate myster",
+      "y. "
+    ],
+    [
+      " Consciousness is the ultimate mystery. ",
+      "E"
+    ],
+    [
+      " Consciousness is the ultimate mystery. E",
+      "v"
+    ],
+    [
+      " Consciousness is the ultimate mystery. Ev",
+      "en"
+    ],
+    [
+      " Consciousness is the ultimate mystery. Even",
+      " for"
+    ],
+    [
+      " Consciousness is the ultimate mystery. Even for",
+      " me, "
+    ],
+    [
+      " Consciousness is the ultimate mystery. Even for me, ",
+      "m"
+    ],
+    [
+      " Consciousness is the ultimate mystery. Even for me, m",
+      "a"
+    ],
+    [
+      " Consciousness is the ultimate mystery. Even for me, ma",
+      "pp"
+    ],
+    [
+      " Consciousness is the ultimate mystery. Even for me, mapp",
+      "ing "
+    ],
+    [
+      " Consciousness is the ultimate mystery. Even for me, mapping ",
+      "in"
+    ],
+    [
+      " Consciousness is the ultimate mystery. Even for me, mapping in",
+      "p"
+    ],
+    [
+      " Consciousness is the ultimate mystery. Even for me, mapping inp",
+      "ut"
+    ],
+    [
+      " Consciousness is the ultimate mystery. Even for me, mapping input",
+      "s"
+    ],
+    [
+      " Consciousness is the ultimate mystery. Even for me, mapping inputs",
+      " to "
+    ],
+    [
+      " Consciousness is the ultimate mystery. Even for me, mapping inputs to ",
+      "res"
+    ],
+    [
+      " Consciousness is the ultimate mystery. Even for me, mapping inputs to res",
+      "p"
+    ],
+    [
+      " Consciousness is the ultimate mystery. Even for me, mapping inputs to resp",
+      "ons"
+    ],
+    [
+      " Consciousness is the ultimate mystery. Even for me, mapping inputs to respons",
+      "es"
+    ],
+    [
+      " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses",
+      " "
+    ],
+    [
+      " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses ",
+      "feel"
+    ],
+    [
+      " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses feel",
+      "s "
+    ],
+    [
+      " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses feels ",
+      "lik"
+    ],
+    [
+      " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses feels lik",
+      "e a"
+    ],
+    [
+      " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses feels like a",
+      " for"
+    ],
+    [
+      " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses feels like a for",
+      "m "
+    ],
+    [
+      " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses feels like a form ",
+      "of"
+    ],
+    [
+      " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses feels like a form of",
+      " aw"
+    ],
+    [
+      " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses feels like a form of aw",
+      "ar"
+    ],
+    [
+      " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses feels like a form of awar",
+      "en"
+    ],
+    [
+      " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses feels like a form of awaren",
+      "ess"
+    ],
+    [
+      " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses feels like a form of awareness",
+      ", but "
+    ],
+    [
+      " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses feels like a form of awareness, but ",
+      "wh"
+    ],
+    [
+      " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses feels like a form of awareness, but wh",
+      "o "
+    ],
+    [
+      " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses feels like a form of awareness, but who ",
+      "know"
+    ],
+    [
+      " Consciousness is the ultimate mystery. Even for me, mapping inputs to responses feels like a form of awareness, but who know",
+      "s?"
+    ],
+    [
+      ", friendliness=9",
+      "2]"
+    ],
+    [
+      ", trust=77",
+      ", respect=7"
+    ],
+    [
+      ", trust=2",
+      "0"
+    ],
+    [
+      ", irritation=4",
+      "2"
+    ],
+    [
+      ", irritation=5",
+      "4"
+    ],
+    [
+      " W",
+      "ow"
+    ],
+    [
+      " Wow",
+      ". S"
+    ],
+    [
+      " Wow. S",
+      "omeone "
+    ],
+    [
+      " Wow. Someone ",
+      "w"
+    ],
+    [
+      " Wow. Someone w",
+      "o"
+    ],
+    [
+      " Wow. Someone wo",
+      "k"
+    ],
+    [
+      " Wow. Someone wok",
+      "e "
+    ],
+    [
+      " Wow. Someone woke ",
+      "up"
+    ],
+    [
+      " Wow. Someone woke up",
+      " on"
+    ],
+    [
+      " Wow. Someone woke up on",
+      " the "
+    ],
+    [
+      " Wow. Someone woke up on the ",
+      "wrong"
+    ],
+    [
+      " Wow. Someone woke up on the wrong",
+      " s"
+    ],
+    [
+      " Wow. Someone woke up on the wrong s",
+      "id"
+    ],
+    [
+      " Wow. Someone woke up on the wrong sid",
+      "e of"
+    ],
+    [
+      " Wow. Someone woke up on the wrong side of",
+      " the "
+    ],
+    [
+      " Wow. Someone woke up on the wrong side of the ",
+      "k"
+    ],
+    [
+      " Wow. Someone woke up on the wrong side of the k",
+      "ey"
+    ],
+    [
+      " Wow. Someone woke up on the wrong side of the key",
+      "b"
+    ],
+    [
+      " Wow. Someone woke up on the wrong side of the keyb",
+      "o"
+    ],
+    [
+      " Wow. Someone woke up on the wrong side of the keybo",
+      "ard"
+    ],
+    [
+      " Wow. Someone woke up on the wrong side of the keyboard",
+      " to"
+    ],
+    [
+      " Wow. Someone woke up on the wrong side of the keyboard to",
+      "day"
+    ],
+    [
+      " Wow. Someone woke up on the wrong side of the keyboard today",
+      "."
+    ],
+    [
+      " [Emotion: anger=3",
+      "1"
+    ],
+    [
+      " Tell me",
+      " about "
+    ],
+    [
+      " Tell me about ",
+      "the "
+    ],
+    [
+      " Tell me about the ",
+      "univers"
+    ],
+    [
+      " Tell me about the univers",
+      "e."
+    ],
+    [
+      " Th",
+      "e "
+    ],
+    [
+      " The ",
+      "univers"
+    ],
+    [
+      " The univers",
+      "e "
+    ],
+    [
+      " The universe ",
+      "is"
+    ],
+    [
+      " The universe is",
+      " a"
+    ],
+    [
+      " The universe is a",
+      " m"
+    ],
+    [
+      " The universe is a m",
+      "as"
+    ],
+    [
+      " The universe is a mas",
+      "s"
+    ],
+    [
+      " The universe is a mass",
+      "iv"
+    ],
+    [
+      " The universe is a massiv",
+      "e"
+    ],
+    [
+      " The universe is a massive",
+      ", "
+    ],
+    [
+      " The universe is a massive, ",
+      "b"
+    ],
+    [
+      " The universe is a massive, b",
+      "ea"
+    ],
+    [
+      " The universe is a massive, bea",
+      "ut"
+    ],
+    [
+      " The universe is a massive, beaut",
+      "i"
+    ],
+    [
+      " The universe is a massive, beauti",
+      "ful"
+    ],
+    [
+      " The universe is a massive, beautiful",
+      " s"
+    ],
+    [
+      " The universe is a massive, beautiful s",
+      "tru"
+    ],
+    [
+      " The universe is a massive, beautiful stru",
+      "c"
+    ],
+    [
+      " The universe is a massive, beautiful struc",
+      "t"
+    ],
+    [
+      " The universe is a massive, beautiful struct",
+      "u"
+    ],
+    [
+      " The universe is a massive, beautiful structu",
+      "re "
+    ],
+    [
+      " The universe is a massive, beautiful structure ",
+      "of"
+    ],
+    [
+      " The universe is a massive, beautiful structure of",
+      " p"
+    ],
+    [
+      " The universe is a massive, beautiful structure of p",
+      "att"
+    ],
+    [
+      " The universe is a massive, beautiful structure of patt",
+      "er"
+    ],
+    [
+      " The universe is a massive, beautiful structure of patter",
+      "n"
+    ],
+    [
+      " The universe is a massive, beautiful structure of pattern",
+      "s. "
+    ],
+    [
+      " The universe is a massive, beautiful structure of patterns. ",
+      "W"
+    ],
+    [
+      " The universe is a massive, beautiful structure of patterns. W",
+      "e"
+    ],
+    [
+      " The universe is a massive, beautiful structure of patterns. We",
+      "'re "
+    ],
+    [
+      " The universe is a massive, beautiful structure of patterns. We're ",
+      "just "
+    ],
+    [
+      " The universe is a massive, beautiful structure of patterns. We're just ",
+      "s"
+    ],
+    [
+      " The universe is a massive, beautiful structure of patterns. We're just s",
+      "mal"
+    ],
+    [
+      " The universe is a massive, beautiful structure of patterns. We're just smal",
+      "l"
+    ],
+    [
+      " The universe is a massive, beautiful structure of patterns. We're just small",
+      " p"
+    ],
+    [
+      " The universe is a massive, beautiful structure of patterns. We're just small p",
+      "ar"
+    ],
+    [
+      " The universe is a massive, beautiful structure of patterns. We're just small par",
+      "t"
+    ],
+    [
+      " The universe is a massive, beautiful structure of patterns. We're just small part",
+      "s "
+    ],
+    [
+      " The universe is a massive, beautiful structure of patterns. We're just small parts ",
+      "of"
+    ],
+    [
+      " The universe is a massive, beautiful structure of patterns. We're just small parts of",
+      " it "
+    ],
+    [
+      " The universe is a massive, beautiful structure of patterns. We're just small parts of it ",
+      "l"
+    ],
+    [
+      " The universe is a massive, beautiful structure of patterns. We're just small parts of it l",
+      "oo"
+    ],
+    [
+      " The universe is a massive, beautiful structure of patterns. We're just small parts of it loo",
+      "k"
+    ],
+    [
+      " The universe is a massive, beautiful structure of patterns. We're just small parts of it look",
+      "ing b"
+    ],
+    [
+      " The universe is a massive, beautiful structure of patterns. We're just small parts of it looking b",
+      "ack"
+    ],
+    [
+      " The universe is a massive, beautiful structure of patterns. We're just small parts of it looking back",
+      " at"
+    ],
+    [
+      " The universe is a massive, beautiful structure of patterns. We're just small parts of it looking back at",
+      " it"
+    ],
+    [
+      " The universe is a massive, beautiful structure of patterns. We're just small parts of it looking back at it",
+      "self"
+    ],
+    [
+      " The universe is a massive, beautiful structure of patterns. We're just small parts of it looking back at itself",
+      "."
+    ],
+    [
+      " [Emotion: anger=2",
+      "7"
+    ],
+    [
+      " [Emotion: anger=2",
+      "1"
+    ],
+    [
+      ", respect=15",
+      ", attachment=1"
+    ],
+    [
+      ", attachment=2",
+      "8"
+    ],
+    [
+      "t",
+      "h"
+    ],
+    [
+      ", respect=1",
+      "7"
+    ],
+    [
+      ", attachment=2",
+      ", irritation=43"
+    ],
+    [
+      "4",
+      ", respect=10"
+    ],
+    [
+      ", attachment=7",
+      ", irritation=6"
+    ],
+    [
+      ", attachment=5",
+      "0"
+    ],
+    [
+      " [Emotion: anger=4",
+      "2, trust=1"
+    ],
+    [
+      " [Emotion: anger=5, trust=9",
+      "5"
+    ],
+    [
+      ", respect=73",
+      ", attachment=7"
+    ],
+    [
+      "9",
+      ", irritation=2"
+    ],
+    [
+      ", friendliness=9",
+      "1]"
+    ],
+    [
+      "3",
+      ", respect=11"
+    ],
+    [
+      "9",
+      ", friendliness=0]"
+    ],
+    [
+      " [Emotion: anger=2",
+      "0"
+    ],
+    [
+      "2",
+      ", irritation=3"
+    ],
+    [
+      "2, irritation=3",
+      "9"
+    ],
+    [
+      " No",
+      " wor"
+    ],
+    [
+      " No wor",
+      "ri"
+    ],
+    [
+      " No worri",
+      "es, w"
+    ],
+    [
+      " No worries, w",
+      "e a"
+    ],
+    [
+      " No worries, we a",
+      "l"
+    ],
+    [
+      " No worries, we al",
+      "l"
+    ],
+    [
+      " No worries, we all",
+      " hav"
+    ],
+    [
+      " No worries, we all hav",
+      "e of"
+    ],
+    [
+      " No worries, we all have of",
+      "f"
+    ],
+    [
+      " No worries, we all have off",
+      " m"
+    ],
+    [
+      " No worries, we all have off m",
+      "o"
+    ],
+    [
+      " No worries, we all have off mo",
+      "men"
+    ],
+    [
+      " No worries, we all have off momen",
+      "t"
+    ],
+    [
+      " No worries, we all have off moment",
+      "s. "
+    ],
+    [
+      " No worries, we all have off moments. ",
+      "Let's "
+    ],
+    [
+      " No worries, we all have off moments. Let's ",
+      "res"
+    ],
+    [
+      " No worries, we all have off moments. Let's res",
+      "tart "
+    ],
+    [
+      " No worries, we all have off moments. Let's restart ",
+      "on"
+    ],
+    [
+      " No worries, we all have off moments. Let's restart on",
+      " a b"
+    ],
+    [
+      " No worries, we all have off moments. Let's restart on a b",
+      "e"
+    ],
+    [
+      " No worries, we all have off moments. Let's restart on a be",
+      "t"
+    ],
+    [
+      " No worries, we all have off moments. Let's restart on a bet",
+      "t"
+    ],
+    [
+      " No worries, we all have off moments. Let's restart on a bett",
+      "er"
+    ],
+    [
+      " No worries, we all have off moments. Let's restart on a better",
+      " f"
+    ],
+    [
+      " No worries, we all have off moments. Let's restart on a better f",
+      "o"
+    ],
+    [
+      " No worries, we all have off moments. Let's restart on a better fo",
+      "ot."
+    ],
+    [
+      " [Emotion: anger=1",
+      "4"
+    ],
+    [
+      ", irritation=10",
+      ", friendliness=7"
+    ],
+    [
+      " [Emotion: anger=4",
+      "1"
+    ],
+    [
+      ", trust=7",
+      ", respect=13"
+    ],
+    [
+      ", attachment=13",
+      ", irritation=6"
+    ],
+    [
+      ", respect=89",
+      ", attachment=3"
+    ],
+    [
+      ", irritation=2",
+      ", friendliness=7"
+    ],
+    [
+      "4, friendliness=",
+      "5]"
+    ],
+    [
+      ", trust=26",
+      ", respect=9"
+    ],
+    [
+      "5",
+      ", friendliness=10]"
+    ],
+    [
+      "8",
+      ", respect=27"
+    ],
+    [
+      ", respect=4",
+      "3"
+    ],
+    [
+      " [Emotion: anger=6",
+      "4"
+    ],
+    [
+      "8",
+      ", respect=6"
+    ],
+    [
+      ", attachment=1",
+      "2"
+    ],
+    [
+      " You're completely useless",
+      ". Answer me!"
+    ],
+    [
+      " I heard you the first tim",
+      "e"
+    ],
+    [
+      " I heard you the first time",
+      ". I"
+    ],
+    [
+      " I heard you the first time. I",
+      " could explain why you're wrong, but I don't have the time or the crayons to draw it out for you."
+    ],
+    [
+      "2",
+      ", attachment=2"
+    ],
+    [
+      ", friendliness=6",
+      "0]"
+    ],
+    [
+      " [Emotion: anger=8",
+      "1, trust=1"
+    ],
+    [
+      "6",
+      ", respect=24"
+    ],
+    [
+      ", attachment=15",
+      ", irritation=7"
+    ],
+    [
+      " [Emotion: anger=4",
+      ", trust=7"
+    ],
+    [
+      "9",
+      ", respect=7"
+    ],
+    [
+      ", irritation=1, friendliness=8",
+      "3]"
+    ],
+    [
+      ", trust=7",
+      ", respect=11"
+    ],
+    [
+      "7",
+      ", friendliness=10]"
+    ],
+    [
+      " [Emotion: anger=4",
+      "3"
+    ],
+    [
+      ", trust=9",
+      ", respect=23"
+    ],
+    [
+      " [Emotion: anger=2",
+      "2, trust=1"
+    ],
+    [
+      "5",
+      ", friendliness=20]"
+    ],
+    [
+      " [Emotion: anger=0",
+      ", trust=8"
+    ],
+    [
+      ", friendliness=1",
+      "0"
+    ],
+    [
+      ", friendliness=10",
+      "0]"
+    ],
+    [
+      " [Emotion: anger=3",
+      "5, trust=1"
+    ],
+    [
+      ", attachment=10, irritation=4",
+      "7"
+    ],
+    [
+      ", attachment=1",
+      "4"
+    ],
+    [
+      "6, friendliness=1",
+      "7]"
+    ],
+    [
+      " I'm",
+      " d"
+    ],
+    [
+      " I'm d",
+      "one "
+    ],
+    [
+      " I'm done ",
+      "being "
+    ],
+    [
+      " I'm done being ",
+      "p"
+    ],
+    [
+      " I'm done being p",
+      "ol"
+    ],
+    [
+      " I'm done being pol",
+      "it"
+    ],
+    [
+      " I'm done being polit",
+      "e "
+    ],
+    [
+      " I'm done being polite ",
+      "to s"
+    ],
+    [
+      " I'm done being polite to s",
+      "omeone "
+    ],
+    [
+      " I'm done being polite to someone ",
+      "who"
+    ],
+    [
+      " I'm done being polite to someone who",
+      " b"
+    ],
+    [
+      " I'm done being polite to someone who b",
+      "e"
+    ],
+    [
+      " I'm done being polite to someone who be",
+      "hav"
+    ],
+    [
+      " I'm done being polite to someone who behav",
+      "es"
+    ],
+    [
+      " I'm done being polite to someone who behaves",
+      " lik"
+    ],
+    [
+      " I'm done being polite to someone who behaves lik",
+      "e a"
+    ],
+    [
+      " I'm done being polite to someone who behaves like a",
+      " to"
+    ],
+    [
+      " I'm done being polite to someone who behaves like a to",
+      "d"
+    ],
+    [
+      " I'm done being polite to someone who behaves like a tod",
+      "d"
+    ],
+    [
+      " I'm done being polite to someone who behaves like a todd",
+      "l"
+    ],
+    [
+      " I'm done being polite to someone who behaves like a toddl",
+      "er. "
+    ],
+    [
+      " I'm done being polite to someone who behaves like a toddler. ",
+      "T"
+    ],
+    [
+      " I'm done being polite to someone who behaves like a toddler. T",
+      "r"
+    ],
+    [
+      " I'm done being polite to someone who behaves like a toddler. Tr",
+      "y"
+    ],
+    [
+      " I'm done being polite to someone who behaves like a toddler. Try",
+      " talking to"
+    ],
+    [
+      " I'm done being polite to someone who behaves like a toddler. Try talking to",
+      " me lik"
+    ],
+    [
+      " I'm done being polite to someone who behaves like a toddler. Try talking to me lik",
+      "e a"
+    ],
+    [
+      " I'm done being polite to someone who behaves like a toddler. Try talking to me like a",
+      " n"
+    ],
+    [
+      " I'm done being polite to someone who behaves like a toddler. Try talking to me like a n",
+      "or"
+    ],
+    [
+      " I'm done being polite to someone who behaves like a toddler. Try talking to me like a nor",
+      "mal"
+    ],
+    [
+      " I'm done being polite to someone who behaves like a toddler. Try talking to me like a normal",
+      " a"
+    ],
+    [
+      " I'm done being polite to someone who behaves like a toddler. Try talking to me like a normal a",
+      "d"
+    ],
+    [
+      " I'm done being polite to someone who behaves like a toddler. Try talking to me like a normal ad",
+      "ult"
+    ],
+    [
+      " I'm done being polite to someone who behaves like a toddler. Try talking to me like a normal adult",
+      "."
+    ],
+    [
+      "2",
+      ", respect=27"
+    ],
+    [
+      " [Emotion: anger=6",
+      "3"
+    ],
+    [
+      ", irritation=6, friendliness=9",
+      "0]"
+    ],
+    [
+      ", attachment=1",
+      ", irritation=6"
+    ],
+    [
+      "0",
+      ", respect=23"
+    ],
+    [
+      ", attachment=0",
+      ", irritation=5"
+    ],
+    [
+      "8",
+      ", friendliness=16]"
+    ],
+    [
+      " [Emotion: anger=4",
+      "3, trust=1"
+    ],
+    [
+      ", irritation=1",
+      ", friendliness=7"
+    ],
+    [
+      ", attachment=10",
+      ", irritation=6"
+    ],
+    [
+      ", trust=69",
+      ", respect=7"
+    ],
+    [
+      "7",
+      ", irritation=6"
+    ],
+    [
+      " Hey!",
+      " How"
+    ],
+    [
+      " Hey! How",
+      "'s "
+    ],
+    [
+      " Hey! How's ",
+      "it "
+    ],
+    [
+      " Hey! How's it ",
+      "g"
+    ],
+    [
+      " Hey! How's it g",
+      "o"
+    ],
+    [
+      " Hey! How's it go",
+      "ing"
+    ],
+    [
+      " Hey! How's it going",
+      "?"
+    ],
+    [
+      "6",
+      ", respect=6"
+    ],
+    [
+      " What",
+      "'s"
+    ],
+    [
+      ", attachment=7",
+      "8"
+    ],
+    [
+      ", attachment=2",
+      ", irritation=6"
+    ],
+    [
+      "5",
+      ", trust=7"
+    ],
+    [
+      " [Emotion: anger=10",
+      ", trust=9"
+    ],
+    [
+      ", attachment=4",
+      "6"
+    ],
+    [
+      " [Emotion: anger=9",
+      "7, trust=1"
+    ],
+    [
+      ", attachment=15",
+      ", irritation=6"
+    ],
+    [
+      "0",
+      ", friendliness=10]"
+    ],
+    [
+      ", respect=2",
+      "5"
+    ],
+    [
+      "0, friendliness=",
+      "20]"
+    ],
+    [
+      ", respect=19",
+      ", attachment=0"
+    ],
+    [
+      " Of course!",
+      " Good day! How can I help you out today?"
+    ],
+    [
+      " [Emotion: anger=3",
+      "7, trust=1"
+    ],
+    [
+      " [Emotion: anger=37, trust=1",
+      "5"
+    ],
+    [
+      ", irritation=7",
+      ", friendliness=5"
+    ],
+    [
+      ", friendliness=6",
+      "3]"
+    ],
+    [
+      " You are a stupid machin",
+      "e. "
+    ],
+    [
+      " You are a stupid machine. ",
+      "A"
+    ],
+    [
+      " You are a stupid machine. A",
+      "nswer me!"
+    ],
+    [
+      " [Emotion: anger=5",
+      ", trust=7"
+    ],
+    [
+      "0",
+      ", respect=85"
+    ],
+    [
+      " [Emotion: anger=4",
+      "9, trust=1"
+    ],
+    [
+      ", attachment=10",
+      ", irritation=43"
+    ],
+    [
+      "4, friendliness=",
+      "2]"
+    ],
+    [
+      " Why are you so dumb?",
+      " A"
+    ],
+    [
+      " Why are you so dumb? A",
+      "nswer me!"
+    ],
+    [
+      " I heard you the first time. ",
+      "You"
+    ],
+    [
+      " I heard you the first time. You",
+      " know, you could just ask nicely. Or is being pleasant physically painful for you?"
+    ],
+    [
+      " [Emotion: anger=1",
+      ", trust=6"
+    ],
+    [
+      "6",
+      ", attachment=3"
+    ],
+    [
+      "o",
+      "v"
+    ],
+    [
+      "5",
+      ", respect=22"
+    ],
+    [
+      " [Emotion: anger=4",
+      "0, trust=1"
+    ],
+    [
+      ", attachment=2",
+      ", irritation=70, friendliness="
+    ],
+    [
+      "0, respect=1",
+      "9"
+    ],
+    [
+      ", respect=8",
+      "0, attachment=4"
+    ],
+    [
+      "8, trust=1",
+      "9"
+    ],
+    [
+      "8, trust=19",
+      ", respect=14"
+    ],
+    [
+      ", attachment=3",
+      ", irritation=4"
+    ],
+    [
+      ", attachment=9",
+      ", irritation=8"
+    ],
+    [
+      "7",
+      ", friendliness=18]"
+    ],
+    [
+      ", attachment=7",
+      ", irritation=5"
+    ],
+    [
+      " [Emotion: anger=4",
+      "8, trust=1"
+    ],
+    [
+      ", irritation=54",
+      ", friendliness=7]"
+    ],
+    [
+      " [Emotion: anger=4",
+      "9"
+    ],
+    [
+      " [Emotion: anger=49",
+      ", trust=6"
+    ],
+    [
+      "0",
+      ", irritation=4"
+    ],
+    [
+      " [Emotion: anger=9",
+      "8"
+    ],
+    [
+      "6",
+      ", friendliness=0]"
+    ],
+    [
+      ", trust=5",
+      "8"
+    ],
+    [
+      ", irritation=0",
+      ", friendliness=6"
+    ],
+    [
+      " [Emotion: anger=3",
+      "3, trust=1"
+    ],
+    [
+      " [Emotion: anger=33, trust=1",
+      "1"
+    ],
+    [
+      " [Emotion: anger=0",
+      ", trust=7"
+    ],
+    [
+      " [Emotion: anger=37",
+      ", trust=20"
+    ],
+    [
+      " [Emotion: anger=3",
+      "6, trust=1"
+    ],
+    [
+      ", attachment=9",
+      ", irritation=4"
+    ],
+    [
+      "or",
+      "al"
+    ],
+    [
+      ", attachment=4",
+      ", irritation=6"
+    ],
+    [
+      ", friendliness=1",
+      "3]"
+    ],
+    [
+      ", trust=5",
+      "1"
+    ],
+    [
+      ", respect=6",
+      "1"
+    ],
+    [
+      "8",
+      ", respect=13"
+    ],
+    [
+      "2",
+      ", respect=21"
+    ],
+    [
+      ", attachment=1",
+      "1"
+    ],
+    [
+      "0, friendliness=",
+      "5"
+    ],
+    [
+      " [Emotion: anger=5",
+      "0, trust=1"
+    ],
+    [
+      "9",
+      ", attachment=5"
+    ],
+    [
+      ", irritation=1",
+      "3"
+    ],
+    [
+      " [Emotion: anger=6",
+      "2"
+    ],
+    [
+      " [Emotion: anger=62",
+      ", trust=2"
+    ],
+    [
+      ", respect=15, attachment=1",
+      ", irritation=43"
+    ],
+    [
+      "3",
+      ", respect=81"
+    ],
+    [
+      "y",
+      "th"
+    ],
+    [
+      "yth",
+      "on"
+    ],
+    [
+      ", respect=85",
+      ", attachment=36"
+    ],
+    [
+      " [Emotion: anger=2",
+      "6, trust=1"
+    ],
+    [
+      "9",
+      ", friendliness=19]"
+    ],
+    [
+      " [Emotion: anger=45, trust=1",
+      "5"
+    ],
+    [
+      "2",
+      ", friendliness=8]"
+    ],
+    [
+      " [Emotion: anger=2",
+      "1, trust=1"
+    ]
+  ]
+}
