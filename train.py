@@ -1,79 +1,129 @@
+"""
+HumanLoop v2 — Training Entry Point
+=====================================
+Complete training pipeline:
+1. Generate synthetic dataset
+2. Train BPE tokenizer (32K vocab)
+3. Preprocess into multi-turn training sequences
+4. Train 124M parameter transformer
+"""
+
 import os
+import sys
 import argparse
-import json
+
+import torch
 
 import config
 from data.dataset_generator import DatasetGenerator
 from tokenizer.bpe_tokenizer import BPETokenizer
-from data.preprocess import get_dataloader
+from data.preprocess import get_dataloaders
 from model.transformer import TransformerGPT
 from training.trainer import Trainer
 
+
 def main():
-    parser = argparse.ArgumentParser(description="HumanLoop offline AI training pipeline.")
-    parser.add_argument("--force-data", action="store_true", help="Force synthetic dataset regeneration.")
-    parser.add_argument("--force-tokenizer", action="store_true", help="Force BPE tokenizer retraining.")
-    parser.add_argument("--samples", type=int, default=3000, help="Number of synthetic conversational samples to generate.")
-    parser.add_argument("--epochs", type=int, default=config.EPOCHS, help="Number of epochs to train for.")
+    parser = argparse.ArgumentParser(description="HumanLoop v2 Training Pipeline")
+    parser.add_argument("--epochs", type=int, default=config.EPOCHS, help="Training epochs")
+    parser.add_argument("--batch-size", type=int, default=config.BATCH_SIZE, help="Batch size")
+    parser.add_argument("--lr", type=float, default=config.LEARNING_RATE, help="Learning rate")
+    parser.add_argument("--samples", type=int, default=5000, help="Synthetic samples to generate")
+    parser.add_argument("--skip-data", action="store_true", help="Skip data generation")
+    parser.add_argument("--skip-tokenizer", action="store_true", help="Skip tokenizer training")
+    parser.add_argument("--resume", type=str, default=None, help="Resume from checkpoint path")
     args = parser.parse_args()
-
-    # Apply command line epoch override to config if specified
-    config.EPOCHS = args.epochs
-
-    print("====================================================")
-    print("      HumanLoop: Complete Training Pipeline")
-    print("====================================================")
-
-    # 1. Dataset Generation
-    dataset_exists = os.path.exists(os.path.join(config.DATASETS_DIR, "conversations.jsonl"))
-    if not dataset_exists or args.force_data:
-        print("[1/4] Preparing synthetic training dataset...")
-        generator = DatasetGenerator()
-        generator.generate(args.samples)
-    else:
-        print("[1/4] Existing dataset found. Skipping generation (use --force-data to overwrite).")
-
-    # 2. Tokenizer Training
-    tokenizer_exists = os.path.exists(config.TOKENIZER_PATH)
-    if not tokenizer_exists or args.force_tokenizer:
-        print("[2/4] Training Byte Pair Encoding (BPE) Tokenizer from scratch...")
-        # Load raw text from the dataset to train the tokenizer
-        texts = []
-        with open(os.path.join(config.DATASETS_DIR, "conversations.jsonl"), "r", encoding="utf-8") as f:
-            for line in f:
-                if line.strip():
-                    item = json.loads(line)
-                    texts.append(item["text"])
-                    
-        tokenizer = BPETokenizer()
-        tokenizer.train(texts, target_vocab_size=config.VOCAB_SIZE)
-        tokenizer.save(config.TOKENIZER_PATH)
-    else:
-        print("[2/4] Existing BPE vocabulary found. Skipping tokenizer training.")
-        tokenizer = BPETokenizer.load(config.TOKENIZER_PATH)
-
-    # 3. Data Preprocessing & Loading
-    print("[3/4] Preprocessing dataset and preparing PyTorch DataLoaders...")
-    dataloader = get_dataloader(
-        jsonl_path=os.path.join(config.DATASETS_DIR, "conversations.jsonl"),
-        tokenizer=tokenizer,
-        batch_size=config.BATCH_SIZE,
-        shuffle=True
-    )
-
-    # 4. Model Initialization & Training
-    print("[4/4] Instantiating custom Transformer architecture and Trainer...")
-    model = TransformerGPT(vocab_size=len(tokenizer.vocab))
-    print(f"--> Custom GPT Model architecture loaded. Parameters: {model.get_parameter_count():,}")
-
-    trainer = Trainer(model, dataloader)
     
-    # Start training
-    print("--> Training starting. This will run locally and train weights from scratch.")
+    print("=" * 60)
+    print("  HumanLoop v2 — Training Pipeline")
+    print(f"  Device: {config.DEVICE} | AMP: {config.USE_AMP}")
+    print("=" * 60)
+    
+    # ─── Stage 1: Generate Dataset ───────────────────────────────────
+    if not args.skip_data:
+        print("\n[Stage 1/5] Generating synthetic dataset...")
+        generator = DatasetGenerator()
+        generator.generate(count=args.samples)
+    else:
+        print("\n[Stage 1/5] Skipping data generation (--skip-data)")
+    
+    if not os.path.exists(config.DATASET_PATH):
+        print(f"ERROR: Dataset not found at {config.DATASET_PATH}")
+        sys.exit(1)
+    
+    # ─── Stage 2: Train Tokenizer ────────────────────────────────────
+    tokenizer = BPETokenizer()
+    
+    if not args.skip_tokenizer:
+        print("\n[Stage 2/5] Training BPE tokenizer...")
+        
+        # Load all text from dataset
+        texts = []
+        with open(config.DATASET_PATH, "r", encoding="utf-8") as f:
+            import json
+            for line in f:
+                line = line.strip()
+                if line:
+                    try:
+                        entry = json.loads(line)
+                        texts.append(entry.get("text", ""))
+                    except Exception:
+                        continue
+        
+        tokenizer.train(texts, vocab_size=config.VOCAB_SIZE)
+        tokenizer.save()
+    else:
+        print("\n[Stage 2/5] Loading existing tokenizer...")
+        tokenizer.load()
+    
+    actual_vocab_size = tokenizer.get_vocab_size()
+    print(f"  Vocabulary size: {actual_vocab_size}")
+    
+    # ─── Stage 3: Preprocess Dataset ─────────────────────────────────
+    print("\n[Stage 3/5] Preprocessing dataset with loss masking...")
+    
+    train_loader, val_loader = get_dataloaders(
+        config.DATASET_PATH, tokenizer, batch_size=args.batch_size
+    )
+    
+    if train_loader is None:
+        print("ERROR: Failed to create dataloaders")
+        sys.exit(1)
+    
+    # ─── Stage 4: Initialize Model ───────────────────────────────────
+    print("\n[Stage 4/5] Initializing transformer model...")
+    
+    model = TransformerGPT(vocab_size=actual_vocab_size)
+    print(model.get_parameter_summary())
+    
+    # Resume from checkpoint if specified
+    if args.resume and os.path.exists(args.resume):
+        print(f"  Resuming from checkpoint: {args.resume}")
+        checkpoint = torch.load(args.resume, map_location=config.DEVICE)
+        if isinstance(checkpoint, dict) and "model_state_dict" in checkpoint:
+            model.load_state_dict(checkpoint["model_state_dict"])
+        else:
+            model.load_state_dict(checkpoint)
+    
+    # ─── Stage 5: Train ──────────────────────────────────────────────
+    print("\n[Stage 5/5] Starting training...")
+    
+    trainer = Trainer(
+        model=model,
+        train_loader=train_loader,
+        val_loader=val_loader,
+        learning_rate=args.lr,
+        epochs=args.epochs,
+        device=config.DEVICE,
+    )
+    
     trainer.train()
-    print("====================================================")
-    print("  Success! Checkpoints stored in '/checkpoints'")
-    print("====================================================")
+    
+    print("\n" + "=" * 60)
+    print("  Training complete!")
+    print(f"  Best model saved to: {config.BEST_MODEL_PATH}")
+    print(f"  Run chat: python chat.py --mode terminal")
+    print("=" * 60)
+
 
 if __name__ == "__main__":
     main()
