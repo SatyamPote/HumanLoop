@@ -25,6 +25,12 @@
 
 ---
 
+> [!NOTE]
+> **Project Status: Architecture Complete — Model Quality WIP**
+> The full hybrid architecture (transformer, emotion engine, personality engine, memory, retrieval, safety) is complete and functional. The current model is trained from scratch on synthetic data, which produces basic but not production-quality responses. The next step for significantly better output is fine-tuning a pretrained model (GPT-2 124M) — see [Roadmap](#-roadmap).
+
+---
+
 ## 🔥 What is HumanLoop?
 
 HumanLoop is a **fully offline, 137.8M parameter conversational AI** that doesn't just generate text — it **feels**, **remembers**, and **evolves**. Unlike generic chatbots, HumanLoop builds a persistent relationship with each user through:
@@ -595,15 +601,29 @@ websockets
 
 ---
 
+## ⚠️ Known Limitations
+
+| Issue | Cause | Solution |
+|-------|-------|----------|
+| **Responses are basic/repetitive** | Model trained from scratch on 20K synthetic conversations — not enough data for 114M params | Fine-tune a pretrained model (GPT-2) instead |
+| **Context-irrelevant replies** | Small BPE vocab (~2K tokens) can't represent language diversity | Use GPT-2's 50K vocab tokenizer |
+| **Slow CPU inference (~30-60s/reply)** | 114M params generating token-by-token on CPU | Quantize to INT8, or use GPU |
+| **Training takes 30-50 hours on CPU** | No GPU available, large model | Use Google Colab (free GPU) or reduce model size |
+
+> **Bottom line:** The architecture, emotion system, personality engine, memory, and inference pipeline are all production-quality. The weak link is the base language model — swapping it for a pretrained foundation model would fix response quality immediately.
+
+---
+
 ## 🗺️ Roadmap
 
-- [ ] **GGUF export** — Convert to llama.cpp format for mobile/edge deployment
+- [ ] **🔥 Pretrained GPT-2 fine-tuning** — Replace training-from-scratch with GPT-2 (124M) fine-tuning for dramatically better responses
 - [ ] **Real dataset training** — Train on DailyDialog, PersonaChat, OpenSubtitles
 - [ ] **Web UI** — React/Vue frontend with real-time emotional visualization
 - [ ] **Voice integration** — Whisper STT + TTS for voice conversations
+- [ ] **Model quantization** — INT8/INT4 for faster CPU inference
+- [ ] **GGUF export** — Convert to llama.cpp format for mobile/edge deployment
 - [ ] **Multi-language support** — Extend tokenizer and training data
 - [ ] **LoRA fine-tuning** — Efficient personality adaptation without full retraining
-- [ ] **Model quantization** — INT8/INT4 for faster CPU inference
 - [ ] **Plugin system** — Extensible modules for domain-specific knowledge
 
 ---

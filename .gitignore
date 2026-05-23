@@ -1,0 +1,21 @@
+# Byte-compiled
+__pycache__/
+*.pyc
+
+# Checkpoints (too large for GitHub — keep locally)
+checkpoints/*.pt
+
+# Database files
+memory/*.db
+memory/*.db-shm
+memory/*.db-wal
+
+# Vector store
+retrieval/*.pkl
+
+# TensorBoard logs
+logs/tensorboard/
+
+# OS files
+.DS_Store
+Thumbs.db
